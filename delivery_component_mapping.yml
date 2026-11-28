@@ -714,6 +714,11 @@ bug_mapping:
       versions:
       - '5.0'
       - '5.1'
+    openshift5/ose-csi-volume-device-exporter-rhel9:
+      image_file: images/csi-volume-device-exporter.yaml
+      internal_name: csi-volume-device-exporter-container
+      versions:
+      - '5.1'
     openshift4/ose-dpu-cni-rhel9:
       image_file: images/dpu-cni.yaml
       internal_name: dpu-cni-container
@@ -842,6 +847,12 @@ bug_mapping:
       issue_component: Driver Toolkit
       versions:
       - '5.0'
+      - '5.1'
+    openshift5/evpn-gateway-appliance-rhel10:
+      image_file: images/evpn-gateway-appliance-rhel10.yaml
+      internal_name: evpn-gateway-appliance-container
+      issue_component: Networking / evpn-gateway-appliance
+      versions:
       - '5.1'
     openshift4/ose-gcp-workload-identity-federation-webhook-rhel9:
       image_file: images/gcp-workload-identity-federation-webhook.yaml
@@ -1572,13 +1583,6 @@ bug_mapping:
       - '4.20'
       - '4.21'
       - '4.22'
-    openshift5/oc-mirror-plugin-rhel9:
-      image_file: images/oc-mirror-plugin.yaml
-      internal_name: oc-mirror-plugin-container
-      issue_component: oc-mirror
-      versions:
-      - '5.0'
-      - '5.1'
     openshift4/ose-ansible-operator:
       image_file: images/openshift-enterprise-ansible-operator.yaml
       internal_name: openshift-enterprise-ansible-operator-container
@@ -4342,13 +4346,17 @@ bug_mapping:
       issue_component: Networking / router
       versions:
       - '5.0'
-      - '5.1'
     openshift5/ose-haproxy-router-haproxy32-rhel9:
       image_file: images/ose-haproxy-router-haproxy32.yaml
       internal_name: ose-haproxy-router-haproxy32-container
       issue_component: Networking / router
       versions:
       - '5.0'
+      - '5.1'
+    openshift5/ose-haproxy-router-haproxy34-rhel10:
+      image_file: images/ose-haproxy-router-haproxy34.yaml
+      internal_name: ose-haproxy-router-haproxy34-container
+      versions:
       - '5.1'
     openshift4/ose-hypershift-rhel8:
       image_file: images/hypershift.yaml
@@ -6646,6 +6654,26 @@ bug_mapping:
       issue_component: Networking / ptp
       versions:
       - '5.0'
+      - '5.1'
+    openshift5/ose-rhel-coreos-extensions-rhel10:
+      image_file: images/rhcos-node-extensions-rhel10.yaml
+      internal_name: rhcos-node-extensions-container
+      versions:
+      - '5.1'
+    openshift5/ose-rhel-coreos-extensions-rhel9:
+      image_file: images/rhcos-node-extensions.yaml
+      internal_name: rhcos-node-extensions-container
+      versions:
+      - '5.1'
+    openshift5/ose-rhel-coreos-rhel10:
+      image_file: images/rhcos-node-image-rhel10.yaml
+      internal_name: rhcos-node-image-container
+      versions:
+      - '5.1'
+    openshift5/ose-rhel-coreos-rhel9:
+      image_file: images/rhcos-node-image.yaml
+      internal_name: rhcos-node-image-container
+      versions:
       - '5.1'
     openshift4/ose-sriov-cni:
       image_file: images/sriov-cni.yaml
