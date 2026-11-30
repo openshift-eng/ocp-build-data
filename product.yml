@@ -1,5 +1,5 @@
 bug_mapping:
-  active_versions: ["4.12", "4.13", "4.14", "4.15", "4.16", "4.17", "4.18", "4.19", "4.20", "4.21", "4.22", "5.0", "5.1"]
+  active_versions: ["4.12", "4.13", "4.14", "4.15", "4.16", "4.17", "4.18", "4.19", "4.20", "4.21", "4.22", "5.0", "5.1", "5.2"]
   default_issue_project: OCPBUGS
   components:
     ansible-asb-modules:
@@ -1421,6 +1421,14 @@ bug_mapping:
       issue_component: autoscaling / karpenter
     evpn-gateway-appliance-container:
       issue_component: Networking / evpn-gateway-appliance
+
+    # Mappings added for the 5.2 rollout
+    cluster-api-provider-nutanix-container:
+      issue_component: Cloud Compute / Nutanix Provider
+    csi-volume-device-exporter-container:
+      issue_component: Storage
+    ose-haproxy-router-haproxy34-container:
+      issue_component: Networking / router
 
     # --- ACM/MCE (generated) ---
     # Generated from https://github.com/stolostron/acm-config
