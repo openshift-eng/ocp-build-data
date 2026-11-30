@@ -5,3 +5,75 @@ releases:
       group:
         shipment:
           mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1006
+  1.8.19:
+    assembly:
+      type: standard
+      basis:
+        fbc_pullspecs:
+          '4.12': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:99fb330cffb52af0e6811b3acd9a329b0ae08d3845297078953c302296330df5
+          '4.13': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:d9a1214a5d468ebf152503993408bcd74ee37323facbc7dc40f6bc2b89bfd5a7
+          '4.14': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:edcd8a5e2ca674034339e5399c7c44f09d01d33957f16ee6b12ed587b827da1a
+          '4.15': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:2d3009df84cb318adf2f070eeb5c0935710349d8383a05514feeb2f6bef128cb
+          '4.16': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:d4330bf32c0b004ee14cf8d74d070e60467cd1094a7518663067aa3578cef112
+          '4.17': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:7f201561aa15c590f2336a5f63fb2282cfa8c8ba36c69b3d9522f78b6abaaf2d
+          '4.18': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:0d91f1ff35ea6df47466094399f0fa3c960226d20db82bbc89083d1d2a850392
+          '4.19': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:f075a1c9f6e5dfffdfa54ad222e1303104d43ff42f80e05a5b34d685a6320595
+          '4.20': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:ae67f4081fd295185f006f206fcbc1b32ff03e1796cf8f929d5cd830fac76020
+      members:
+        images:
+          - distgit_key: openshift-migration-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: openshift-migration-controller-container-1.8.19-202611241702.p2.g3c2cc37.assembly.stream.el8
+          - distgit_key: openshift-migration-hook-runner
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: openshift-migration-hook-runner-container-1.8.19-202611241702.p2.g7101e64.assembly.stream.el8
+          - distgit_key: openshift-migration-log-reader
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: openshift-migration-log-reader-container-1.8.19-202611241702.p2.gdb93b35.assembly.stream.el8
+          - distgit_key: openshift-migration-must-gather
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: openshift-migration-must-gather-container-1.8.19-202611241702.p2.gf0efb7a.assembly.stream.el8
+          - distgit_key: openshift-migration-openvpn
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: openshift-migration-openvpn-container-1.8.19-202611241912.p2.ga8301b4.assembly.stream.el8
+          - distgit_key: openshift-migration-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: openshift-migration-operator-container-1.8.19-202611241912.p2.g227fa79.assembly.stream.el8
+          - distgit_key: openshift-migration-registry
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: openshift-migration-registry-container-1.8.19-202611241702.p2.g31b60e7.assembly.stream.el8
+          - distgit_key: openshift-migration-rsync-transfer
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: openshift-migration-rsync-transfer-container-1.8.19-202611241702.p2.g3f4ce54.assembly.stream.el8
+          - distgit_key: openshift-migration-ui
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: openshift-migration-ui-container-1.8.19-202611241702.p2.g122576a.assembly.stream.el8
+          - distgit_key: openshift-migration-velero-plugin-for-mtc
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: openshift-migration-velero-plugin-for-mtc-container-1.8.19-202611241702.p2.gfec8ca6.assembly.stream.el8
+      group:
+        shipment:
+          advisories:
+            - kind: image
+            - kind: fbc
+          mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1271
