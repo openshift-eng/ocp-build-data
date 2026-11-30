@@ -1,10 +1,10 @@
-name: installer-ove-ui-4.22
+name: installer-ove-ui-5.0
 product: openshift_agent_installer
-version: "4.22"
+version: "5.0"
 
 vars:
-  MAJOR: 4
-  MINOR: 22
+  MAJOR: 5
+  MINOR: 0
 
 
 arches:
@@ -17,9 +17,9 @@ konflux:
   integration_test_scenarios:
   - abi-qe-prow-compact
   integration_test_snapshot_annotations:
-    pac.test.appstudio.openshift.io/branch: release-4.22
+    pac.test.appstudio.openshift.io/branch: release-5.0
   network_mode: open
-  image_repo: quay.io/redhat-user-workloads/ocp-art-tenant/art-agent-installer-iso
+  image_repo: quay.io/redhat-user-workloads/art-installer-agent-tenant/art-agent-installer-iso
   privileged_nested: true
   additional_secret: ove-ui-image-pull-secret
   skip_tasks:
@@ -29,7 +29,7 @@ konflux:
     memory: "8Gi"
   build_args:
   - "RELEASE_FLAG=--release-image-url"
-  - "MAJOR_MINOR_VERSION=4.22"
+  - "MAJOR_MINOR_VERSION=5.0"
   - "ARCH=x86_64"
 
 assemblies:
