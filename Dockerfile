@@ -56,7 +56,7 @@ RUN dnf update -y && \
     dnf install -y "$__doozer_golang_nvr" && \
     mkdir -p /go/src
 # provide a cross-compiler for windows/mac binaries (amd64 only)
-RUN cp /cachi2/output/deps/generic/cross.tar.gz .
+RUN cp /prefetch/output/deps/generic/cross.tar.gz .
 RUN [ $(go env GOARCH) != "amd64" ] || (\
     # only install cross-compiler dependencies on amd64
     yum install -y --setopt=tsflags=nodocs \
