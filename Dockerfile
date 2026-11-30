@@ -60,12 +60,12 @@ RUN dnf update -y && \
     dnf install -y "golang-*$VERSION*" && \
     mkdir -p /go/src
 # provide a cross-compiler for windows/mac binaries (amd64 only)
-RUN cp /cachi2/output/deps/generic/cross.tar.gz .
+RUN cp /prefetch/output/deps/generic/cross.tar.gz .
 # Patch for missing BlobCore::clone() implementation in cctools-port
 # RHEL 9.6 toolchain (GCC 14.2) requires stricter linking and exposes this latent bug
 # Upstream PR: https://github.com/tpoechtrager/cctools-port/pull/191
 # This patch can be removed once upstream merges the fix and we rebuild cross.tar.gz
-RUN cp /cachi2/output/deps/generic/cctools-blobcore-clone.patch /tmp/
+RUN cp /prefetch/output/deps/generic/cctools-blobcore-clone.patch /tmp/
 RUN [ $(go env GOARCH) != "amd64" ] || (\
     # only install cross-compiler dependencies on amd64
     yum install -y --setopt=tsflags=nodocs \
