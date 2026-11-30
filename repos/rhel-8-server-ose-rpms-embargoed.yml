@@ -11,6 +11,7 @@
   plashet:
     assembly_aware: true
     embargo_aware: true
+    embargoed_sibling: rhel-8-server-ose-rpms
     exclude_packages:
     - kernel
     - kernel-rt
@@ -41,6 +42,7 @@
         product_version: OSE-{MAJOR}.{MINOR}-RHEL-8
         release_tag: rhaos-{MAJOR}.{MINOR}-rhel-8
       type: brew
+    symlink_when_unembargoed: true
   reposync:
     enabled: false
   type: plashet
