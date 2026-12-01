@@ -8,7 +8,7 @@ RUN go clean -cache || true
 ENV ART_BUILD_DEPS_MODE=default
 USER 0
 # End Konflux-specific steps
-ENV __doozer=update __doozer_golang_nvr=golang-1.25.14-4.el8_10 __doozer_group=golang __doozer_key=openshift-golang-builder-1-25.rhel8 __doozer_uuid_tag=golang-builder-v1.25.14-20261130.185804 __doozer_version=v1.25.14 
+ENV __doozer=update __doozer_golang_nvr=golang-1.25.14-4.el8_10 __doozer_group=golang __doozer_key=openshift-golang-builder-1-25.rhel8 __doozer_uuid_tag=golang-builder-v1.25.14-20261201.102746 __doozer_version=v1.25.14 
 
 ARG GOPATH
 ENV SUMMARY="RHEL8 based Go builder image for OpenShift ART" \
@@ -54,7 +54,7 @@ RUN dnf update -y && \
     dnf install -y "$__doozer_golang_nvr" && \
     mkdir -p /go/src
 # provide a cross-compiler for windows/mac binaries (x86_64 only)
-RUN cp /prefetch/output/deps/generic/cross.tar.gz .
+RUN cp /cachi2/output/deps/generic/cross.tar.gz .
 RUN if [ "$(uname -m)" = "x86_64" ]; then \
     # only install cross-compiler dependencies on x86_64
     yum install -y --setopt=tsflags=nodocs \
@@ -96,7 +96,7 @@ LABEL \
         com.redhat.component="openshift-golang-builder-container" \
         io.openshift.maintainer.project="OCPBUGS" \
         io.openshift.maintainer.component="Security" \
-        release="202611301857.p2.g2c511bb.assembly.stream.el8" \
+        release="202612011027.p2.g2c511bb.assembly.stream.el8" \
         io.openshift.build.golang-nvr="golang-1.25.14-4.el8_10" \
         io.openshift.build.commit.id="2c511bbdfd5718e6fd55cc7763d4aa4cea1ede9b" \
         io.openshift.build.source-location="https://github.com/openshift-eng/ocp-build-data" \
