@@ -1,1 +1,35 @@
-releases: {}
+releases:
+  1.5.1:
+    assembly:
+      type: standard
+      basis:
+        fbc_pullspecs:
+          '4.18': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:056682460e3aea7d06da4331e5a2f854dec743fab0358b270409bdef910bcee7
+          '4.19': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:f456dd61cd4d2c8f52e85fe088211bc2715ace816f97c229e8ea911d471b9ef2
+          '4.20': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:b56c2e39c2e6c771282522183eb6ab23b32176cb2fd313b74bcc787ec2748739
+          '4.21': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:ce81782935e2de483044a274f729845b4c1eed2b89d76790f5ae3dd25c65bfb3
+          '4.22': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:5fe17b64260895022454d323ac9a674bda7314febe87cd3c2244d4ee50d767dd
+          '5.0': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:9114b3c5e00bc8616967438d4080c62434389dfede8104f95741ebf33373c48b
+      members:
+        images:
+          - distgit_key: kueue
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: kueue-container-1.5.1-202611302312.p2.g3842f16.assembly.stream.el9
+          - distgit_key: kueue-must-gather
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: kueue-must-gather-container-1.5.1-202611302312.p2.g3842f16.assembly.stream.el9
+          - distgit_key: kueue-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: kueue-operator-container-1.5.1-202611302312.p2.g3842f16.assembly.stream.el9
+      group:
+        shipment:
+          advisories:
+            - kind: image
+            - kind: fbc
+          mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1277
