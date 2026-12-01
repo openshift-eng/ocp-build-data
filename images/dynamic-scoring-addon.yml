@@ -1,0 +1,26 @@
+content:
+  source:
+    dockerfile: Dockerfile.addon.rhtap
+    git:
+      branch:
+        target: release-5.1
+      url: git@github.com:openshift-priv/stolostron-dynamic-scoring-framework.git
+      web: https://github.com/stolostron/dynamic-scoring-framework
+distgit:
+  component: dynamic-scoring-addon-container
+  branch: rhaos-{MAJOR}.{MINOR}-rhel-9
+delivery:
+  delivery_repo_names:
+  - rhacm5/dynamic-scoring-addon-rhel9
+dependents:
+- multiclusterhub-operator
+enabled_repos:
+- rhel-9-baseos-rpms
+- rhel-9-appstream-rpms
+from:
+  builder:
+    - stream: rhel-9-golang
+  member: base-rhel9
+name: rhacm5/dynamic-scoring-addon-rhel9
+owners:
+- acm-cicd@redhat.com
