@@ -1,4 +1,77 @@
 releases:
+  rc.0:
+    assembly:
+      type: candidate
+      basis:
+        time: "2026-12-01T21:30:15+00:00"
+        reference_releases:
+          x86_64: 5.1.0-0.nightly-2026-12-01-222833
+      group:
+        advisories:
+          rpm: 176745
+          rhcos: 176746
+          microshift: 172758
+        release_jira: ART-23288
+        shipment:
+          advisories:
+            - kind: image
+              live_id: 63643
+            - kind: extras
+              live_id: 63644
+            - kind: metadata
+              live_id: 63645
+            - kind: fbc
+          env: stage
+        release_date: 2027-Feb-01
+        upgrades: 5.0.0,5.0.1,5.0.2,5.0.3,5.0.9,5.1.0-ec.0,5.1.0-ec.1,5.1.0-ec.2,5.1.0-ec.3
+      rhcos:
+        rhel-coreos:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:b01c01bc34f3e52d477505ce77f73f5c13a3a81e6d8c96044e65813c232c8005
+            aarch64: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:2da3452075e639866d3609e304818481858bd044b6284ddfd0afb0d0260667dc
+            s390x: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:fdd215591a232b34c08ea581fdc767ed5fc73564b78e63e378cc54673d81af2c
+            ppc64le: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:6ad6a0d429da8b529b2130a69df9dc2126e26cb2da785fe20bebd8630c249e00
+        rhel-coreos-10:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:a588ba06e9fc178d0dba598e34b04cd232f9d5ef9c0fa2ee5e5930903d1c315d
+            aarch64: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:0600182353d3e56c5a7398c7b35bc3c21dab18665c04196941b7ed4a5f7347ef
+            s390x: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:4b117a5638f2a70512b5157e8c840638eedeffaa1a592948e04b30a5af16188d
+            ppc64le: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:b1032ce9cfec3ee5b3efa91ed9dd8b7fab85a42d610ee68d35f00a2de5f60ce4
+        rhel-coreos-10-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:819bc8c5980fd0ce5c2d95ccebbdc4f550b117a63be8403a0fdeb4075a5d4349
+            aarch64: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:fa7ae93a3289e0d7ad0e4b02346d7c6ec01ca73b7b268fad7b3df493b40fe627
+            s390x: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:af54fae97b17caa4e1e7f6d31d2e061a09def6fa5caa1debabe2143c1dde934c
+            ppc64le: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:43cdf54a45ad04f90aedf8fca1cf17de674909327cdcc25233bc8249cad9b575
+        rhel-coreos-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:d2a3bed962c1234a21f430fcb7ec1a34b496fe818c67a993811c132c8d4083f0
+            aarch64: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:15a8eff241eda0a2e9c607f915cf64ef929b233c0c6cbc5d34fe7d87e9df9fa0
+            s390x: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:ad947f18e1c1cc4a47e98dc439d4379c41817adeee28ab4062144449e5c7d314
+            ppc64le: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:b3b464aae93302e8ee9322236e5f7d880ec2995dd95b6bdf6d9f073cdf95c3c6
+      members:
+        rpms: []
+        images:
+          - distgit_key: ose-cluster-openshift-controller-manager-operator
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: ose-cluster-openshift-controller-manager-operator-container-v5.1.0-202609011727.p2.g8da2f1f.assembly.stream.el9
+          - distgit_key: cluster-policy-controller
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: ose-cluster-policy-controller-container-v5.1.0-202611281652.p2.g81e2220.assembly.stream.el9
+          - distgit_key: driver-toolkit-rhel10
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: driver-toolkit-rhel10-container-v5.1.0-202611090058.p2.gb63b175.assembly.stream.el10
+          - distgit_key: driver-toolkit
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: driver-toolkit-container-v5.1.0-202611302007.p2.gf94eab1.assembly.stream.el9
   ec.3:
     assembly:
       type: preview
