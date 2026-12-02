@@ -1,4 +1,106 @@
 releases:
+  4.15.72:
+    assembly:
+      type: standard
+      basis:
+        time: "2026-12-01T15:21:51+00:00"
+        reference_releases:
+          x86_64: 4.15.0-0.nightly-2026-12-01-163138
+      group:
+        advisories:
+          rpm: -1
+          rhcos: -1
+        release_jira: ART-0
+        shipment:
+          advisories:
+            - kind: image
+            - kind: extras
+            - kind: metadata
+            - kind: fbc
+        release_date: 2026-Dec-10
+        upgrades: 4.14.16,4.14.17,4.14.18,4.14.19,4.14.20,4.14.21,4.14.22,4.14.23,4.14.24,4.14.25,4.14.26,4.14.27,4.14.28,4.14.29,4.14.30,4.14.31,4.14.32,4.14.33,4.14.34,4.14.35,4.14.36,4.14.37,4.14.38,4.14.39,4.14.40,4.14.41,4.14.42,4.14.43,4.14.44,4.14.45,4.14.46,4.14.47,4.14.48,4.14.49,4.14.50,4.14.51,4.14.52,4.14.53,4.14.54,4.14.55,4.14.56,4.14.57,4.14.58,4.14.59,4.14.60,4.14.61,4.14.62,4.14.63,4.14.64,4.14.65,4.14.66,4.14.67,4.14.68,4.14.69,4.14.70,4.14.71,4.14.72,4.14.73,4.14.74,4.14.75,4.14.76,4.14.77,4.14.78,4.14.79,4.15.0,4.15.1,4.15.2,4.15.3,4.15.4,4.15.5,4.15.6,4.15.7,4.15.8,4.15.9,4.15.10,4.15.11,4.15.12,4.15.13,4.15.14,4.15.15,4.15.16,4.15.17,4.15.18,4.15.19,4.15.20,4.15.21,4.15.22,4.15.23,4.15.24,4.15.25,4.15.26,4.15.27,4.15.28,4.15.29,4.15.30,4.15.31,4.15.32,4.15.33,4.15.34,4.15.35,4.15.36,4.15.37,4.15.38,4.15.39,4.15.40,4.15.41,4.15.42,4.15.43,4.15.44,4.15.45,4.15.46,4.15.47,4.15.48,4.15.49,4.15.50,4.15.51,4.15.52,4.15.53,4.15.54,4.15.55,4.15.56,4.15.57,4.15.58,4.15.59,4.15.60,4.15.61,4.15.62,4.15.63,4.15.64,4.15.65,4.15.66,4.15.67,4.15.68,4.15.69,4.15.70,4.15.71
+      rhcos:
+        machine-os-content:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:16e77759ae0fe5a40e4a0bf4a189a048208ab1e58dd54e57d8a042bb8cf14266
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:88cd3aafca4d507a07651b56f95908ec9bb67a00b88297e77b9aff60b6866009
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:a29f71f5c885896f6e4e23cc0d148fdff61a137e2410af444dde144c529bf95b
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:77aadc1b96816663609e39457341d6aafc0c65053a3f2ab78d12d818b0d63d98
+        rhel-coreos:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:3105d14695a72e767d788cf3955e77f0f20e709453c8b880367b351fa2e7df25
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:6632dfe6846dc5b0aaa33ed68542c1e5fca27e3187b857dbee27ad20136986d4
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:02b8be3913a1b852118455427b17c43960a1b65c4fd4dd9ca09b8c206a917a57
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:5995f90d32982d4e79aa283019ae1c958776368e247f9eb639dba251e97ff6a0
+        rhel-coreos-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:d19c677bafb41817e11652dfea24fe6c9d2ff263f8e696ea5ba23b5f077a3097
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:70ca800767142e6bab8fdec6312f825158bbd37964a03cd34841af0e3689d14a
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:8a73858eaa29d48ca0f658ee8681bfde0c8e1ba9619140b39b4b498a191bdb96
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:8782a2634ae3ce598662754375abcc84e71bbddd98b190a6f0e4c6003b8c7399
+      members:
+        rpms: []
+        images:
+          - distgit_key: oc-mirror-plugin
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: oc-mirror-plugin-container-v4.15.0-202611281732.p2.gdd5160c.assembly.stream.el9
+          - distgit_key: ose-cluster-autoscaler-operator
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: ose-cluster-autoscaler-operator-container-v4.15.0-202611281732.p2.g091858c.assembly.stream.el9
+          - distgit_key: ose-cluster-openshift-controller-manager-operator
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: ose-cluster-openshift-controller-manager-operator-container-v4.15.0-202611281732.p2.g1ae0ba7.assembly.stream.el9
+          - distgit_key: csi-driver-manila
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: csi-driver-manila-container-v4.15.0-202611281732.p2.g88bc468.assembly.stream.el9
+          - distgit_key: ose-cluster-image-registry-operator
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: ose-cluster-image-registry-operator-container-v4.15.0-202611281732.p2.g8558f47.assembly.stream.el9
+          - distgit_key: ose-cloud-credential-operator
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: ose-cloud-credential-operator-container-v4.15.0-202611281732.p2.g40ceb93.assembly.stream.el8
+          - distgit_key: ose-containernetworking-plugins
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: ose-containernetworking-plugins-container-v4.15.0-202611281732.p2.gffce799.assembly.stream.el8
+          - distgit_key: multus-cni
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: multus-cni-container-v4.15.0-202611281732.p2.gd7c5949.assembly.stream.el8
+          - distgit_key: openshift-enterprise-hyperkube
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: openshift-enterprise-hyperkube-container-v4.15.0-202611281732.p2.g649b2be.assembly.stream.el9
+          - distgit_key: prometheus-operator-admission-webhook
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: prometheus-operator-admission-webhook-container-v4.15.0-202611281732.p2.gd4b95df.assembly.stream.el9
+          - distgit_key: baremetal-runtimecfg
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: ose-baremetal-runtimecfg-container-v4.15.0-202611281732.p2.g961b108.assembly.stream.el9
+          - distgit_key: ose-cluster-kube-apiserver-operator
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: ose-cluster-kube-apiserver-operator-container-v4.15.0-202611281732.p2.g73bc484.assembly.stream.el9
   4.15.71:
     assembly:
       type: standard
