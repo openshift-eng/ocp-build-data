@@ -24,6 +24,11 @@ releases:
           env: stage
         release_date: 2027-Feb-01
         upgrades: 5.0.0,5.0.1,5.0.2,5.0.3,5.0.9,5.1.0-ec.0,5.1.0-ec.1,5.1.0-ec.2,5.1.0-ec.3
+        dependencies:
+          rpms:
+            - el9: kernel-5.14.0-687.70.1.el9_8
+              why: Pin kernel to match RHCOS build 5.1.9.8.202612010530-0 in nightly 5.1.0-0.nightly-2026-12-01-222833
+              non_gc_tag: hotfix
       rhcos:
         rhel-coreos:
           images:
@@ -66,7 +71,7 @@ releases:
             why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
             metadata:
               is:
-                nvr: driver-toolkit-rhel10-container-v5.1.0-202611090058.p2.gb63b175.assembly.stream.el10
+                nvr: driver-toolkit-rhel10-container-v5.1.0-202612011914.p2.gf94eab1.assembly.stream.el10
           - distgit_key: driver-toolkit
             why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
             metadata:
