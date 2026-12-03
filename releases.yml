@@ -2,6 +2,13 @@ releases:
   5.0.4:
     assembly:
       type: standard
+      permits:
+        - code: MISMATCHED_RPM_IMAGE_SIBLINGS
+          component: openshift
+        - code: EMBARGOED_CONTENT
+          component: openshift-enterprise-hyperkube
+        - code: EMBARGOED_CONTENT
+          component: operator-lifecycle-manager
       basis:
         assembly: "5.0.3"
         reference_releases!: {}
