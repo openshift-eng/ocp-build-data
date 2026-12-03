@@ -34,9 +34,9 @@ content:
       match: "LABEL architecture=${TARGETARCH}"
       replacement: ""
     - action: replace
-      match: 'RUN --mount=type=bind,target=/run/src --mount=type=secret,id=yumrepos,target=/run/src/secret.repo /run/src/build-node-image.sh'
+      match: 'RUN --mount=type=bind,target=/run/src --mount=type=secret,id=yumrepos,target=/run/yumrepos.repo /run/src/build-node-image.sh'
       replacement: |
-        RUN --mount=type=bind,target=/run/src --mount=type=secret,id=yumrepos,target=/run/src/secret.repo \
+        RUN --mount=type=bind,target=/run/src --mount=type=secret,id=yumrepos,target=/run/yumrepos.repo \
             export YUM_REPO_NAMES="$YUM_REPO_NAMES,rhel-10-server-ose-rpms-$(uname -m)" && \
             /run/src/build-node-image.sh
 distgit:
