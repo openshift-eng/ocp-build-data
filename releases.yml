@@ -1,4 +1,16 @@
 releases:
+  art26861:
+    assembly:
+      type: custom
+      basis:
+        hotfix_previous_assembly: "5.0.1"
+      members:
+        images:
+          - distgit_key: openshift-enterprise-hyperkube
+            why: SUPPORTEX-34186 / ACCELFIX-761 hotfix - hyperkube built from openshift/kubernetes#2881 (release-5.0 commit baf5ddec) for FIPS kube-apiserver audit-ID overhead fix. DO NOT MERGE - replace nvr with real build.
+            metadata:
+              is:
+                nvr: PLACEHOLDER-hyperkube-nvr-build-from-pr2881-baf5ddec
   5.0.3:
     assembly:
       type: standard
