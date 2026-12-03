@@ -1,4 +1,47 @@
 releases:
+  5.0.4:
+    assembly:
+      type: standard
+      basis:
+        assembly: "5.0.3"
+        reference_releases!: {}
+      group:
+        advisories!: {}
+        release_jira: ART-0
+        shipment!: {}
+        release_date: 2026-Dec-08
+        upgrades: 4.22.17,4.22.18,4.22.19,4.22.20,4.22.21,4.22.22,4.22.23,4.22.24,5.0.0,5.0.1,5.0.2,5.0.3
+        public_upstreams:
+          - private: https://github.com/openshift-priv/kubernetes
+            public: https://github.com/openshift/kubernetes
+            public_branch: release-5.0
+          - private: https://github.com/openshift-priv/operator-framework-olm
+            public: https://github.com/openshift/operator-framework-olm
+            public_branch: release-5.0
+      members:
+        images:
+          - distgit_key: openshift-enterprise-hyperkube
+            why: Pin the private Kubernetes hotfix build.
+            metadata:
+              is:
+                nvr: openshift-enterprise-hyperkube-container-v5.0.0-202612021726.p3.g87a3a38.assembly.art2026120101.el9
+              content:
+                source:
+                  allow_mismatched_siblings: true
+                  git:
+                    branch:
+                      target: "87a3a38da8eaf333b3b3bfe7aa7f2b46eaf8b426"
+          - distgit_key: operator-lifecycle-manager
+            why: Pin the private OLM hotfix build.
+            metadata:
+              is:
+                nvr: operator-lifecycle-manager-container-v5.0.0-202612022001.p3.gdc352e0.assembly.art2026120101.el9
+              content:
+                source:
+                  allow_mismatched_siblings: true
+                  git:
+                    branch:
+                      target: "dc352e01f80738f71eee28550fb9c05fe53457e3"
   art26861:
     assembly:
       type: custom
