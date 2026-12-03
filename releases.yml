@@ -1,4 +1,43 @@
 releases:
+  art26861:
+    assembly:
+      type: custom
+      basis:
+        assembly: 5.0.1
+        reference_releases!: {}
+      permits:
+        # Only hyperkube takes the PR fix; keep the GA openshift RPM unchanged.
+        - code: MISMATCHED_RPM_IMAGE_SIBLINGS
+          component: openshift
+      group:
+        arches!:
+          - x86_64
+        konflux:
+          arches!:
+            - x86_64
+        advisories!: {}
+        shipment!: {}
+        microshift_bootc_shipment!: {}
+        release_jira: ART-26861
+        release_date-: ""
+        upgrades: 5.0.1
+        public_upstreams:
+          - private: https://github.com/openshift-priv/kubernetes
+            public: https://github.com/openshift/kubernetes
+            public_branch: release-5.0
+      members:
+        images:
+          - distgit_key: openshift-enterprise-hyperkube
+            why: Pin the successful hyperkube rebuild from Jenkins ocp4-konflux/52025 for ART-26861.
+            metadata:
+              is:
+                nvr: openshift-enterprise-hyperkube-container-v5.0.0-202612031305.p2.gbaf5dde.assembly.art26861.el9
+              base_image_release:
+                force: false
+                enabled: false
+              content:
+                source:
+                  allow_mismatched_siblings: true
   5.0.3:
     assembly:
       type: standard
