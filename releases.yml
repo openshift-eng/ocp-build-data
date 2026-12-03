@@ -23,18 +23,16 @@ releases:
       members:
         images:
           - distgit_key: openshift-enterprise-hyperkube
-            why: Build the public fix from https://github.com/openshift/kubernetes/pull/2881 for ART-26861.
+            why: Pin the successful hyperkube rebuild from Jenkins ocp4-konflux/52025 for ART-26861.
             metadata:
+              is:
+                nvr: openshift-enterprise-hyperkube-container-v5.0.0-202612031305.p2.gbaf5dde.assembly.art26861.el9
               base_image_release:
                 force: false
                 enabled: false
               content:
                 source:
                   allow_mismatched_siblings: true
-                  git:
-                    url_pull: https://github.com/sdodson/kubernetes.git
-                    branch:
-                      target: baf5ddec628d40659f946b0ed23d172f344e66f3
   5.0.3:
     assembly:
       type: standard
