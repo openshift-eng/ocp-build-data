@@ -37,6 +37,13 @@ name_in_bundle: gcp-filestore-csi-driver-rhel8-operator
 owners:
 - aos-storage-staff@redhat.com
 update-csv:
+  art_yaml_overrides:
+    - name: MAJOR
+      value: 5
+      search_only: true
+    - name: MINOR
+      value: 0
+      search_only: true
   bundle-dir: stable
   manifests-dir: config/manifests/
   registry: image-registry.openshift-imageregistry.svc:5000

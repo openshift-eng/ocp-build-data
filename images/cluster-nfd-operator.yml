@@ -28,6 +28,13 @@ name_in_bundle: cluster-nfd-operator
 owners:
 - edge-kmm@redhat.com
 update-csv:
+  art_yaml_overrides:
+    - name: MAJOR
+      value: 5
+      search_only: true
+    - name: MINOR
+      value: 0
+      search_only: true
   bundle-dir: stable/manifests/
   manifests-dir: manifests/
   registry: image-registry.openshift-image-registry.svc:5000
