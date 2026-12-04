@@ -59,7 +59,12 @@ releases:
             s390x: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:ad947f18e1c1cc4a47e98dc439d4379c41817adeee28ab4062144449e5c7d314
             ppc64le: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:b3b464aae93302e8ee9322236e5f7d880ec2995dd95b6bdf6d9f073cdf95c3c6
       members:
-        rpms: []
+        rpms:
+          - distgit_key: microshift
+            why: Pin microshift to assembly
+            metadata:
+              is:
+                el9: microshift-5.1.0~rc.0-202612041343.p0.g668b4b8.assembly.rc.0.el9
         images:
           - distgit_key: ose-cluster-openshift-controller-manager-operator
             why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
