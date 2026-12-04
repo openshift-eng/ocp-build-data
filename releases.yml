@@ -2,6 +2,9 @@ releases:
   rc.0:
     assembly:
       type: candidate
+      permits:
+        - code: MISMATCHED_SIBLINGS
+          component: driver-toolkit-rhel10
       basis:
         time: "2026-12-01T21:30:15+00:00"
         reference_releases:
@@ -71,7 +74,7 @@ releases:
             why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
             metadata:
               is:
-                nvr: driver-toolkit-rhel10-container-v5.1.0-202612011914.p2.gf94eab1.assembly.stream.el10
+                nvr: driver-toolkit-rhel10-container-v5.1.0-202611090058.p2.gb63b175.assembly.stream.el10
           - distgit_key: driver-toolkit
             why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
             metadata:
