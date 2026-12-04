@@ -33,6 +33,13 @@ name_in_bundle: local-storage-operator
 owners:
 - aos-storage-staff@redhat.com
 update-csv:
+  art_yaml_overrides:
+    - name: MAJOR
+      value: 5
+      search_only: true
+    - name: MINOR
+      value: 0
+      search_only: true
   bundle-dir: 'stable/'
   channel: stable
   manifests-dir: config/manifests

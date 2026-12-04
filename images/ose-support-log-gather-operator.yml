@@ -34,6 +34,13 @@ name_in_bundle: support-log-gather-operator
 owners:
 - openshift-oap-tech-team@redhat.com
 update-csv:
+  art_yaml_overrides:
+    - name: MAJOR
+      value: 5
+      search_only: true
+    - name: MINOR
+      value: 0
+      search_only: true
   bundle-dir: 'stable/'
   manifests-dir: bundle/manifests/
   registry: image-registry.openshift-image-registry.svc:5000
