@@ -138,6 +138,20 @@ repos:
     reposync:
       enabled: false
 
+  # RHEL 9.9 GA appstream: provides rust-toolset 1.97.1, needed to build goose
+  # (rust-version >= 1.95, cfg_select) in mta-agent-base. 9.9 has no e4s/eus
+  # variant yet; used as a build-time-only repo for that single image.
+  rhel-99-appstream-rpms:
+    conf:
+      baseurl:
+        aarch64: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9.9/aarch64/appstream/os/
+        x86_64: https://rhsm-pulp.corp.redhat.com/content/dist/rhel9/9.9/x86_64/appstream/os/
+    content_set:
+      default: rhel-9-for-x86_64-appstream-rpms__9_DOT_9
+      aarch64: rhel-9-for-aarch64-appstream-rpms__9_DOT_9
+    reposync:
+      enabled: false
+
   rhel-98-codeready-builder-rpms:
     conf:
       baseurl:

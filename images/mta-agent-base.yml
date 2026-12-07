@@ -25,9 +25,10 @@ content:
               && apt-get update && apt-get install -y build-essential git cmake pkg-config libssl-dev libclang-dev clang libdbus-1-dev libxcb1-dev perl \
               && rm -rf /var/lib/apt/lists/*
         replacement: |-
-          # rust-toolset (AppStream) provides Rust 1.92.0 on RHEL 9.8, which is the
-          # highest available via RPM. goose declares rust-version = "1.94.1" but we
-          # override the MSRV gate with --ignore-rust-version (see cargo build step below).
+          # rust-toolset resolves to the newest version across enabled repos: 1.97.1
+          # from the RHEL 9.9 appstream repo (rhel-99-appstream-rpms), since goose
+          # (>= v1.62) declares rust-version = "1.95.0" and its deps (rustyline 19,
+          # cfg_select) require rustc > 1.92.0. RHEL 9.8 e4s tops out at 1.92.0.
           RUN dnf install -y \
               gcc gcc-c++ git cmake pkgconfig openssl-devel clang clang-devel dbus-devel libxcb-devel perl \
               rust-toolset \
@@ -37,9 +38,9 @@ content:
         replacement: "# cargo from rpm is already on PATH"
       - action: replace
         match: 'RUN cargo build --release -p goose-cli --bin goose \'
-        # --ignore-rust-version bypasses the MSRV gate (goose declares rust-version = "1.94.1"
-        # but RHEL 9.8 tops out at 1.92.0 via rust-toolset). The build will still fail if goose
-        # actually uses a language feature introduced after 1.92.0, which surfaces a clear error.
+        # --ignore-rust-version bypasses the MSRV gate as a belt-and-suspenders measure;
+        # rust-toolset 1.97.1 (RHEL 9.9 appstream) already exceeds goose's rust-version
+        # (1.95.0). The build will still fail if goose uses a feature newer than 1.97.1.
         # NOTE: do NOT rm .cargo/config.toml — cachi2 overwrites it during prefetch to set
         # up the offline registry. Removing it would break hermetic cargo builds.
         # --no-default-features drops the code-mode feature, which pulls in pctx_executor →
@@ -64,6 +65,7 @@ delivery:
   delivery_repo_names:
   - mta/mta-agent-base-rhel9
 enabled_repos:
+- rhel-99-appstream-rpms
 - rhel-98-appstream-rpms
 - rhel-98-baseos-rpms
 - rhel-98-codeready-builder-rpms
