@@ -1,0 +1,36 @@
+cachito:
+  enabled: true
+  packages:
+    gomod:
+    - path: .
+content:
+  source:
+    pkg_managers:
+    - gomod
+    dockerfile: operator/Containerfile.operator
+    git:
+      branch:
+        target: release-2.16
+      url: git@github.com:openshift-priv/stolostron-multicluster-global-hub.git
+      web: https://github.com/stolostron/multicluster-global-hub
+distgit:
+  component: glo-multicluster-global-hub-operator-container
+  branch: rhaos-{MAJOR}.{MINOR}-rhel-9
+delivery:
+  delivery_repo_names:
+  - multicluster-globalhub/multicluster-globalhub-rhel9-operator
+dependents:
+- multicluster-global-hub-operator-bundle
+enabled_repos:
+- rhel-9-baseos-rpms
+- rhel-9-appstream-rpms
+from:
+  builder:
+  - stream: rhel-9-golang
+  member: base-rhel9
+name: multicluster-globalhub/multicluster-globalhub-rhel9-operator
+owners:
+- acm-cicd@redhat.com
+jira:
+  project: ACM
+  component: glo-multicluster-global-hub-operator-container
