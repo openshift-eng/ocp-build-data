@@ -1,4 +1,4 @@
-FROM registry.ci.openshift.org/ocp/builder:rhel-9-golang-1.26-openshift-5.0
+FROM registry.ci.openshift.org/ocp/builder:rhel-9-golang-1.27-openshift-5.1
 USER root
 
 RUN dnf -y install python3 jq gettext python3-pyyaml \
