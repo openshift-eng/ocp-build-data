@@ -1,1 +1,199 @@
----
+releases:
+  2.10.9:
+    assembly:
+      type: standard
+      basis:
+        fbc_pullspecs:
+          '4.17': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:d3ecb0d1bafa8f68d137b0add81ec6079cfbf92feefe8c41d9b40e15935d90e7
+          '4.18': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:7518f0f3486b867f90497a7c7d77a549bed64300e51ceab52df8898511c4e92d
+          '4.19': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:e61c7758929a0992e1af8a1ba585d4f539806b92dacacf07bd880423e75d7b84
+          '4.20': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:6cce36bbd456c2721a0aa2cf926936b3bc6d84e0f26ba7ac266ca55b97f55c1d
+          '4.21': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:b58050c27ee53c39b0e7ce6489da7ed682a7c10275c693f0d93a1c1c6f8a2f88
+      members:
+        images:
+          - distgit_key: addon-manager
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-addon-manager-container-2.10.9-202612041709.p2.g0cb5f79.assembly.stream.el9
+          - distgit_key: assisted-image-service
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-assisted-image-service-container-2.10.9-202612041709.p2.g008732d.assembly.stream.el9
+          - distgit_key: assisted-installer
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-assisted-installer-container-2.10.9-202612041709.p2.g260bb91.assembly.stream.el9
+          - distgit_key: assisted-installer-agent
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-assisted-installer-agent-container-2.10.9-202612050211.p2.g37c1f72.assembly.stream.el9
+          - distgit_key: assisted-installer-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-assisted-installer-controller-container-2.10.9-202612041709.p2.g260bb91.assembly.stream.el9
+          - distgit_key: assisted-service-9
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-assisted-service-9-container-2.10.9-202612050415.p2.g8e2931f.assembly.stream.el9
+          - distgit_key: backplane-must-gather
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-backplane-must-gather-container-2.10.9-202612041709.p2.g1751ea4.assembly.stream.el9
+          - distgit_key: backplane-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-backplane-operator-container-2.10.9-202612051412.p2.g3569661.assembly.stream.el9
+          - distgit_key: capoa-bootstrap
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-capoa-bootstrap-container-2.10.9-202612050211.p2.g54a9362.assembly.stream.el9
+          - distgit_key: capoa-control-plane
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-capoa-control-plane-container-2.10.9-202612050211.p2.g54a9362.assembly.stream.el9
+          - distgit_key: cluster-api-provider-agent
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-cluster-api-provider-agent-container-2.10.9-202612041709.p2.ge5ab1d2.assembly.stream.el9
+          - distgit_key: cluster-api-provider-aws
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-cluster-api-provider-aws-container-2.10.9-202612041709.p2.gb11a3fd.assembly.stream.el9
+          - distgit_key: cluster-api-provider-kubevirt
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-cluster-api-provider-kubevirt-container-2.10.9-202612041709.p2.g141805b.assembly.stream.el9
+          - distgit_key: cluster-api-webhook-config
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-cluster-api-webhook-config-container-2.10.9-202612041709.p2.g651aaff.assembly.stream.el9
+          - distgit_key: cluster-curator-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-cluster-curator-controller-container-2.10.9-202612041709.p2.g79ab897.assembly.stream.el9
+          - distgit_key: cluster-image-set-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-cluster-image-set-controller-container-2.10.9-202612041709.p2.g96a2006.assembly.stream.el9
+          - distgit_key: cluster-proxy
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-cluster-proxy-container-2.10.9-202612041709.p2.gea39110.assembly.stream.el9
+          - distgit_key: cluster-proxy-addon
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-cluster-proxy-addon-container-2.10.9-202612041709.p2.g0cbc5cf.assembly.stream.el9
+          - distgit_key: clusterclaims-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-clusterclaims-controller-container-2.10.9-202612041709.p2.ge16927e.assembly.stream.el9
+          - distgit_key: clusterlifecycle-state-metrics
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-clusterlifecycle-state-metrics-container-2.10.9-202612041709.p2.g8065354.assembly.stream.el9
+          - distgit_key: console-mce
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-console-mce-container-2.10.9-202612041709.p2.g06afadd.assembly.stream.el9
+          - distgit_key: discovery-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-discovery-operator-container-2.10.9-202612041709.p2.g30a094c.assembly.stream.el9
+          - distgit_key: hive
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-hive-container-2.10.9-202612051412.p2.gb8355d6.assembly.stream.el9
+          - distgit_key: hypershift-addon-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-hypershift-addon-operator-container-2.10.9-202612041709.p2.g16d76bb.assembly.stream.el9
+          - distgit_key: hypershift-cli
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-hypershift-cli-container-2.10.9-202612041709.p2.g183a8a9.assembly.stream.el9
+          - distgit_key: hypershift-release
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-hypershift-release-container-2.10.9-202612041709.p2.g183a8a9.assembly.stream.el9
+          - distgit_key: image-based-install-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-image-based-install-operator-container-2.10.9-202612041709.p2.g66d1425.assembly.stream.el9
+          - distgit_key: kube-rbac-proxy
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-kube-rbac-proxy-container-2.10.9-202612041709.p2.g99b78e0.assembly.stream.el9
+          - distgit_key: managed-serviceaccount
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-managed-serviceaccount-container-2.10.9-202612041709.p2.g5660c7c.assembly.stream.el9
+          - distgit_key: managedcluster-import-controller-addon
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-managedcluster-import-controller-container-2.10.9-202612041709.p2.g42f92a7.assembly.stream.el9
+          - distgit_key: multicloud-manager
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-multicloud-manager-container-2.10.9-202612041709.p2.gd06e443.assembly.stream.el9
+          - distgit_key: placement
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-placement-container-2.10.9-202612041709.p2.g0cb5f79.assembly.stream.el9
+          - distgit_key: provider-credential-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-provider-credential-controller-container-2.10.9-202612041709.p2.g8d679da.assembly.stream.el9
+          - distgit_key: registration
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-registration-container-2.10.9-202612041709.p2.g0cb5f79.assembly.stream.el9
+          - distgit_key: registration-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-registration-operator-container-2.10.9-202612041709.p2.g0cb5f79.assembly.stream.el9
+          - distgit_key: work
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-work-container-2.10.9-202612041709.p2.g0cb5f79.assembly.stream.el9
+      group:
+        shipment:
+          advisories:
+            - kind: image
+            - kind: fbc
+          mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1320
