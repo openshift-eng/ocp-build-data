@@ -5,3 +5,37 @@ releases:
       group:
         shipment:
           mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1152
+  1.4.5:
+    assembly:
+      type: standard
+      basis:
+        fbc_pullspecs:
+          '4.18': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:0871aa3ef4e45dfd10e284ac7c3fb628f30eaa9fcb57a555d91c10af8661ffda
+          '4.19': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:335c93a9bec35aa0af3855bef7c60565fa0bb7e6da9f6dafa53e2c8afae3e2d7
+          '4.20': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:4aa5879e538de1bcbd3e642fac45e2e2c25ebf10cff8b73ad031bd3aeb88784c
+          '4.21': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:2d6f6a70f8fb83e5764f3d58831d644d76fc6268272ad134d00e3aed9ba513fd
+          '4.22': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:418a7e89bccc8f0c8a982332950f46624ad1e5556d65e35f7718f207589a1898
+          '5.0': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:5534b3e02e0c064670bc87250f44c951cce3cfa7207f9f1c196665662edf6d1b
+      members:
+        images:
+          - distgit_key: kueue
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: kueue-container-1.4.5-202612041611.p2.gba06a73.assembly.stream.el9
+          - distgit_key: kueue-must-gather
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: kueue-must-gather-container-1.4.5-202612041611.p2.gba06a73.assembly.stream.el9
+          - distgit_key: kueue-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: kueue-operator-container-1.4.5-202612041611.p2.gba06a73.assembly.stream.el9
+      group:
+        shipment:
+          advisories:
+            - kind: image
+            - kind: fbc
+          mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1324
