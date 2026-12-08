@@ -1,1 +1,359 @@
----
+releases:
+  2.6.17:
+    assembly:
+      type: standard
+      basis:
+        fbc_pullspecs:
+          '4.12': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:8b4904be59724886b48ae7ee321a00cf2d4089e4f78add6fb2b40fcb2f3ca737
+          '4.13': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:96cef8b21696ecf1b0d2435e57d00780011b2a1d0393f231f98cb2292c3efbb7
+          '4.14': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:f2756f19c682fcc1382a2d895aa59126114dd4e828ad7f815c73972b142d8191
+          '4.15': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:19d5770531eb53a27def532e6805d85d2d8991aba6f973dc214399a7d9e88385
+          '4.16': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:9e749eb3454b1ba7200bb27dbf3e8d5e384af550cfd40c9d6202488e8f039afe
+          '4.17': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:f87335741cfdb46429edc09502623aa08b4c82c8646cde91a44185f7d027c64a
+      members:
+        images:
+          - distgit_key: addon-manager
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-addon-manager-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+          - distgit_key: assisted-service-9
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-assisted-service-9-container-2.6.17-202612071409.p2.g1ca9794.assembly.stream.el9
+          - distgit_key: backplane-must-gather
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-backplane-must-gather-container-2.6.17-202612071813.p2.g33b08ee.assembly.stream.el9
+          - distgit_key: backplane-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-backplane-operator-container-2.6.17-202612071813.p2.g936dd8b.assembly.stream.el9
+          - distgit_key: cluster-api-provider-agent
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-cluster-api-provider-agent-container-2.6.17-202612071409.p2.g9b5454e.assembly.stream.el9
+          - distgit_key: cluster-api-provider-kubevirt
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-cluster-api-provider-kubevirt-container-2.6.17-202612071409.p2.g6827b51.assembly.stream.el9
+          - distgit_key: cluster-curator-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-cluster-curator-controller-container-2.6.17-202612071409.p2.ge9e6ea5.assembly.stream.el9
+          - distgit_key: cluster-image-set-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-cluster-image-set-controller-container-2.6.17-202612071409.p2.g07586b4.assembly.stream.el9
+          - distgit_key: cluster-proxy
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-cluster-proxy-container-2.6.17-202612071409.p2.gb26ece0.assembly.stream.el9
+          - distgit_key: cluster-proxy-addon
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-cluster-proxy-addon-container-2.6.17-202612071409.p2.g69ad596.assembly.stream.el9
+          - distgit_key: clusterclaims-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-clusterclaims-controller-container-2.6.17-202612071409.p2.g58a7422.assembly.stream.el9
+          - distgit_key: clusterlifecycle-state-metrics
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-clusterlifecycle-state-metrics-container-2.6.17-202612071409.p2.g8f27b77.assembly.stream.el9
+          - distgit_key: console-mce
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-console-mce-container-2.6.17-202612041717.p2.g6bb0395.assembly.stream.el9
+          - distgit_key: discovery-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-discovery-operator-container-2.6.17-202612041717.p2.g39eb2bc.assembly.stream.el9
+          - distgit_key: hive
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-hive-container-2.6.17-202612071813.p2.gb8355d6.assembly.stream.el9
+          - distgit_key: hypershift-addon-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-hypershift-addon-operator-container-2.6.17-202612071409.p2.g281a5b6.assembly.stream.el9
+          - distgit_key: hypershift-cli
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-hypershift-cli-container-2.6.17-202612041717.p2.g2b2baf2.assembly.stream.el9
+          - distgit_key: hypershift-release
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-hypershift-release-container-2.6.17-202612071409.p2.g2b2baf2.assembly.stream.el9
+          - distgit_key: image-based-install-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-image-based-install-operator-container-2.6.17-202612071409.p2.g4e93b5e.assembly.stream.el9
+          - distgit_key: kube-rbac-proxy
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-kube-rbac-proxy-container-2.6.17-202612071409.p2.g0ef2b94.assembly.stream.el9
+          - distgit_key: managed-serviceaccount
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-managed-serviceaccount-container-2.6.17-202612071409.p2.ga3dc843.assembly.stream.el9
+          - distgit_key: managedcluster-import-controller-addon
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-managedcluster-import-controller-container-2.6.17-202612071409.p2.g7577f56.assembly.stream.el9
+          - distgit_key: multicloud-manager
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-multicloud-manager-container-2.6.17-202612071409.p2.g32be0e7.assembly.stream.el9
+          - distgit_key: placement
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-placement-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+          - distgit_key: provider-credential-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-provider-credential-controller-container-2.6.17-202612071409.p2.g7088923.assembly.stream.el9
+          - distgit_key: registration
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-registration-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+          - distgit_key: registration-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-registration-operator-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+          - distgit_key: work
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mce-work-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+      group:
+        shipment:
+          advisories:
+            - kind: image
+            - kind: fbc
+          mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1315
+        fbc_builds:
+          '4.16':
+            backplane-operator:
+              nvr: backplane-operator-fbc-2.6.17-20261207200746.ocp4.16
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:9e749eb3454b1ba7200bb27dbf3e8d5e384af550cfd40c9d6202488e8f039afe
+              operand_nvrs:
+                - mce-addon-manager-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-assisted-service-9-container-2.6.17-202612071409.p2.g1ca9794.assembly.stream.el9
+                - mce-backplane-must-gather-container-2.6.17-202612071813.p2.g33b08ee.assembly.stream.el9
+                - mce-backplane-operator-container-2.6.17-202612071813.p2.g936dd8b.assembly.stream.el9
+                - mce-cluster-api-provider-agent-container-2.6.17-202612071409.p2.g9b5454e.assembly.stream.el9
+                - mce-cluster-api-provider-kubevirt-container-2.6.17-202612071409.p2.g6827b51.assembly.stream.el9
+                - mce-cluster-curator-controller-container-2.6.17-202612071409.p2.ge9e6ea5.assembly.stream.el9
+                - mce-cluster-image-set-controller-container-2.6.17-202612071409.p2.g07586b4.assembly.stream.el9
+                - mce-cluster-proxy-addon-container-2.6.17-202612071409.p2.g69ad596.assembly.stream.el9
+                - mce-cluster-proxy-container-2.6.17-202612071409.p2.gb26ece0.assembly.stream.el9
+                - mce-clusterclaims-controller-container-2.6.17-202612071409.p2.g58a7422.assembly.stream.el9
+                - mce-clusterlifecycle-state-metrics-container-2.6.17-202612071409.p2.g8f27b77.assembly.stream.el9
+                - mce-console-mce-container-2.6.17-202612041717.p2.g6bb0395.assembly.stream.el9
+                - mce-discovery-operator-container-2.6.17-202612041717.p2.g39eb2bc.assembly.stream.el9
+                - mce-hive-container-2.6.17-202612071813.p2.gb8355d6.assembly.stream.el9
+                - mce-hypershift-addon-operator-container-2.6.17-202612071409.p2.g281a5b6.assembly.stream.el9
+                - mce-hypershift-cli-container-2.6.17-202612041717.p2.g2b2baf2.assembly.stream.el9
+                - mce-hypershift-release-container-2.6.17-202612071409.p2.g2b2baf2.assembly.stream.el9
+                - mce-image-based-install-operator-container-2.6.17-202612071409.p2.g4e93b5e.assembly.stream.el9
+                - mce-kube-rbac-proxy-container-2.6.17-202612071409.p2.g0ef2b94.assembly.stream.el9
+                - mce-managed-serviceaccount-container-2.6.17-202612071409.p2.ga3dc843.assembly.stream.el9
+                - mce-managedcluster-import-controller-container-2.6.17-202612071409.p2.g7577f56.assembly.stream.el9
+                - mce-multicloud-manager-container-2.6.17-202612071409.p2.g32be0e7.assembly.stream.el9
+                - mce-placement-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-provider-credential-controller-container-2.6.17-202612071409.p2.g7088923.assembly.stream.el9
+                - mce-registration-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-registration-operator-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-work-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+          '4.14':
+            backplane-operator:
+              nvr: backplane-operator-fbc-2.6.17-20261207200746.ocp4.14
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:f2756f19c682fcc1382a2d895aa59126114dd4e828ad7f815c73972b142d8191
+              operand_nvrs:
+                - mce-addon-manager-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-assisted-service-9-container-2.6.17-202612071409.p2.g1ca9794.assembly.stream.el9
+                - mce-backplane-must-gather-container-2.6.17-202612071813.p2.g33b08ee.assembly.stream.el9
+                - mce-backplane-operator-container-2.6.17-202612071813.p2.g936dd8b.assembly.stream.el9
+                - mce-cluster-api-provider-agent-container-2.6.17-202612071409.p2.g9b5454e.assembly.stream.el9
+                - mce-cluster-api-provider-kubevirt-container-2.6.17-202612071409.p2.g6827b51.assembly.stream.el9
+                - mce-cluster-curator-controller-container-2.6.17-202612071409.p2.ge9e6ea5.assembly.stream.el9
+                - mce-cluster-image-set-controller-container-2.6.17-202612071409.p2.g07586b4.assembly.stream.el9
+                - mce-cluster-proxy-addon-container-2.6.17-202612071409.p2.g69ad596.assembly.stream.el9
+                - mce-cluster-proxy-container-2.6.17-202612071409.p2.gb26ece0.assembly.stream.el9
+                - mce-clusterclaims-controller-container-2.6.17-202612071409.p2.g58a7422.assembly.stream.el9
+                - mce-clusterlifecycle-state-metrics-container-2.6.17-202612071409.p2.g8f27b77.assembly.stream.el9
+                - mce-console-mce-container-2.6.17-202612041717.p2.g6bb0395.assembly.stream.el9
+                - mce-discovery-operator-container-2.6.17-202612041717.p2.g39eb2bc.assembly.stream.el9
+                - mce-hive-container-2.6.17-202612071813.p2.gb8355d6.assembly.stream.el9
+                - mce-hypershift-addon-operator-container-2.6.17-202612071409.p2.g281a5b6.assembly.stream.el9
+                - mce-hypershift-cli-container-2.6.17-202612041717.p2.g2b2baf2.assembly.stream.el9
+                - mce-hypershift-release-container-2.6.17-202612071409.p2.g2b2baf2.assembly.stream.el9
+                - mce-image-based-install-operator-container-2.6.17-202612071409.p2.g4e93b5e.assembly.stream.el9
+                - mce-kube-rbac-proxy-container-2.6.17-202612071409.p2.g0ef2b94.assembly.stream.el9
+                - mce-managed-serviceaccount-container-2.6.17-202612071409.p2.ga3dc843.assembly.stream.el9
+                - mce-managedcluster-import-controller-container-2.6.17-202612071409.p2.g7577f56.assembly.stream.el9
+                - mce-multicloud-manager-container-2.6.17-202612071409.p2.g32be0e7.assembly.stream.el9
+                - mce-placement-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-provider-credential-controller-container-2.6.17-202612071409.p2.g7088923.assembly.stream.el9
+                - mce-registration-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-registration-operator-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-work-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+          '4.15':
+            backplane-operator:
+              nvr: backplane-operator-fbc-2.6.17-20261207200730.ocp4.15
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:19d5770531eb53a27def532e6805d85d2d8991aba6f973dc214399a7d9e88385
+              operand_nvrs:
+                - mce-addon-manager-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-assisted-service-9-container-2.6.17-202612071409.p2.g1ca9794.assembly.stream.el9
+                - mce-backplane-must-gather-container-2.6.17-202612071813.p2.g33b08ee.assembly.stream.el9
+                - mce-backplane-operator-container-2.6.17-202612071813.p2.g936dd8b.assembly.stream.el9
+                - mce-cluster-api-provider-agent-container-2.6.17-202612071409.p2.g9b5454e.assembly.stream.el9
+                - mce-cluster-api-provider-kubevirt-container-2.6.17-202612071409.p2.g6827b51.assembly.stream.el9
+                - mce-cluster-curator-controller-container-2.6.17-202612071409.p2.ge9e6ea5.assembly.stream.el9
+                - mce-cluster-image-set-controller-container-2.6.17-202612071409.p2.g07586b4.assembly.stream.el9
+                - mce-cluster-proxy-addon-container-2.6.17-202612071409.p2.g69ad596.assembly.stream.el9
+                - mce-cluster-proxy-container-2.6.17-202612071409.p2.gb26ece0.assembly.stream.el9
+                - mce-clusterclaims-controller-container-2.6.17-202612071409.p2.g58a7422.assembly.stream.el9
+                - mce-clusterlifecycle-state-metrics-container-2.6.17-202612071409.p2.g8f27b77.assembly.stream.el9
+                - mce-console-mce-container-2.6.17-202612041717.p2.g6bb0395.assembly.stream.el9
+                - mce-discovery-operator-container-2.6.17-202612041717.p2.g39eb2bc.assembly.stream.el9
+                - mce-hive-container-2.6.17-202612071813.p2.gb8355d6.assembly.stream.el9
+                - mce-hypershift-addon-operator-container-2.6.17-202612071409.p2.g281a5b6.assembly.stream.el9
+                - mce-hypershift-cli-container-2.6.17-202612041717.p2.g2b2baf2.assembly.stream.el9
+                - mce-hypershift-release-container-2.6.17-202612071409.p2.g2b2baf2.assembly.stream.el9
+                - mce-image-based-install-operator-container-2.6.17-202612071409.p2.g4e93b5e.assembly.stream.el9
+                - mce-kube-rbac-proxy-container-2.6.17-202612071409.p2.g0ef2b94.assembly.stream.el9
+                - mce-managed-serviceaccount-container-2.6.17-202612071409.p2.ga3dc843.assembly.stream.el9
+                - mce-managedcluster-import-controller-container-2.6.17-202612071409.p2.g7577f56.assembly.stream.el9
+                - mce-multicloud-manager-container-2.6.17-202612071409.p2.g32be0e7.assembly.stream.el9
+                - mce-placement-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-provider-credential-controller-container-2.6.17-202612071409.p2.g7088923.assembly.stream.el9
+                - mce-registration-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-registration-operator-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-work-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+          '4.12':
+            backplane-operator:
+              nvr: backplane-operator-fbc-2.6.17-20261207200658.ocp4.12
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:8b4904be59724886b48ae7ee321a00cf2d4089e4f78add6fb2b40fcb2f3ca737
+              operand_nvrs:
+                - mce-addon-manager-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-assisted-service-9-container-2.6.17-202612071409.p2.g1ca9794.assembly.stream.el9
+                - mce-backplane-must-gather-container-2.6.17-202612071813.p2.g33b08ee.assembly.stream.el9
+                - mce-backplane-operator-container-2.6.17-202612071813.p2.g936dd8b.assembly.stream.el9
+                - mce-cluster-api-provider-agent-container-2.6.17-202612071409.p2.g9b5454e.assembly.stream.el9
+                - mce-cluster-api-provider-kubevirt-container-2.6.17-202612071409.p2.g6827b51.assembly.stream.el9
+                - mce-cluster-curator-controller-container-2.6.17-202612071409.p2.ge9e6ea5.assembly.stream.el9
+                - mce-cluster-image-set-controller-container-2.6.17-202612071409.p2.g07586b4.assembly.stream.el9
+                - mce-cluster-proxy-addon-container-2.6.17-202612071409.p2.g69ad596.assembly.stream.el9
+                - mce-cluster-proxy-container-2.6.17-202612071409.p2.gb26ece0.assembly.stream.el9
+                - mce-clusterclaims-controller-container-2.6.17-202612071409.p2.g58a7422.assembly.stream.el9
+                - mce-clusterlifecycle-state-metrics-container-2.6.17-202612071409.p2.g8f27b77.assembly.stream.el9
+                - mce-console-mce-container-2.6.17-202612041717.p2.g6bb0395.assembly.stream.el9
+                - mce-discovery-operator-container-2.6.17-202612041717.p2.g39eb2bc.assembly.stream.el9
+                - mce-hive-container-2.6.17-202612071813.p2.gb8355d6.assembly.stream.el9
+                - mce-hypershift-addon-operator-container-2.6.17-202612071409.p2.g281a5b6.assembly.stream.el9
+                - mce-hypershift-cli-container-2.6.17-202612041717.p2.g2b2baf2.assembly.stream.el9
+                - mce-hypershift-release-container-2.6.17-202612071409.p2.g2b2baf2.assembly.stream.el9
+                - mce-image-based-install-operator-container-2.6.17-202612071409.p2.g4e93b5e.assembly.stream.el9
+                - mce-kube-rbac-proxy-container-2.6.17-202612071409.p2.g0ef2b94.assembly.stream.el9
+                - mce-managed-serviceaccount-container-2.6.17-202612071409.p2.ga3dc843.assembly.stream.el9
+                - mce-managedcluster-import-controller-container-2.6.17-202612071409.p2.g7577f56.assembly.stream.el9
+                - mce-multicloud-manager-container-2.6.17-202612071409.p2.g32be0e7.assembly.stream.el9
+                - mce-placement-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-provider-credential-controller-container-2.6.17-202612071409.p2.g7088923.assembly.stream.el9
+                - mce-registration-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-registration-operator-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-work-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+          '4.13':
+            backplane-operator:
+              nvr: backplane-operator-fbc-2.6.17-20261207200707.ocp4.13
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:96cef8b21696ecf1b0d2435e57d00780011b2a1d0393f231f98cb2292c3efbb7
+              operand_nvrs:
+                - mce-addon-manager-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-assisted-service-9-container-2.6.17-202612071409.p2.g1ca9794.assembly.stream.el9
+                - mce-backplane-must-gather-container-2.6.17-202612071813.p2.g33b08ee.assembly.stream.el9
+                - mce-backplane-operator-container-2.6.17-202612071813.p2.g936dd8b.assembly.stream.el9
+                - mce-cluster-api-provider-agent-container-2.6.17-202612071409.p2.g9b5454e.assembly.stream.el9
+                - mce-cluster-api-provider-kubevirt-container-2.6.17-202612071409.p2.g6827b51.assembly.stream.el9
+                - mce-cluster-curator-controller-container-2.6.17-202612071409.p2.ge9e6ea5.assembly.stream.el9
+                - mce-cluster-image-set-controller-container-2.6.17-202612071409.p2.g07586b4.assembly.stream.el9
+                - mce-cluster-proxy-addon-container-2.6.17-202612071409.p2.g69ad596.assembly.stream.el9
+                - mce-cluster-proxy-container-2.6.17-202612071409.p2.gb26ece0.assembly.stream.el9
+                - mce-clusterclaims-controller-container-2.6.17-202612071409.p2.g58a7422.assembly.stream.el9
+                - mce-clusterlifecycle-state-metrics-container-2.6.17-202612071409.p2.g8f27b77.assembly.stream.el9
+                - mce-console-mce-container-2.6.17-202612041717.p2.g6bb0395.assembly.stream.el9
+                - mce-discovery-operator-container-2.6.17-202612041717.p2.g39eb2bc.assembly.stream.el9
+                - mce-hive-container-2.6.17-202612071813.p2.gb8355d6.assembly.stream.el9
+                - mce-hypershift-addon-operator-container-2.6.17-202612071409.p2.g281a5b6.assembly.stream.el9
+                - mce-hypershift-cli-container-2.6.17-202612041717.p2.g2b2baf2.assembly.stream.el9
+                - mce-hypershift-release-container-2.6.17-202612071409.p2.g2b2baf2.assembly.stream.el9
+                - mce-image-based-install-operator-container-2.6.17-202612071409.p2.g4e93b5e.assembly.stream.el9
+                - mce-kube-rbac-proxy-container-2.6.17-202612071409.p2.g0ef2b94.assembly.stream.el9
+                - mce-managed-serviceaccount-container-2.6.17-202612071409.p2.ga3dc843.assembly.stream.el9
+                - mce-managedcluster-import-controller-container-2.6.17-202612071409.p2.g7577f56.assembly.stream.el9
+                - mce-multicloud-manager-container-2.6.17-202612071409.p2.g32be0e7.assembly.stream.el9
+                - mce-placement-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-provider-credential-controller-container-2.6.17-202612071409.p2.g7088923.assembly.stream.el9
+                - mce-registration-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-registration-operator-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-work-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+          '4.17':
+            backplane-operator:
+              nvr: backplane-operator-fbc-2.6.17-20261207200754.ocp4.17
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:f87335741cfdb46429edc09502623aa08b4c82c8646cde91a44185f7d027c64a
+              operand_nvrs:
+                - mce-addon-manager-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-assisted-service-9-container-2.6.17-202612071409.p2.g1ca9794.assembly.stream.el9
+                - mce-backplane-must-gather-container-2.6.17-202612071813.p2.g33b08ee.assembly.stream.el9
+                - mce-backplane-operator-container-2.6.17-202612071813.p2.g936dd8b.assembly.stream.el9
+                - mce-cluster-api-provider-agent-container-2.6.17-202612071409.p2.g9b5454e.assembly.stream.el9
+                - mce-cluster-api-provider-kubevirt-container-2.6.17-202612071409.p2.g6827b51.assembly.stream.el9
+                - mce-cluster-curator-controller-container-2.6.17-202612071409.p2.ge9e6ea5.assembly.stream.el9
+                - mce-cluster-image-set-controller-container-2.6.17-202612071409.p2.g07586b4.assembly.stream.el9
+                - mce-cluster-proxy-addon-container-2.6.17-202612071409.p2.g69ad596.assembly.stream.el9
+                - mce-cluster-proxy-container-2.6.17-202612071409.p2.gb26ece0.assembly.stream.el9
+                - mce-clusterclaims-controller-container-2.6.17-202612071409.p2.g58a7422.assembly.stream.el9
+                - mce-clusterlifecycle-state-metrics-container-2.6.17-202612071409.p2.g8f27b77.assembly.stream.el9
+                - mce-console-mce-container-2.6.17-202612041717.p2.g6bb0395.assembly.stream.el9
+                - mce-discovery-operator-container-2.6.17-202612041717.p2.g39eb2bc.assembly.stream.el9
+                - mce-hive-container-2.6.17-202612071813.p2.gb8355d6.assembly.stream.el9
+                - mce-hypershift-addon-operator-container-2.6.17-202612071409.p2.g281a5b6.assembly.stream.el9
+                - mce-hypershift-cli-container-2.6.17-202612041717.p2.g2b2baf2.assembly.stream.el9
+                - mce-hypershift-release-container-2.6.17-202612071409.p2.g2b2baf2.assembly.stream.el9
+                - mce-image-based-install-operator-container-2.6.17-202612071409.p2.g4e93b5e.assembly.stream.el9
+                - mce-kube-rbac-proxy-container-2.6.17-202612071409.p2.g0ef2b94.assembly.stream.el9
+                - mce-managed-serviceaccount-container-2.6.17-202612071409.p2.ga3dc843.assembly.stream.el9
+                - mce-managedcluster-import-controller-container-2.6.17-202612071409.p2.g7577f56.assembly.stream.el9
+                - mce-multicloud-manager-container-2.6.17-202612071409.p2.g32be0e7.assembly.stream.el9
+                - mce-placement-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-provider-credential-controller-container-2.6.17-202612071409.p2.g7088923.assembly.stream.el9
+                - mce-registration-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-registration-operator-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
+                - mce-work-container-2.6.17-202612071409.p2.gd783ece.assembly.stream.el9
