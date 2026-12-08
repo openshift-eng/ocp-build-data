@@ -1,4 +1,70 @@
 releases:
+  5.0.4:
+    assembly:
+      type: standard
+      permits:
+        - code: MISMATCHED_RPM_IMAGE_SIBLINGS
+          component: openshift
+        - code: EMBARGOED_CONTENT
+          component: openshift-enterprise-hyperkube
+        - code: EMBARGOED_CONTENT
+          component: operator-lifecycle-manager
+      basis:
+        assembly: "5.0.3"
+        reference_releases!: {}
+      group:
+        release_jira: ART-27005
+        release_date: 2026-Dec-08
+        upgrades: 4.22.17,4.22.18,4.22.19,4.22.20,4.22.21,4.22.22,4.22.23,4.22.24,4.22.25,5.0.0,5.0.1,5.0.2,5.0.3
+        public_upstreams:
+          - private: https://github.com/openshift-priv/kubernetes
+            public: https://github.com/openshift/kubernetes
+            public_branch: release-5.0
+          - private: https://github.com/openshift-priv/operator-framework-olm
+            public: https://github.com/openshift/operator-framework-olm
+            public_branch: release-5.0
+        shipment!:
+          advisories:
+            - kind: image
+              live_id: 108005
+          url: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1299
+        advisories!: {}
+        microshift_bootc_shipment!: {}
+      members:
+        images:
+          - distgit_key: openshift-enterprise-hyperkube
+            why: Pin the private Kubernetes hotfix build.
+            metadata:
+              is:
+                nvr: openshift-enterprise-hyperkube-container-v5.0.0-202612021726.p3.g87a3a38.assembly.art2026120101.el9
+              content:
+                source:
+                  allow_mismatched_siblings: true
+                  git:
+                    branch:
+                      target: "87a3a38da8eaf333b3b3bfe7aa7f2b46eaf8b426"
+          - distgit_key: operator-lifecycle-manager
+            why: Pin the private OLM hotfix build.
+            metadata:
+              is:
+                nvr: operator-lifecycle-manager-container-v5.0.0-202612031733.p3.g592d7a4.assembly.art2026120301.el9
+              content:
+                source:
+                  allow_mismatched_siblings: true
+                  git:
+                    branch:
+                      target: "592d7a4c6a775f3f065897287c9636fd22752962"
+      issues:
+        include:
+          - id: OCPBUGS-140752  # 5.0 OCPBUGS tracker for CVE-2026-124275
+          - id: OCPBUGS-148385  # 5.0 OCPBUGS tracker for CVE-2026-126533
+          - id: OCPBUGS-150356  # 5.0 OCPBUGS tracker for CVE-2026-141373
+          - id: OCPBUGS-146921  # 5.0 OCPBUGS tracker for CVE-2026-133354
+        exclude:
+          - id: OCPBUGS-86052
+          - id: OCPBUGS-134481
+          - id: OCPBUGS-138320
+          - id: OCPBUGS-141911
   art26861:
     assembly:
       type: custom
