@@ -253,3 +253,507 @@ releases:
             - kind: image
             - kind: fbc
           mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1286
+  2.17.6:
+    assembly:
+      type: standard
+      basis:
+        fbc_pullspecs:
+          '4.19': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:58e969220555d095ca82cab30001eb132e287c70bae09d19d6b0349c2fb826d5
+          '4.20': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:b0bed7699839c791157de95bc6a8ff03696a637efd2978a9bcf04fe8176115f8
+          '4.21': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:228ac33a30cbe72fcd13f5be574d8fb5dd498b269836e6ea18d06b7d2536398f
+          '4.22': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:183af11b9b9bdde791bcd97da084917a4db20cef83312e8efd0a5a5a108f60ef
+          '5.0': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:763ea18486c84623dcca8fa25ed685c186baca3a2ee321b2a2c3322697c1964b
+      members:
+        images:
+          - distgit_key: acm-cli
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-cli-container-2.17.6-202612090009.p2.g9bbc9ed.assembly.stream.el9
+          - distgit_key: cert-policy-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-cert-policy-controller-container-2.17.6-202612090009.p2.gb6c2ad3.assembly.stream.el9
+          - distgit_key: cluster-backup-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-cluster-backup-controller-container-2.17.6-202612090009.p2.ge91be83.assembly.stream.el9
+          - distgit_key: config-policy-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-config-policy-controller-container-2.17.6-202612090009.p2.g249ef3b.assembly.stream.el9
+          - distgit_key: console
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-console-container-2.17.6-202612090716.p2.gdda7857.assembly.stream.el9
+          - distgit_key: endpoint-monitoring-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-endpoint-monitoring-operator-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+          - distgit_key: governance-policy-addon-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-governance-policy-addon-controller-container-2.17.6-202612090009.p2.gf161be9.assembly.stream.el9
+          - distgit_key: governance-policy-framework-addon
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-governance-policy-framework-addon-container-2.17.6-202612090009.p2.g70d5c73.assembly.stream.el9
+          - distgit_key: governance-policy-propagator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-governance-policy-propagator-container-2.17.6-202612090009.p2.g8a1b9f2.assembly.stream.el9
+          - distgit_key: grafana
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-grafana-container-2.17.6-202612090009.p2.g0555aae.assembly.stream.el9
+          - distgit_key: grafana-dashboard-loader
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-grafana-dashboard-loader-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+          - distgit_key: insights-client
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-insights-client-container-2.17.6-202612090009.p2.g1e3a661.assembly.stream.el9
+          - distgit_key: insights-metrics
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-insights-metrics-container-2.17.6-202612090009.p2.g01d1c7d.assembly.stream.el9
+          - distgit_key: klusterlet-addon-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-klusterlet-addon-controller-container-2.17.6-202612090009.p2.g632b73c.assembly.stream.el9
+          - distgit_key: kube-rbac-proxy
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-kube-rbac-proxy-container-2.17.6-202612090009.p2.gd37784a.assembly.stream.el9
+          - distgit_key: kube-state-metrics
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-kube-state-metrics-container-2.17.6-202612090009.p2.g3b03315.assembly.stream.el9
+          - distgit_key: memcached-exporter
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-memcached-exporter-container-2.17.6-202612090009.p2.g4efbec6.assembly.stream.el9
+          - distgit_key: metrics-collector
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-metrics-collector-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+          - distgit_key: mtv-integrations
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-mtv-integrations-container-2.17.6-202612090009.p2.gff2893e.assembly.stream.el9
+          - distgit_key: multicloud-integrations
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-multicloud-integrations-container-2.17.6-202612090009.p2.g6c8c47e.assembly.stream.el9
+          - distgit_key: multicluster-observability-addon
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-multicluster-observability-addon-container-2.17.6-202612090009.p2.g25a4ec8.assembly.stream.el9
+          - distgit_key: multicluster-observability-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-multicluster-observability-operator-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+          - distgit_key: multicluster-operators-application
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-multicluster-operators-application-container-2.17.6-202612090009.p2.g5292fd3.assembly.stream.el9
+          - distgit_key: multicluster-operators-channel
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-multicluster-operators-channel-container-2.17.6-202612090009.p2.g52d844c.assembly.stream.el9
+          - distgit_key: multicluster-operators-subscription
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-multicluster-operators-subscription-container-2.17.6-202612090009.p2.g2efc9b2.assembly.stream.el9
+          - distgit_key: multicluster-role-assignment
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-multicluster-role-assignment-container-2.17.6-202612090009.p2.g59d3e20.assembly.stream.el9
+          - distgit_key: multiclusterhub-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-multiclusterhub-operator-container-2.17.6-202612090716.p2.ga77981e.assembly.stream.el9
+          - distgit_key: must-gather
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-must-gather-container-2.17.6-202612090009.p2.g4fd225a.assembly.stream.el9
+          - distgit_key: node-exporter
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-node-exporter-container-2.17.6-202612090009.p2.g983a125.assembly.stream.el9
+          - distgit_key: obo-prometheus-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-obo-prometheus-operator-container-2.17.6-202612090009.p2.gf00d24a.assembly.stream.el9
+          - distgit_key: observatorium
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-observatorium-container-2.17.6-202612090009.p2.g9bcc61d.assembly.stream.el9
+          - distgit_key: observatorium-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-observatorium-operator-container-2.17.6-202612090009.p2.ga651ff7.assembly.stream.el9
+          - distgit_key: prometheus
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-prometheus-container-2.17.6-202612090009.p2.gbd7956c.assembly.stream.el9
+          - distgit_key: prometheus-alertmanager
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-prometheus-alertmanager-container-2.17.6-202612090009.p2.g9dc3d72.assembly.stream.el9
+          - distgit_key: prometheus-config-reloader
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-prometheus-config-reloader-container-2.17.6-202612090009.p2.g04843d0.assembly.stream.el9
+          - distgit_key: prometheus-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-prometheus-operator-container-2.17.6-202612090009.p2.g04843d0.assembly.stream.el9
+          - distgit_key: rbac-query-proxy
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-rbac-query-proxy-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+          - distgit_key: search-collector
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-search-collector-container-2.17.6-202612090009.p2.gfd98e4e.assembly.stream.el9
+          - distgit_key: search-indexer
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-search-indexer-container-2.17.6-202612090009.p2.g43d239a.assembly.stream.el9
+          - distgit_key: search-v2-api
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-search-v2-api-container-2.17.6-202612090009.p2.gec2bcd3.assembly.stream.el9
+          - distgit_key: search-v2-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-search-v2-operator-container-2.17.6-202612090009.p2.g29ee502.assembly.stream.el9
+          - distgit_key: siteconfig
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-siteconfig-container-2.17.6-202612090009.p2.g0f13668.assembly.stream.el9
+          - distgit_key: submariner-addon
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-submariner-addon-container-2.17.6-202612090009.p2.g106f7d7.assembly.stream.el9
+          - distgit_key: thanos
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-thanos-container-2.17.6-202612090009.p2.gef91d04.assembly.stream.el9
+          - distgit_key: thanos-receive-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-thanos-receive-controller-container-2.17.6-202612090009.p2.g3cd3346.assembly.stream.el9
+          - distgit_key: volsync-addon-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-volsync-addon-controller-container-2.17.6-202612090009.p2.ge8395d8.assembly.stream.el9
+      group:
+        shipment:
+          advisories:
+            - kind: image
+            - kind: fbc
+          mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1345
+        fbc_builds:
+          '4.20':
+            multiclusterhub-operator:
+              nvr: multiclusterhub-operator-fbc-2.17.6-20261209084715.ocp4.20
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:b0bed7699839c791157de95bc6a8ff03696a637efd2978a9bcf04fe8176115f8
+              operand_nvrs:
+                - acm-cert-policy-controller-container-2.17.6-202612090009.p2.gb6c2ad3.assembly.stream.el9
+                - acm-cli-container-2.17.6-202612090009.p2.g9bbc9ed.assembly.stream.el9
+                - acm-cluster-backup-controller-container-2.17.6-202612090009.p2.ge91be83.assembly.stream.el9
+                - acm-config-policy-controller-container-2.17.6-202612090009.p2.g249ef3b.assembly.stream.el9
+                - acm-console-container-2.17.6-202612090716.p2.gdda7857.assembly.stream.el9
+                - acm-endpoint-monitoring-operator-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-governance-policy-addon-controller-container-2.17.6-202612090009.p2.gf161be9.assembly.stream.el9
+                - acm-governance-policy-framework-addon-container-2.17.6-202612090009.p2.g70d5c73.assembly.stream.el9
+                - acm-governance-policy-propagator-container-2.17.6-202612090009.p2.g8a1b9f2.assembly.stream.el9
+                - acm-grafana-container-2.17.6-202612090009.p2.g0555aae.assembly.stream.el9
+                - acm-grafana-dashboard-loader-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-insights-client-container-2.17.6-202612090009.p2.g1e3a661.assembly.stream.el9
+                - acm-insights-metrics-container-2.17.6-202612090009.p2.g01d1c7d.assembly.stream.el9
+                - acm-klusterlet-addon-controller-container-2.17.6-202612090009.p2.g632b73c.assembly.stream.el9
+                - acm-kube-rbac-proxy-container-2.17.6-202612090009.p2.gd37784a.assembly.stream.el9
+                - acm-kube-state-metrics-container-2.17.6-202612090009.p2.g3b03315.assembly.stream.el9
+                - acm-memcached-exporter-container-2.17.6-202612090009.p2.g4efbec6.assembly.stream.el9
+                - acm-metrics-collector-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-mtv-integrations-container-2.17.6-202612090009.p2.gff2893e.assembly.stream.el9
+                - acm-multicloud-integrations-container-2.17.6-202612090009.p2.g6c8c47e.assembly.stream.el9
+                - acm-multicluster-observability-addon-container-2.17.6-202612090009.p2.g25a4ec8.assembly.stream.el9
+                - acm-multicluster-observability-operator-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-multicluster-operators-application-container-2.17.6-202612090009.p2.g5292fd3.assembly.stream.el9
+                - acm-multicluster-operators-channel-container-2.17.6-202612090009.p2.g52d844c.assembly.stream.el9
+                - acm-multicluster-operators-subscription-container-2.17.6-202612090009.p2.g2efc9b2.assembly.stream.el9
+                - acm-multicluster-role-assignment-container-2.17.6-202612090009.p2.g59d3e20.assembly.stream.el9
+                - acm-multiclusterhub-operator-container-2.17.6-202612090716.p2.ga77981e.assembly.stream.el9
+                - acm-must-gather-container-2.17.6-202612090009.p2.g4fd225a.assembly.stream.el9
+                - acm-node-exporter-container-2.17.6-202612090009.p2.g983a125.assembly.stream.el9
+                - acm-obo-prometheus-operator-container-2.17.6-202612090009.p2.gf00d24a.assembly.stream.el9
+                - acm-observatorium-container-2.17.6-202612090009.p2.g9bcc61d.assembly.stream.el9
+                - acm-observatorium-operator-container-2.17.6-202612090009.p2.ga651ff7.assembly.stream.el9
+                - acm-prometheus-alertmanager-container-2.17.6-202612090009.p2.g9dc3d72.assembly.stream.el9
+                - acm-prometheus-config-reloader-container-2.17.6-202612090009.p2.g04843d0.assembly.stream.el9
+                - acm-prometheus-container-2.17.6-202612090009.p2.gbd7956c.assembly.stream.el9
+                - acm-prometheus-operator-container-2.17.6-202612090009.p2.g04843d0.assembly.stream.el9
+                - acm-rbac-query-proxy-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-search-collector-container-2.17.6-202612090009.p2.gfd98e4e.assembly.stream.el9
+                - acm-search-indexer-container-2.17.6-202612090009.p2.g43d239a.assembly.stream.el9
+                - acm-search-v2-api-container-2.17.6-202612090009.p2.gec2bcd3.assembly.stream.el9
+                - acm-search-v2-operator-container-2.17.6-202612090009.p2.g29ee502.assembly.stream.el9
+                - acm-siteconfig-container-2.17.6-202612090009.p2.g0f13668.assembly.stream.el9
+                - acm-submariner-addon-container-2.17.6-202612090009.p2.g106f7d7.assembly.stream.el9
+                - acm-thanos-container-2.17.6-202612090009.p2.gef91d04.assembly.stream.el9
+                - acm-thanos-receive-controller-container-2.17.6-202612090009.p2.g3cd3346.assembly.stream.el9
+                - acm-volsync-addon-controller-container-2.17.6-202612090009.p2.ge8395d8.assembly.stream.el9
+          '4.19':
+            multiclusterhub-operator:
+              nvr: multiclusterhub-operator-fbc-2.17.6-20261209084704.ocp4.19
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:58e969220555d095ca82cab30001eb132e287c70bae09d19d6b0349c2fb826d5
+              operand_nvrs:
+                - acm-cert-policy-controller-container-2.17.6-202612090009.p2.gb6c2ad3.assembly.stream.el9
+                - acm-cli-container-2.17.6-202612090009.p2.g9bbc9ed.assembly.stream.el9
+                - acm-cluster-backup-controller-container-2.17.6-202612090009.p2.ge91be83.assembly.stream.el9
+                - acm-config-policy-controller-container-2.17.6-202612090009.p2.g249ef3b.assembly.stream.el9
+                - acm-console-container-2.17.6-202612090716.p2.gdda7857.assembly.stream.el9
+                - acm-endpoint-monitoring-operator-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-governance-policy-addon-controller-container-2.17.6-202612090009.p2.gf161be9.assembly.stream.el9
+                - acm-governance-policy-framework-addon-container-2.17.6-202612090009.p2.g70d5c73.assembly.stream.el9
+                - acm-governance-policy-propagator-container-2.17.6-202612090009.p2.g8a1b9f2.assembly.stream.el9
+                - acm-grafana-container-2.17.6-202612090009.p2.g0555aae.assembly.stream.el9
+                - acm-grafana-dashboard-loader-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-insights-client-container-2.17.6-202612090009.p2.g1e3a661.assembly.stream.el9
+                - acm-insights-metrics-container-2.17.6-202612090009.p2.g01d1c7d.assembly.stream.el9
+                - acm-klusterlet-addon-controller-container-2.17.6-202612090009.p2.g632b73c.assembly.stream.el9
+                - acm-kube-rbac-proxy-container-2.17.6-202612090009.p2.gd37784a.assembly.stream.el9
+                - acm-kube-state-metrics-container-2.17.6-202612090009.p2.g3b03315.assembly.stream.el9
+                - acm-memcached-exporter-container-2.17.6-202612090009.p2.g4efbec6.assembly.stream.el9
+                - acm-metrics-collector-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-mtv-integrations-container-2.17.6-202612090009.p2.gff2893e.assembly.stream.el9
+                - acm-multicloud-integrations-container-2.17.6-202612090009.p2.g6c8c47e.assembly.stream.el9
+                - acm-multicluster-observability-addon-container-2.17.6-202612090009.p2.g25a4ec8.assembly.stream.el9
+                - acm-multicluster-observability-operator-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-multicluster-operators-application-container-2.17.6-202612090009.p2.g5292fd3.assembly.stream.el9
+                - acm-multicluster-operators-channel-container-2.17.6-202612090009.p2.g52d844c.assembly.stream.el9
+                - acm-multicluster-operators-subscription-container-2.17.6-202612090009.p2.g2efc9b2.assembly.stream.el9
+                - acm-multicluster-role-assignment-container-2.17.6-202612090009.p2.g59d3e20.assembly.stream.el9
+                - acm-multiclusterhub-operator-container-2.17.6-202612090716.p2.ga77981e.assembly.stream.el9
+                - acm-must-gather-container-2.17.6-202612090009.p2.g4fd225a.assembly.stream.el9
+                - acm-node-exporter-container-2.17.6-202612090009.p2.g983a125.assembly.stream.el9
+                - acm-obo-prometheus-operator-container-2.17.6-202612090009.p2.gf00d24a.assembly.stream.el9
+                - acm-observatorium-container-2.17.6-202612090009.p2.g9bcc61d.assembly.stream.el9
+                - acm-observatorium-operator-container-2.17.6-202612090009.p2.ga651ff7.assembly.stream.el9
+                - acm-prometheus-alertmanager-container-2.17.6-202612090009.p2.g9dc3d72.assembly.stream.el9
+                - acm-prometheus-config-reloader-container-2.17.6-202612090009.p2.g04843d0.assembly.stream.el9
+                - acm-prometheus-container-2.17.6-202612090009.p2.gbd7956c.assembly.stream.el9
+                - acm-prometheus-operator-container-2.17.6-202612090009.p2.g04843d0.assembly.stream.el9
+                - acm-rbac-query-proxy-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-search-collector-container-2.17.6-202612090009.p2.gfd98e4e.assembly.stream.el9
+                - acm-search-indexer-container-2.17.6-202612090009.p2.g43d239a.assembly.stream.el9
+                - acm-search-v2-api-container-2.17.6-202612090009.p2.gec2bcd3.assembly.stream.el9
+                - acm-search-v2-operator-container-2.17.6-202612090009.p2.g29ee502.assembly.stream.el9
+                - acm-siteconfig-container-2.17.6-202612090009.p2.g0f13668.assembly.stream.el9
+                - acm-submariner-addon-container-2.17.6-202612090009.p2.g106f7d7.assembly.stream.el9
+                - acm-thanos-container-2.17.6-202612090009.p2.gef91d04.assembly.stream.el9
+                - acm-thanos-receive-controller-container-2.17.6-202612090009.p2.g3cd3346.assembly.stream.el9
+                - acm-volsync-addon-controller-container-2.17.6-202612090009.p2.ge8395d8.assembly.stream.el9
+          '4.21':
+            multiclusterhub-operator:
+              nvr: multiclusterhub-operator-fbc-2.17.6-20261209084725.ocp4.21
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:228ac33a30cbe72fcd13f5be574d8fb5dd498b269836e6ea18d06b7d2536398f
+              operand_nvrs:
+                - acm-cert-policy-controller-container-2.17.6-202612090009.p2.gb6c2ad3.assembly.stream.el9
+                - acm-cli-container-2.17.6-202612090009.p2.g9bbc9ed.assembly.stream.el9
+                - acm-cluster-backup-controller-container-2.17.6-202612090009.p2.ge91be83.assembly.stream.el9
+                - acm-config-policy-controller-container-2.17.6-202612090009.p2.g249ef3b.assembly.stream.el9
+                - acm-console-container-2.17.6-202612090716.p2.gdda7857.assembly.stream.el9
+                - acm-endpoint-monitoring-operator-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-governance-policy-addon-controller-container-2.17.6-202612090009.p2.gf161be9.assembly.stream.el9
+                - acm-governance-policy-framework-addon-container-2.17.6-202612090009.p2.g70d5c73.assembly.stream.el9
+                - acm-governance-policy-propagator-container-2.17.6-202612090009.p2.g8a1b9f2.assembly.stream.el9
+                - acm-grafana-container-2.17.6-202612090009.p2.g0555aae.assembly.stream.el9
+                - acm-grafana-dashboard-loader-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-insights-client-container-2.17.6-202612090009.p2.g1e3a661.assembly.stream.el9
+                - acm-insights-metrics-container-2.17.6-202612090009.p2.g01d1c7d.assembly.stream.el9
+                - acm-klusterlet-addon-controller-container-2.17.6-202612090009.p2.g632b73c.assembly.stream.el9
+                - acm-kube-rbac-proxy-container-2.17.6-202612090009.p2.gd37784a.assembly.stream.el9
+                - acm-kube-state-metrics-container-2.17.6-202612090009.p2.g3b03315.assembly.stream.el9
+                - acm-memcached-exporter-container-2.17.6-202612090009.p2.g4efbec6.assembly.stream.el9
+                - acm-metrics-collector-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-mtv-integrations-container-2.17.6-202612090009.p2.gff2893e.assembly.stream.el9
+                - acm-multicloud-integrations-container-2.17.6-202612090009.p2.g6c8c47e.assembly.stream.el9
+                - acm-multicluster-observability-addon-container-2.17.6-202612090009.p2.g25a4ec8.assembly.stream.el9
+                - acm-multicluster-observability-operator-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-multicluster-operators-application-container-2.17.6-202612090009.p2.g5292fd3.assembly.stream.el9
+                - acm-multicluster-operators-channel-container-2.17.6-202612090009.p2.g52d844c.assembly.stream.el9
+                - acm-multicluster-operators-subscription-container-2.17.6-202612090009.p2.g2efc9b2.assembly.stream.el9
+                - acm-multicluster-role-assignment-container-2.17.6-202612090009.p2.g59d3e20.assembly.stream.el9
+                - acm-multiclusterhub-operator-container-2.17.6-202612090716.p2.ga77981e.assembly.stream.el9
+                - acm-must-gather-container-2.17.6-202612090009.p2.g4fd225a.assembly.stream.el9
+                - acm-node-exporter-container-2.17.6-202612090009.p2.g983a125.assembly.stream.el9
+                - acm-obo-prometheus-operator-container-2.17.6-202612090009.p2.gf00d24a.assembly.stream.el9
+                - acm-observatorium-container-2.17.6-202612090009.p2.g9bcc61d.assembly.stream.el9
+                - acm-observatorium-operator-container-2.17.6-202612090009.p2.ga651ff7.assembly.stream.el9
+                - acm-prometheus-alertmanager-container-2.17.6-202612090009.p2.g9dc3d72.assembly.stream.el9
+                - acm-prometheus-config-reloader-container-2.17.6-202612090009.p2.g04843d0.assembly.stream.el9
+                - acm-prometheus-container-2.17.6-202612090009.p2.gbd7956c.assembly.stream.el9
+                - acm-prometheus-operator-container-2.17.6-202612090009.p2.g04843d0.assembly.stream.el9
+                - acm-rbac-query-proxy-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-search-collector-container-2.17.6-202612090009.p2.gfd98e4e.assembly.stream.el9
+                - acm-search-indexer-container-2.17.6-202612090009.p2.g43d239a.assembly.stream.el9
+                - acm-search-v2-api-container-2.17.6-202612090009.p2.gec2bcd3.assembly.stream.el9
+                - acm-search-v2-operator-container-2.17.6-202612090009.p2.g29ee502.assembly.stream.el9
+                - acm-siteconfig-container-2.17.6-202612090009.p2.g0f13668.assembly.stream.el9
+                - acm-submariner-addon-container-2.17.6-202612090009.p2.g106f7d7.assembly.stream.el9
+                - acm-thanos-container-2.17.6-202612090009.p2.gef91d04.assembly.stream.el9
+                - acm-thanos-receive-controller-container-2.17.6-202612090009.p2.g3cd3346.assembly.stream.el9
+                - acm-volsync-addon-controller-container-2.17.6-202612090009.p2.ge8395d8.assembly.stream.el9
+          '4.22':
+            multiclusterhub-operator:
+              nvr: multiclusterhub-operator-fbc-2.17.6-20261209084735.ocp4.22
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:183af11b9b9bdde791bcd97da084917a4db20cef83312e8efd0a5a5a108f60ef
+              operand_nvrs:
+                - acm-cert-policy-controller-container-2.17.6-202612090009.p2.gb6c2ad3.assembly.stream.el9
+                - acm-cli-container-2.17.6-202612090009.p2.g9bbc9ed.assembly.stream.el9
+                - acm-cluster-backup-controller-container-2.17.6-202612090009.p2.ge91be83.assembly.stream.el9
+                - acm-config-policy-controller-container-2.17.6-202612090009.p2.g249ef3b.assembly.stream.el9
+                - acm-console-container-2.17.6-202612090716.p2.gdda7857.assembly.stream.el9
+                - acm-endpoint-monitoring-operator-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-governance-policy-addon-controller-container-2.17.6-202612090009.p2.gf161be9.assembly.stream.el9
+                - acm-governance-policy-framework-addon-container-2.17.6-202612090009.p2.g70d5c73.assembly.stream.el9
+                - acm-governance-policy-propagator-container-2.17.6-202612090009.p2.g8a1b9f2.assembly.stream.el9
+                - acm-grafana-container-2.17.6-202612090009.p2.g0555aae.assembly.stream.el9
+                - acm-grafana-dashboard-loader-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-insights-client-container-2.17.6-202612090009.p2.g1e3a661.assembly.stream.el9
+                - acm-insights-metrics-container-2.17.6-202612090009.p2.g01d1c7d.assembly.stream.el9
+                - acm-klusterlet-addon-controller-container-2.17.6-202612090009.p2.g632b73c.assembly.stream.el9
+                - acm-kube-rbac-proxy-container-2.17.6-202612090009.p2.gd37784a.assembly.stream.el9
+                - acm-kube-state-metrics-container-2.17.6-202612090009.p2.g3b03315.assembly.stream.el9
+                - acm-memcached-exporter-container-2.17.6-202612090009.p2.g4efbec6.assembly.stream.el9
+                - acm-metrics-collector-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-mtv-integrations-container-2.17.6-202612090009.p2.gff2893e.assembly.stream.el9
+                - acm-multicloud-integrations-container-2.17.6-202612090009.p2.g6c8c47e.assembly.stream.el9
+                - acm-multicluster-observability-addon-container-2.17.6-202612090009.p2.g25a4ec8.assembly.stream.el9
+                - acm-multicluster-observability-operator-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-multicluster-operators-application-container-2.17.6-202612090009.p2.g5292fd3.assembly.stream.el9
+                - acm-multicluster-operators-channel-container-2.17.6-202612090009.p2.g52d844c.assembly.stream.el9
+                - acm-multicluster-operators-subscription-container-2.17.6-202612090009.p2.g2efc9b2.assembly.stream.el9
+                - acm-multicluster-role-assignment-container-2.17.6-202612090009.p2.g59d3e20.assembly.stream.el9
+                - acm-multiclusterhub-operator-container-2.17.6-202612090716.p2.ga77981e.assembly.stream.el9
+                - acm-must-gather-container-2.17.6-202612090009.p2.g4fd225a.assembly.stream.el9
+                - acm-node-exporter-container-2.17.6-202612090009.p2.g983a125.assembly.stream.el9
+                - acm-obo-prometheus-operator-container-2.17.6-202612090009.p2.gf00d24a.assembly.stream.el9
+                - acm-observatorium-container-2.17.6-202612090009.p2.g9bcc61d.assembly.stream.el9
+                - acm-observatorium-operator-container-2.17.6-202612090009.p2.ga651ff7.assembly.stream.el9
+                - acm-prometheus-alertmanager-container-2.17.6-202612090009.p2.g9dc3d72.assembly.stream.el9
+                - acm-prometheus-config-reloader-container-2.17.6-202612090009.p2.g04843d0.assembly.stream.el9
+                - acm-prometheus-container-2.17.6-202612090009.p2.gbd7956c.assembly.stream.el9
+                - acm-prometheus-operator-container-2.17.6-202612090009.p2.g04843d0.assembly.stream.el9
+                - acm-rbac-query-proxy-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-search-collector-container-2.17.6-202612090009.p2.gfd98e4e.assembly.stream.el9
+                - acm-search-indexer-container-2.17.6-202612090009.p2.g43d239a.assembly.stream.el9
+                - acm-search-v2-api-container-2.17.6-202612090009.p2.gec2bcd3.assembly.stream.el9
+                - acm-search-v2-operator-container-2.17.6-202612090009.p2.g29ee502.assembly.stream.el9
+                - acm-siteconfig-container-2.17.6-202612090009.p2.g0f13668.assembly.stream.el9
+                - acm-submariner-addon-container-2.17.6-202612090009.p2.g106f7d7.assembly.stream.el9
+                - acm-thanos-container-2.17.6-202612090009.p2.gef91d04.assembly.stream.el9
+                - acm-thanos-receive-controller-container-2.17.6-202612090009.p2.g3cd3346.assembly.stream.el9
+                - acm-volsync-addon-controller-container-2.17.6-202612090009.p2.ge8395d8.assembly.stream.el9
+          '5.0':
+            multiclusterhub-operator:
+              nvr: multiclusterhub-operator-fbc-2.17.6-20261209084755.ocp5.0
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:763ea18486c84623dcca8fa25ed685c186baca3a2ee321b2a2c3322697c1964b
+              operand_nvrs:
+                - acm-cert-policy-controller-container-2.17.6-202612090009.p2.gb6c2ad3.assembly.stream.el9
+                - acm-cli-container-2.17.6-202612090009.p2.g9bbc9ed.assembly.stream.el9
+                - acm-cluster-backup-controller-container-2.17.6-202612090009.p2.ge91be83.assembly.stream.el9
+                - acm-config-policy-controller-container-2.17.6-202612090009.p2.g249ef3b.assembly.stream.el9
+                - acm-console-container-2.17.6-202612090716.p2.gdda7857.assembly.stream.el9
+                - acm-endpoint-monitoring-operator-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-governance-policy-addon-controller-container-2.17.6-202612090009.p2.gf161be9.assembly.stream.el9
+                - acm-governance-policy-framework-addon-container-2.17.6-202612090009.p2.g70d5c73.assembly.stream.el9
+                - acm-governance-policy-propagator-container-2.17.6-202612090009.p2.g8a1b9f2.assembly.stream.el9
+                - acm-grafana-container-2.17.6-202612090009.p2.g0555aae.assembly.stream.el9
+                - acm-grafana-dashboard-loader-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-insights-client-container-2.17.6-202612090009.p2.g1e3a661.assembly.stream.el9
+                - acm-insights-metrics-container-2.17.6-202612090009.p2.g01d1c7d.assembly.stream.el9
+                - acm-klusterlet-addon-controller-container-2.17.6-202612090009.p2.g632b73c.assembly.stream.el9
+                - acm-kube-rbac-proxy-container-2.17.6-202612090009.p2.gd37784a.assembly.stream.el9
+                - acm-kube-state-metrics-container-2.17.6-202612090009.p2.g3b03315.assembly.stream.el9
+                - acm-memcached-exporter-container-2.17.6-202612090009.p2.g4efbec6.assembly.stream.el9
+                - acm-metrics-collector-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-mtv-integrations-container-2.17.6-202612090009.p2.gff2893e.assembly.stream.el9
+                - acm-multicloud-integrations-container-2.17.6-202612090009.p2.g6c8c47e.assembly.stream.el9
+                - acm-multicluster-observability-addon-container-2.17.6-202612090009.p2.g25a4ec8.assembly.stream.el9
+                - acm-multicluster-observability-operator-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-multicluster-operators-application-container-2.17.6-202612090009.p2.g5292fd3.assembly.stream.el9
+                - acm-multicluster-operators-channel-container-2.17.6-202612090009.p2.g52d844c.assembly.stream.el9
+                - acm-multicluster-operators-subscription-container-2.17.6-202612090009.p2.g2efc9b2.assembly.stream.el9
+                - acm-multicluster-role-assignment-container-2.17.6-202612090009.p2.g59d3e20.assembly.stream.el9
+                - acm-multiclusterhub-operator-container-2.17.6-202612090716.p2.ga77981e.assembly.stream.el9
+                - acm-must-gather-container-2.17.6-202612090009.p2.g4fd225a.assembly.stream.el9
+                - acm-node-exporter-container-2.17.6-202612090009.p2.g983a125.assembly.stream.el9
+                - acm-obo-prometheus-operator-container-2.17.6-202612090009.p2.gf00d24a.assembly.stream.el9
+                - acm-observatorium-container-2.17.6-202612090009.p2.g9bcc61d.assembly.stream.el9
+                - acm-observatorium-operator-container-2.17.6-202612090009.p2.ga651ff7.assembly.stream.el9
+                - acm-prometheus-alertmanager-container-2.17.6-202612090009.p2.g9dc3d72.assembly.stream.el9
+                - acm-prometheus-config-reloader-container-2.17.6-202612090009.p2.g04843d0.assembly.stream.el9
+                - acm-prometheus-container-2.17.6-202612090009.p2.gbd7956c.assembly.stream.el9
+                - acm-prometheus-operator-container-2.17.6-202612090009.p2.g04843d0.assembly.stream.el9
+                - acm-rbac-query-proxy-container-2.17.6-202612090009.p2.gda9cc51.assembly.stream.el9
+                - acm-search-collector-container-2.17.6-202612090009.p2.gfd98e4e.assembly.stream.el9
+                - acm-search-indexer-container-2.17.6-202612090009.p2.g43d239a.assembly.stream.el9
+                - acm-search-v2-api-container-2.17.6-202612090009.p2.gec2bcd3.assembly.stream.el9
+                - acm-search-v2-operator-container-2.17.6-202612090009.p2.g29ee502.assembly.stream.el9
+                - acm-siteconfig-container-2.17.6-202612090009.p2.g0f13668.assembly.stream.el9
+                - acm-submariner-addon-container-2.17.6-202612090009.p2.g106f7d7.assembly.stream.el9
+                - acm-thanos-container-2.17.6-202612090009.p2.gef91d04.assembly.stream.el9
+                - acm-thanos-receive-controller-container-2.17.6-202612090009.p2.g3cd3346.assembly.stream.el9
+                - acm-volsync-addon-controller-container-2.17.6-202612090009.p2.ge8395d8.assembly.stream.el9
