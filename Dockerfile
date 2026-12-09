@@ -8,7 +8,7 @@ RUN go clean -cache || true
 ENV ART_BUILD_DEPS_MODE=default
 USER 0
 # End Konflux-specific steps
-ENV __doozer=update __doozer_golang_nvr=golang-1.20.12-35.el8 __doozer_group=golang __doozer_key=openshift-golang-builder-1-20.rhel8 __doozer_uuid_tag=golang-builder-v1.20.12-20261022.122356 __doozer_version=v1.20.12 
+ENV __doozer=update __doozer_golang_nvr=golang-1.20.12-36.el8 __doozer_group=golang __doozer_key=openshift-golang-builder-1-20.rhel8 __doozer_uuid_tag=golang-builder-v1.20.12-20261209.161720 __doozer_version=v1.20.12 
 
 ARG GOPATH
 ENV SUMMARY="RHEL8 based Go builder image for OpenShift ART" \
@@ -53,7 +53,7 @@ RUN dnf update -y && \
     dnf install -y "$__doozer_golang_nvr" && \
     mkdir -p /go/src
 # provide a cross-compiler for windows/mac binaries (x86_64 only)
-RUN cp /prefetch/output/deps/generic/cross.tar.gz .
+RUN cp /cachi2/output/deps/generic/cross.tar.gz .
 RUN if [ "$(uname -m)" = "x86_64" ]; then \
     # only install cross-compiler dependencies on x86_64
     yum install -y --setopt=tsflags=nodocs \
@@ -95,10 +95,10 @@ LABEL \
         com.redhat.component="openshift-golang-builder-container" \
         io.openshift.maintainer.project="OCPBUGS" \
         io.openshift.maintainer.component="Security" \
-        release="202610221223.p2.gedd1cdd.assembly.stream.el8" \
-        io.openshift.build.golang-nvr="golang-1.20.12-35.el8" \
-        io.openshift.build.commit.id="edd1cdd743394dd54c333edc22eba561eaf6de79" \
+        release="202612091617.p2.gd97b65c.assembly.stream.el8" \
+        io.openshift.build.golang-nvr="golang-1.20.12-36.el8" \
+        io.openshift.build.commit.id="d97b65c6dec2172065b8d937d38f135cd19cd5fb" \
         io.openshift.build.source-location="https://github.com/openshift-eng/ocp-build-data" \
-        io.openshift.build.commit.url="https://github.com/openshift-eng/ocp-build-data/commit/edd1cdd743394dd54c333edc22eba561eaf6de79" \
+        io.openshift.build.commit.url="https://github.com/openshift-eng/ocp-build-data/commit/d97b65c6dec2172065b8d937d38f135cd19cd5fb" \
         io.openshift.tags="Empty"
 
