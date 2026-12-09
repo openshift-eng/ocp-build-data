@@ -1,1 +1,249 @@
-
+releases:
+  2.15.10:
+    assembly:
+      type: standard
+      basis:
+        fbc_pullspecs:
+          '4.17': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:e26997e968d23cb9fa28231c8689f9432d95494d65809cba70dc53681ebdcfd3
+          '4.18': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:f6fe49399654084c59894532cf6600a5218858c42eae96394383078aee0dcbf2
+          '4.19': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:883b881a9e9676029ca61f733835f8e4cf22803850456fd6ab895436a5847fb7
+          '4.20': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:a8e3bc5b4e6e98a13a98b7035b458f717fdab35d73142ca14ecccd0969af87ea
+          '4.21': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:174927b7819191ca3cea77fb835501d7a6ecd28539d8541697fdf6e21077d3a9
+      members:
+        images:
+          - distgit_key: acm-cli
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-cli-container-2.15.10-202612082004.p2.g449b244.assembly.stream.el9
+          - distgit_key: cert-policy-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-cert-policy-controller-container-2.15.10-202612082004.p2.g9a00cd2.assembly.stream.el9
+          - distgit_key: cluster-backup-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-cluster-backup-controller-container-2.15.10-202612082004.p2.g146988b.assembly.stream.el9
+          - distgit_key: cluster-permission
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-cluster-permission-container-2.15.10-202612082004.p2.gf1138d1.assembly.stream.el9
+          - distgit_key: config-policy-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-config-policy-controller-container-2.15.10-202612082004.p2.g62ef5bb.assembly.stream.el9
+          - distgit_key: console
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-console-container-2.15.10-202612050011.p2.g06afadd.assembly.stream.el9
+          - distgit_key: endpoint-monitoring-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-endpoint-monitoring-operator-container-2.15.10-202612082004.p2.g961a102.assembly.stream.el9
+          - distgit_key: governance-policy-addon-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-governance-policy-addon-controller-container-2.15.10-202612082004.p2.gc19cde6.assembly.stream.el9
+          - distgit_key: governance-policy-framework-addon
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-governance-policy-framework-addon-container-2.15.10-202612082004.p2.g295effe.assembly.stream.el9
+          - distgit_key: governance-policy-propagator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-governance-policy-propagator-container-2.15.10-202612082004.p2.g5403dc5.assembly.stream.el9
+          - distgit_key: grafana
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-grafana-container-2.15.10-202612082004.p2.g863ff62.assembly.stream.el9
+          - distgit_key: grafana-dashboard-loader
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-grafana-dashboard-loader-container-2.15.10-202612082004.p2.g961a102.assembly.stream.el9
+          - distgit_key: insights-client
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-insights-client-container-2.15.10-202612082004.p2.g4b6c9f6.assembly.stream.el9
+          - distgit_key: insights-metrics
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-insights-metrics-container-2.15.10-202612082004.p2.g285739e.assembly.stream.el9
+          - distgit_key: klusterlet-addon-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-klusterlet-addon-controller-container-2.15.10-202612082004.p2.g7b757b9.assembly.stream.el9
+          - distgit_key: kube-rbac-proxy
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-kube-rbac-proxy-container-2.15.10-202612082004.p2.g99b78e0.assembly.stream.el9
+          - distgit_key: kube-state-metrics
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-kube-state-metrics-container-2.15.10-202612082004.p2.gad2d65d.assembly.stream.el9
+          - distgit_key: memcached-exporter
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-memcached-exporter-container-2.15.10-202612082004.p2.gde74e13.assembly.stream.el9
+          - distgit_key: metrics-collector
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-metrics-collector-container-2.15.10-202612082004.p2.g961a102.assembly.stream.el9
+          - distgit_key: mtv-integrations
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-mtv-integrations-container-2.15.10-202612082004.p2.g75e53cb.assembly.stream.el9
+          - distgit_key: multicloud-integrations
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-multicloud-integrations-container-2.15.10-202612082004.p2.g3de273b.assembly.stream.el9
+          - distgit_key: multicluster-observability-addon
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-multicluster-observability-addon-container-2.15.10-202612082004.p2.g581d690.assembly.stream.el9
+          - distgit_key: multicluster-observability-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-multicluster-observability-operator-container-2.15.10-202612082004.p2.g961a102.assembly.stream.el9
+          - distgit_key: multicluster-operators-application
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-multicluster-operators-application-container-2.15.10-202612082004.p2.gb3faa84.assembly.stream.el9
+          - distgit_key: multicluster-operators-channel
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-multicluster-operators-channel-container-2.15.10-202612082004.p2.g7e85d11.assembly.stream.el9
+          - distgit_key: multicluster-operators-subscription
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-multicluster-operators-subscription-container-2.15.10-202612082004.p2.g7bf9a06.assembly.stream.el9
+          - distgit_key: multicluster-role-assignment
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-multicluster-role-assignment-container-2.15.10-202612082004.p2.g4c525c6.assembly.stream.el9
+          - distgit_key: multiclusterhub-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-multiclusterhub-operator-container-2.15.10-202612082004.p2.gc77a44c.assembly.stream.el9
+          - distgit_key: must-gather
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-must-gather-container-2.15.10-202612082004.p2.gdfa3e7a.assembly.stream.el9
+          - distgit_key: node-exporter
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-node-exporter-container-2.15.10-202612082004.p2.g8311638.assembly.stream.el9
+          - distgit_key: observatorium
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-observatorium-container-2.15.10-202612082004.p2.g8341086.assembly.stream.el9
+          - distgit_key: observatorium-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-observatorium-operator-container-2.15.10-202612082004.p2.g2564859.assembly.stream.el9
+          - distgit_key: prometheus
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-prometheus-container-2.15.10-202612082004.p2.g31270da.assembly.stream.el9
+          - distgit_key: prometheus-alertmanager
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-prometheus-alertmanager-container-2.15.10-202612082004.p2.gceb8108.assembly.stream.el9
+          - distgit_key: prometheus-config-reloader
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-prometheus-config-reloader-container-2.15.10-202612082004.p2.gd2e3662.assembly.stream.el9
+          - distgit_key: prometheus-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-prometheus-operator-container-2.15.10-202612082004.p2.gd2e3662.assembly.stream.el9
+          - distgit_key: rbac-query-proxy
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-rbac-query-proxy-container-2.15.10-202612082004.p2.g961a102.assembly.stream.el9
+          - distgit_key: search-collector
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-search-collector-container-2.15.10-202612082004.p2.g71c3f97.assembly.stream.el9
+          - distgit_key: search-indexer
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-search-indexer-container-2.15.10-202612082004.p2.g12b0412.assembly.stream.el9
+          - distgit_key: search-v2-api
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-search-v2-api-container-2.15.10-202612082004.p2.g4a1e842.assembly.stream.el9
+          - distgit_key: search-v2-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-search-v2-operator-container-2.15.10-202612082004.p2.g37e412e.assembly.stream.el9
+          - distgit_key: siteconfig
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-siteconfig-container-2.15.10-202612082004.p2.g0e8f3ef.assembly.stream.el9
+          - distgit_key: submariner-addon
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-submariner-addon-container-2.15.10-202612082004.p2.gc8f6a12.assembly.stream.el9
+          - distgit_key: thanos
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-thanos-container-2.15.10-202612082004.p2.g5661127.assembly.stream.el9
+          - distgit_key: thanos-receive-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-thanos-receive-controller-container-2.15.10-202612082004.p2.gb0dc18b.assembly.stream.el9
+          - distgit_key: volsync-addon-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: acm-volsync-addon-controller-container-2.15.10-202612082004.p2.g6f6a7a0.assembly.stream.el9
+      group:
+        shipment:
+          advisories:
+            - kind: image
+            - kind: fbc
+          mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1333
