@@ -1,19 +1,20 @@
-name: coo-1.6
-csv_namespace: cluster-observability-operator
-product: cluster-observability-operator
+freeze_automation: true
+name: rhwa-5.9
+csv_namespace: REPLACE-ME-operator
+product: REPLACE-ME-operator
 version: auto
 
 mr_approvers:
   QE:
-    - jfajersk
-  DOCS:
-    - ssiddhar
+    - akarol
+    - prajoshi
+
 
 vars:
   GO_LATEST: "1.26"
   GO_EXTRA: "1.26"
-  MAJOR: 4
-  MINOR: 22
+  MAJOR: 5
+  MINOR: 1
 
 arches:
 - x86_64
@@ -33,9 +34,7 @@ konflux:
   network_mode: hermetic
 
 OCP_TARGET_VERSIONS: [
-  "4.22",
-  "4.23",
-  "5.0",
+  "5.1",
 ]
 
 assemblies:
