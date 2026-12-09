@@ -1,0 +1,44 @@
+releases:
+  1.19.3:
+    assembly:
+      type: standard
+      basis:
+        fbc_pullspecs:
+          '4.18': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:bf14447b7411187d6ec6e08c387bfd07b2e146ef1bdb01a0f96178b192f6fde3
+          '4.19': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:e4e3ec3061f68a11a7a1a86cf98370383b1e3c56bf1f0b76cd040d7fa1cc70ee
+          '4.20': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:4b1280b78aed01d7f2e9a232d7e51369a5efe8051e8e519941a69e59e3f4f0f4
+          '4.21': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:1fcf23e2a635eba619a9a0d3150b8e294e9c5ad28cc0448df21eeec5db20ede6
+          '4.22': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:bbe1bdc9ce4913f336673412983ec7f1c6dcb9288e5d5f99ec031f0866166f99
+      members:
+        images:
+          - distgit_key: cert-manager-istio-csr
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: cert-manager-istio-csr-container-1.19.0-202612082002.p2.g10ee4df.assembly.stream.el9
+          - distgit_key: cert-manager-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: cert-manager-operator-container-1.19.0-202612082002.p2.ge4e2718.assembly.stream.el9
+          - distgit_key: cert-manager-trust-manager
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: cert-manager-trust-manager-container-1.19.0-202612082002.p2.g3894935.assembly.stream.el9
+          - distgit_key: jetstack-cert-manager
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: jetstack-cert-manager-container-1.19.0-202612082002.p2.ga85c6eb.assembly.stream.el9
+          - distgit_key: jetstack-cert-manager-acmesolver
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: jetstack-cert-manager-acmesolver-container-1.19.0-202612082002.p2.ga85c6eb.assembly.stream.el9
+      group:
+        shipment:
+          advisories:
+            - kind: image
+            - kind: fbc
+          mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1334
