@@ -1,4 +1,33 @@
 releases:
+  art27236:
+    assembly:
+      type: custom
+      basis:
+        assembly: 4.22.25
+        reference_releases!: {}
+      group:
+        advisories!: {}
+        shipment!: {}
+        microshift_bootc_shipment!: {}
+        release_jira: ART-27236
+        release_date-: ""
+        upgrades: 4.22.25
+      members:
+        images:
+          - distgit_key: aws-karpenter-provider-aws
+            why: Build the public fix from https://github.com/openshift/aws-karpenter-provider-aws/pull/58 (OCPBUGS-152278) for ART-27236 / SUPPORTEX-34299.
+            metadata:
+              base_image_release:
+                force: false
+                enabled: false
+              is:
+                nvr: aws-karpenter-provider-aws-container-v4.22.0-202612090537.p3.g195d617.assembly.art27236.el9
+              content:
+                source:
+                  git:
+                    url_pull: https://github.com/openshift/aws-karpenter-provider-aws.git
+                    branch:
+                      target: 195d6172c3297d74a68828a45aa881e483b80ef2
   4.22.25:
     assembly:
       type: standard
