@@ -1,4 +1,51 @@
 releases:
+  3.10.30:
+    assembly:
+      type: standard
+      basis:
+        assembly: 3.10.29
+      group:
+        shipment:
+          advisories:
+            - kind: image
+            - kind: fbc
+      members:
+        images:
+          - distgit_key: container-security-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr!: container-security-operator-container-3.10.0-202612101714.p2.ga5a7731.assembly.stream.el8
+          - distgit_key: quay-bridge-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr!: quay-bridge-operator-container-3.10.0-202612101714.p3.ga84de80.assembly.stream.el8
+          - distgit_key: quay-builder
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr!: quay-builder-container-3.10.29-202612101403.p3.g7cef686.assembly.stream.el8
+          - distgit_key: quay-builder-qemu
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr!: quay-builder-qemu-rhcos-container-3.10.29-202612101403.p3.g3f35702.assembly.stream.el8
+          - distgit_key: quay-clair
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr!: clair-container-3.10.0-202612101714.p2.g3dbf371.assembly.stream.el8
+          - distgit_key: quay-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr!: quay-operator-container-3.10.0-202612101714.p2.g1d313cb.assembly.stream.el8
+          - distgit_key: quay-quay
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr!: quay-registry-container-3.10.0-202612101714.p3.g4fe47b7.assembly.stream.el8
   3.10.28:
     assembly:
       type: standard
