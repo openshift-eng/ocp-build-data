@@ -43,3 +43,47 @@ releases:
             - kind: image
             - kind: fbc
           mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1335
+  1.20.2:
+    assembly:
+      type: standard
+      basis:
+        fbc_pullspecs:
+          '4.19': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:7ec15e117b81bdb7ddc6618a73c341d7afa66cb3be395313b3387cbcc8712d3a
+          '4.20': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:d657b7bfaec9167f35d230d3f4b54c8c6c5408e0c2a7f95fc92580f1c085e8b6
+          '4.21': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:e44cbea50af7d66ad2e21ded1d7e121d834a49579753cb75491d0295194b084d
+          '4.22': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:5dbecd0ee96febd1e186af354ae0d494de6849a5d2c8688a5dadeecfd6710dd8
+          '4.23': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:1eab0a815438386ea4166e7290047f2ccd8a4ab477116583920fd8b56227c632
+          '5.0': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:6232ca15bb9f5e5f04f83f814b854abd7ca3e37a1aa2dbf4b91064dbb27eac7b
+      members:
+        images:
+          - distgit_key: cert-manager-istio-csr
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: cert-manager-istio-csr-container-1.20.0-202612082002.p2.gb3df208.assembly.stream.el9
+          - distgit_key: cert-manager-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: cert-manager-operator-container-1.20.0-202612082002.p2.g585d0de.assembly.stream.el9
+          - distgit_key: cert-manager-trust-manager
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: cert-manager-trust-manager-container-1.20.0-202612082002.p2.g043195e.assembly.stream.el9
+          - distgit_key: jetstack-cert-manager
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: jetstack-cert-manager-container-1.20.0-202612082002.p2.gc510d41.assembly.stream.el9
+          - distgit_key: jetstack-cert-manager-acmesolver
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: jetstack-cert-manager-acmesolver-container-1.20.0-202612082002.p2.gc510d41.assembly.stream.el9
+      group:
+        shipment:
+          advisories:
+            - kind: image
+            - kind: fbc
+          mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1348
