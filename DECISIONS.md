@@ -11,8 +11,8 @@ the ACM 5.1 and MCE 5.1 ART bootstraps as references.
 
 ## OCP Target Versions
 
-- **Decision**: `OCP_TARGET_VERSIONS` includes `5.0`, `5.1`, `5.2`, and `5.3` (N−2 through N+1).
-- **Rationale**: The ACM 5.2 release targets OCP 5.0–5.3.
+- **Decision**: `OCP_TARGET_VERSIONS` includes `4.22`, `4.23`, `5.0`, `5.1`, `5.2`, and `5.3`.
+- **Rationale**: ACM 5.2 is the first 5.x ELC release and supports OCP 4.22 and 4.23. The existing 5.x targets are retained.
 
 ## Image Sources and Bundle
 
