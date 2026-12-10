@@ -1,4 +1,56 @@
 releases:
+  3.17.9:
+    assembly:
+      type: standard
+      basis:
+        assembly: 3.17.8
+      group:
+        shipment:
+          advisories:
+            - kind: image
+            - kind: fbc
+      members:
+        images:
+          - distgit_key: base-rhel9
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr!: base-rhel9-container-3.17.0-202612102025.p2.g7d2e767.assembly.stream.el9
+          - distgit_key: container-security-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr!: container-security-operator-container-3.17.0-202612102025.p2.g5db9dd8.assembly.stream.el9
+          - distgit_key: quay-bridge-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr!: quay-bridge-operator-container-3.17.0-202612102025.p3.g512c5cb.assembly.stream.el9
+          - distgit_key: quay-builder
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr!: quay-builder-container-3.17.0-202612102025.p3.g63fdaf6.assembly.stream.el9
+          - distgit_key: quay-builder-qemu
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr!: quay-builder-qemu-container-3.17.8-202612092208.p3.g5b7dd7a.assembly.stream.el9
+          - distgit_key: quay-clair
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr!: quay-clair-container-3.17.0-202612102025.p2.gca4fdd3.assembly.stream.el9
+          - distgit_key: quay-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr!: quay-operator-container-3.17.0-202612102025.p2.g8d8852a.assembly.stream.el9
+          - distgit_key: quay-quay
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr!: quay-quay-container-3.17.0-202612102025.p3.g3b7ef36.assembly.stream.el9
   3.17.7:
     assembly:
       type: standard
