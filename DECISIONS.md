@@ -1,29 +1,39 @@
-# DECISIONS.md — MCE 5.1 ocp-build-data Branch
+# DECISIONS.md — MCE 5.2 ocp-build-data Branch
 
-Product decisions and rationale for the `mce-5.1` branch configuration.
-Scaffolded from `mce-5.0` by `art-migration` `branch-setup`, then corrected
-where that copy-forward does not match the 5.1 sources.
-Created as part of JIRA ticket [HYPBLD-894](https://redhat.atlassian.net/browse/HYPBLD-894).
+Product decisions and rationale for the `mce-5.2` branch configuration.
+Scaffolded from the MCE 5.1 configuration and updated for 5.2 as part of
+[ACM-52816](https://redhat.atlassian.net/browse/ACM-52816).
 
 ## Product Identity
 
-- **Decision**: `product: multicluster-engine`, `name: mce-5.1`, `csv_namespace: multicluster-engine`, `version: 5.1.0`, `MAJOR: 5`, `MINOR: 1`
-- **Rationale**: MCE 5.1 tracks `release-5.1`. Distgit branch pattern remains `rhaos-{MAJOR}.{MINOR}-rhel-9`.
+- **Decision**: `product: multicluster-engine`, `name: mce-5.2`, `csv_namespace: multicluster-engine`, `version: auto`, `MAJOR: 5`, `MINOR: 2`
+- **Rationale**: `version: auto` derives 5.2.0. Distgit branch pattern remains `rhaos-{MAJOR}.{MINOR}-rhel-9`.
 
 ## OCP Target Versions
 
-- **Decision**: `OCP_TARGET_VERSIONS: ["4.22", "4.23", "5.0", "5.1", "5.2"]`
-- **Rationale**: 5.1 is the associated release. The supported hub range is the list above, from `acm-mce-operator-catalogs` `config/mce-redhat-operators-config.yaml` on `mce-redhat-operators`. This is not the 5.0 tool invocation's target list.
+- **Decision**: `OCP_TARGET_VERSIONS: ["4.22", "4.23", "5.0", "5.1", "5.2"]`.
+- **Rationale**: MCE 5.2 is the first 5.x ELC release and supports OCP 4.22 and 4.23. The OCP 5.3 target is omitted until its catalog is available.
 
 ## Git Source Branches
 
 - **Decision**:
-  - stolostron images, including `image-based-install-operator`, `cluster-api-provider-agent`, and the five `assisted-*` repos: `backplane-5.1`
-  - `hypershift-cli`, `hypershift-release`, `cluster-api-provider-kubevirt`: `release-5.1`
+  - Available stolostron images: `backplane-5.2`
+  - `hypershift-cli`, `hypershift-release`, `cluster-api-provider-kubevirt`, and `kube-rbac-proxy`: `release-5.2`
   - `hive`: `master`
-  - `kube-rbac-proxy`: `backplane-5.1`
   - `base-rhel9`: `openshift-base-rhel9`
-- **Rationale**: Matches the 5.0 ART branch map, moved forward one y-stream. Konflux 5.1 still pins some of these to `main` or `master` until release cut; ART builds the release branches, as 5.0 did. `branch-setup` rewrites `images/*.yml` only, so the `assisted-*.yaml` targets were bumped by hand.
+- **Decision**: Keep the five assisted image configs, `cluster-api-provider-agent`, and `image-based-install-operator` on their current `backplane-5.1` targets pending confirmation of the intended MCE 5.2 ART source branches.
+- **Rationale**: Public `release-5.2` refs exist for assisted-installer, assisted-installer-agent, and assisted-service, but currently alias the same commits as `backplane-5.1`. The intended ART branch mapping has not been confirmed. `assisted-image-service` has a SaaS Konflux 5.2 branch, `cluster-api-provider-agent` has a Konflux MCE 5.2 branch whose Dockerfile labels CPE 5.0, and `image-based-install-operator` has no MCE 5.2 branch; none has a clearly matching ART source target.
+
+## Automation
+
+- **Decision**: Keep `freeze_automation: true`.
+- **Rationale**: Several source refs still await MCE 5.2 branches; keep the group frozen until release readiness is confirmed.
+
+## MCE 5.1 Baseline (Retained as Reference)
+
+The following 5.1 decisions remain in the copied config. Revalidate them against
+MCE 5.2 sources before enabling automation; this bootstrap changes release
+metadata and source branch targets only.
 
 ## Removed Components
 
@@ -97,7 +107,7 @@ Created as part of JIRA ticket [HYPBLD-894](https://redhat.atlassian.net/browse/
 - **Decision**: `--group=mce-5.1` is added immediately after `--group=mce-5.0` in the layered-products scan schedule.
 - **Rationale**: That schedule now lives in GitLab `art-config` (`argocd/project/art-acm-tenant/18_pipeline-schedule-layered-products-scan.yaml`) after ART-24826 moved the Argo CD config out of `art-tools`. `aos-cd-jobs` `nonOCPGroups` is not the scan source. The same art-config FBC release pipeline allowlist includes `mce-5.1` next to `mce-5.0`, or `release-from-fbc` rejects the group.
 
-## What branch-setup did not get right
+## Historical 5.1 branch-setup notes
 
 - It rewrites only `images/*.yml`, so `assisted-*.yaml` stayed on `backplane-5.0` until patched.
 - It copied `maestro` and `cloudevents-conductor` forward.
