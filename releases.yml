@@ -583,6 +583,11 @@ releases:
           component: '*'
       members:
         images:
+          - distgit_key: driver-toolkit-rhel10
+            why: Match the RHEL 10 RHCOS kernel 6.12.0-211.80.1.el10_2
+            metadata:
+              is:
+                nvr: driver-toolkit-rhel10-container-v5.1.0-202612101447.p2.gf94eab1.assembly.art20261210.el10
           - distgit_key: '*'
             why: Exclude rpm updates that should not cause mass rebuilds
             metadata:
