@@ -1,6 +1,6 @@
 content:
   source:
-    dockerfile: Dockerfile.art
+    dockerfile: Dockerfile.micro
     git:
       branch:
         target: main
@@ -18,8 +18,9 @@ enabled_repos:
 - rhel-9-appstream-rpms
 from:
   builder:
+    - stream: rhel9-micro
     - stream: rhel-9-golang
-  member: base-rhel9
+  stream: rhel9-micro
 name: openshift-logging/loki-rhel9-operator
 owners:
 - rojacob@redhat.com
