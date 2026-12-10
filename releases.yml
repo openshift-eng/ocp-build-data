@@ -3540,6 +3540,34 @@ releases:
         # why: permit because it is permitted for nightlies
       type: preview
 
+  art20261210:
+    assembly:
+      type: custom
+      basis:
+        assembly: stream
+        patch_version: 0
+        time: "2026-12-10T14:30:00Z"
+      group:
+        dependencies:
+          rpms:
+            - el9: kernel-5.14.0-427.168.1.el9_4
+              why: Match the RHCOS kernel
+              non_gc_tag: hotfix
+      members:
+        images:
+          - distgit_key: driver-toolkit
+            why: Build DTK with the RHCOS kernel
+            metadata:
+              content:
+                source:
+                  modifications:
+                    - action: replace
+                      match: "ARG KERNEL_VERSION=''"
+                      replacement: "ARG KERNEL_VERSION='5.14.0-427.168.1.el9_4'"
+                    - action: replace
+                      match: "ARG RT_KERNEL_VERSION=''"
+                      replacement: "ARG RT_KERNEL_VERSION='5.14.0-427.168.1.el9_4'"
+
   stream:
     assembly:
       type: stream
