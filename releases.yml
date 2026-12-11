@@ -1,4 +1,103 @@
 releases:
+  4.21.46:
+    assembly:
+      type: standard
+      basis:
+        time: "2026-12-10T23:03:02+00:00"
+        reference_releases:
+          x86_64: 4.21.0-0.nightly-2026-12-10-233344
+      group:
+        advisories:
+          rpm: 179310
+          rhcos: 179311
+        release_jira: ART-27448
+        shipment:
+          advisories:
+            - kind: image
+              live_id: 113696
+            - kind: extras
+              live_id: 113697
+            - kind: metadata
+              live_id: 113698
+            - kind: fbc
+          url: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1357
+        release_date: 2026-Dec-15
+        upgrades: 4.20.15,4.20.16,4.20.17,4.20.18,4.20.19,4.20.20,4.20.21,4.20.22,4.20.23,4.20.24,4.20.25,4.20.26,4.20.27,4.20.28,4.20.29,4.20.30,4.20.31,4.20.32,4.20.33,4.20.34,4.20.35,4.20.36,4.20.37,4.20.38,4.20.39,4.20.40,4.20.41,4.20.42,4.20.43,4.20.44,4.20.45,4.20.46,4.20.47,4.20.48,4.20.49,4.21.0,4.21.1,4.21.2,4.21.3,4.21.4,4.21.5,4.21.6,4.21.7,4.21.8,4.21.9,4.21.10,4.21.11,4.21.12,4.21.13,4.21.14,4.21.15,4.21.16,4.21.17,4.21.18,4.21.19,4.21.20,4.21.21,4.21.22,4.21.23,4.21.24,4.21.25,4.21.26,4.21.27,4.21.28,4.21.29,4.21.30,4.21.31,4.21.32,4.21.33,4.21.34,4.21.35,4.21.36,4.21.37,4.21.38,4.21.39,4.21.40,4.21.41,4.21.42,4.21.43,4.21.44,4.21.45
+        dependencies:
+          rpms:
+            - el9: kernel-5.14.0-570.163.1.el9_6
+              why: Pin kernel to 5.14.0-570.163.1.el9_6 to match RHCOS build 4.21.9.6.202612102151-0
+              non_gc_tag: hotfix
+      rhcos:
+        rhel-coreos:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:3b492c1ec353c93e8aecb64e897ab60032201b35ec636003739ea1bab23f0698
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:360aa34f45a9d026a565d177dc276cc3305e37d00918cb682d08d6d697c50114
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:09159dedda97066d1e4dabf92499a22576ca6599b08d82734cec9fa5c6fd920d
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:0d38ca22249c1dc0e1826d9721c18b615040b2166ed203bdb3e62e162f4ffea6
+        rhel-coreos-10:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1221ac96778474fcb25cabf55ef84c997d59d76b2dcd16e8aec5f0cb8e8890de
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:0a06a8a49a940f7d492287ca64f200689f05a251785d8cbbe082b588fb803c37
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:6efb734d836afc4b2749a1bbbadde11256a3bd827808fee99ed90ab7bbcd2df1
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:613828b3cfeeae0a720f43e67fc0048a7e1aa2469990089fccaef16b909ea908
+        rhel-coreos-10-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:b169f85293b1945c4a06895b774891558339d6b6866ec65f068d75012b57d5d5
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:46c9d8ce880d0d0d7b6443b65b39d4cc88edf1b21768bb17b236de020e7fe49b
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:b4fac620c15eb705d1f520f534f14e064e9bae5ec761eeedb5e19a85274bb06f
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:e0739efc9ba89c2a905cb8052b8b2383a0e7f5da001dcde69deb2aaaa7bbb640
+        rhel-coreos-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:5537f7bebf39bf20dd5ca45380cb8b2e16bf724fb823b18f0eaed59c46b94022
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:aaa43eb7f7bcea7728151c3b01d19cdbc984dfc141478e752164e15d890ab6ed
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:42d2b642a1190371535670eb55a1d7a079f9ec0e6c4063571a0c885a81e1441e
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:f8140cf316ea8dd8a3f7260b00e0480a645d33f408ce335b922e4f58f99410c0
+      members:
+        rpms: []
+        images:
+          - distgit_key: driver-toolkit
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: driver-toolkit-container-v4.21.0-202612100955.p2.gf0ae9d1.assembly.stream.el9
+          - distgit_key: ose-baremetal-installer
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: ose-baremetal-installer-container-v4.21.0-202612082148.p2.g3411294.assembly.stream.el9
+          - distgit_key: ose-installer-artifacts
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: ose-installer-artifacts-container-v4.21.0-202612080623.p2.g3411294.assembly.stream.el9
+          - distgit_key: prometheus-operator
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: prometheus-operator-container-v4.21.0-202611260222.p2.g8379c4f.assembly.stream.el9
+          - distgit_key: prometheus-operator-admission-webhook
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: prometheus-operator-admission-webhook-container-v4.21.0-202611260222.p2.g8379c4f.assembly.stream.el9
+          - distgit_key: prometheus-config-reloader
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: prometheus-config-reloader-container-v4.21.0-202611260222.p2.g8379c4f.assembly.stream.el9
+          - distgit_key: ose-machine-os-images
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: ose-machine-os-images-container-v4.21.0-202612080623.p2.g581c9d9.assembly.stream.el9
+      permits:
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ironic
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ironic-rhcos-downloader
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ose-insights-runtime-extractor
   4.21.45:
     assembly:
       type: standard
