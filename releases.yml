@@ -22,7 +22,7 @@ releases:
         dependencies:
           rpms:
             - el9: kernel-5.14.0-570.163.1.el9_6
-              why: Pin kernel to 5.14.0-570.163.1.el9_6 to match RHCOS build 4.21.9.6.202612102151-0 (gen-payload CONFLICTING_INHERITED_DEPENDENCY)
+              why: Pin kernel to 5.14.0-570.163.1.el9_6 to match RHCOS build 4.21.9.6.202612102151-0
               non_gc_tag: hotfix
       rhcos:
         rhel-coreos:
@@ -87,6 +87,13 @@ releases:
             metadata:
               is:
                 nvr: ose-machine-os-images-container-v4.21.0-202612080623.p2.g581c9d9.assembly.stream.el9
+      permits:
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ironic
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ironic-rhcos-downloader
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ose-insights-runtime-extractor
   4.21.45:
     assembly:
       type: standard
