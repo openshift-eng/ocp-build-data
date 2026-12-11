@@ -11,6 +11,11 @@ releases:
           rpm: -1
           rhcos: -1
         release_jira: ART-0
+        dependencies:
+          rpms:
+            - el9: kernel-5.14.0-570.163.1.el9_6
+              why: Pin kernel to 5.14.0-570.163.1.el9_6 to match RHCOS build 4.19.9.6.202612101827-0; weekly-delivery 570.164.1 not required for this z-stream
+              non_gc_tag: hotfix
         shipment:
           advisories:
             - kind: image
