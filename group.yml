@@ -57,6 +57,12 @@ build_profiles:
 assemblies:
   enabled: true
 
+# Enable the overlay pilot after the supporting pipelines are ready.
+# Public-source fetching is a separate, later rollout step.
+overlay_assemblies:
+  enabled: false
+  public_source_enabled: false
+
 cachito:
   enabled: true
   version: 2
