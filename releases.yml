@@ -5112,6 +5112,37 @@ releases:
             s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:e99ddf8d98dc4ec255f671a875308c2572394de44d85e707f1e226da14203901
             x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:f237232e6acc8bfaf0a80a9c866eec23d25daf76fc817718f93c85f847422876
       type: preview
+  art20261210:
+    assembly:
+      type: custom
+      basis:
+        assembly: stream
+        patch_version: 0
+        time: "2026-12-10T14:30:00Z"
+      group:
+        dependencies:
+          rpms:
+            - el9: kernel-5.14.0-284.207.1.el9_2
+              why: Match the RHCOS kernel
+              non_gc_tag: hotfix
+            - el9: kernel-rt-5.14.0-284.207.1.rt14.492.el9_2
+              why: Match the RHCOS kernel
+              non_gc_tag: hotfix
+      members:
+        images:
+          - distgit_key: driver-toolkit
+            why: Build DTK with the RHCOS kernel
+            metadata:
+              content:
+                source:
+                  modifications:
+                    - action: replace
+                      match: "ARG KERNEL_VERSION=''"
+                      replacement: "ARG KERNEL_VERSION='5.14.0-284.207.1.el9_2'"
+                    - action: replace
+                      match: "ARG RT_KERNEL_VERSION=''"
+                      replacement: "ARG RT_KERNEL_VERSION='5.14.0-284.207.1.rt14.492.el9_2'"
+
   stream:
     assembly:
       type: stream
