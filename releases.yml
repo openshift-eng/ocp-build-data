@@ -38,7 +38,12 @@ releases:
             s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:ac2d86a1f882eaa0369846291eadc69ee76e83fe27672801a0ff505124e9b9c9
             ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:92f024358a08b1470a043838042965613a333939cd2608ea488c14f3cde67080
       members:
-        rpms: []
+        rpms:
+          - distgit_key: microshift
+            why: Pin microshift to assembly
+            metadata:
+              is:
+                el9: microshift-4.18.63-202612120608.p0.g77ada6c.assembly.4.18.63.el9
         images:
           - distgit_key: prometheus-operator-admission-webhook
             why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
