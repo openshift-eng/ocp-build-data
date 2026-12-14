@@ -46,7 +46,12 @@ releases:
             ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:108e40d4ac55b131590b76012a61fb51ee1ce4f9cae5eff80ce9c2d1ada5e986
             s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:2e69f1b9dbcbf7153b6ffe697a08ebef8119acbf57a57a9ad8a4f41a4b03e150
       members:
-        rpms: []
+        rpms:
+          - distgit_key: microshift
+            why: Pin microshift to assembly
+            metadata:
+              is:
+                el9: microshift-4.19.59-202612141238.p0.g4e2d528.assembly.4.19.59.el9
         images:
           - distgit_key: prometheus-config-reloader
             why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
