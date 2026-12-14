@@ -84,6 +84,26 @@ releases:
             metadata:
               is:
                 nvr: driver-toolkit-container-v4.22.0-202612120348.p2.g7aa4007.assembly.stream.el9
+          - distgit_key: openshift-enterprise-cli
+            why: Pin oc image to f52f55d to match openshift-clients RPM (fix MISMATCHED_RPM_IMAGE_SIBLINGS)
+            metadata:
+              is:
+                nvr: openshift-enterprise-cli-container-v4.22.0-202612141044.p2.gf52f55d.assembly.stream.el9
+          - distgit_key: openshift-enterprise-deployer
+            why: Pin oc image to f52f55d to match openshift-clients RPM (fix MISMATCHED_RPM_IMAGE_SIBLINGS)
+            metadata:
+              is:
+                nvr: openshift-enterprise-deployer-container-v4.22.0-202612141044.p2.gf52f55d.assembly.stream.el9
+          - distgit_key: ose-cli-artifacts
+            why: Pin oc image to f52f55d to match openshift-clients RPM (fix MISMATCHED_RPM_IMAGE_SIBLINGS)
+            metadata:
+              is:
+                nvr: ose-cli-artifacts-container-v4.22.0-202612141044.p2.gf52f55d.assembly.stream.el9
+          - distgit_key: ose-tools
+            why: Pin oc image to f52f55d to match openshift-clients RPM (fix MISMATCHED_RPM_IMAGE_SIBLINGS)
+            metadata:
+              is:
+                nvr: ose-tools-container-v4.22.0-202612141044.p2.gf52f55d.assembly.stream.el9
       issues:
         targeted_fixes_only: true
         include:
