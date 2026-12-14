@@ -5,4 +5,9 @@ rhel-9-golang:
   image: registry.redhat.io/openshift/golang-builder:golang-builder-v1.26-rhel9
 
 rhel9:
-  image: registry.redhat.io/ubi9/ubi-minimal-pqc:latest
+  # Pinned to 9.8 to match the rhel-98-*-rpms EUS/E4S repos in group.yml.
+  # RHEL 9 only publishes EUS/E4S content for even minors (9.0, 9.2, ...,
+  # 9.8); tracking :latest drifts onto odd minors (e.g. 9.9) that have no
+  # matching long-life repo, which breaks hermetic Konflux RPM installs
+  # (OADP-9169). Bump this in lockstep with group.yml's rhel-9X-*-rpms.
+  image: registry.redhat.io/ubi9/ubi-minimal-pqc:9.8
