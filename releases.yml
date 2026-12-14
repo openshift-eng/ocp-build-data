@@ -43,7 +43,12 @@ releases:
             s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:c7209d956b8b94598ebb9fbdd19e48312a0e13093b1d3075e8260244fb5ac3a7
             ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:54cfa405f1c775b809352e7d99887d3bede12c4d0a3cee959db7ba6629af9e86
       members:
-        rpms: []
+        rpms:
+          - distgit_key: microshift
+            why: Pin microshift to assembly
+            metadata:
+              is:
+                el9: microshift-4.20.50-202612141237.p0.gfbf7f99.assembly.4.20.50.el9
         images:
           - distgit_key: telemeter
             why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
