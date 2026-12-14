@@ -1,4 +1,84 @@
 releases:
+  4.22.27:
+    assembly:
+      type: standard
+      basis:
+        assembly: 4.22.26
+        reference_releases!: {}
+      group:
+        advisories!:
+          rpm: -1
+          rhcos: -1
+        release_jira: ART-0
+        shipment!:
+          advisories:
+            - kind: image
+        release_date: 2026-Dec-16
+        upgrades: 4.21.6,4.21.7,4.21.8,4.21.9,4.21.10,4.21.11,4.21.12,4.21.13,4.21.14,4.21.15,4.21.16,4.21.17,4.21.18,4.21.19,4.21.20,4.21.21,4.21.22,4.21.23,4.21.24,4.21.25,4.21.26,4.21.27,4.21.28,4.21.29,4.21.30,4.21.31,4.21.32,4.21.33,4.21.34,4.21.35,4.21.36,4.21.37,4.21.38,4.21.39,4.21.40,4.21.41,4.21.42,4.21.43,4.21.44,4.21.45,4.21.46,4.22.0,4.22.1,4.22.2,4.22.3,4.22.4,4.22.5,4.22.6,4.22.7,4.22.8,4.22.9,4.22.10,4.22.11,4.22.12,4.22.13,4.22.14,4.22.15,4.22.16,4.22.17,4.22.18,4.22.19,4.22.20,4.22.21,4.22.22,4.22.23,4.22.24,4.22.25,4.22.26
+        dependencies:
+          rpms!:
+            - el9: kernel-5.14.0-687.75.1.el9_8
+              why: CVE fix for CVE-2026-52910, CVE-2026-139120, CVE-2026-99567, CVE-2026-80909, CVE-2026-80971, CVE-2026-89801, CVE-2026-89619, CVE-2026-89803, CVE-2026-89899, CVE-2026-89968, CVE-2026-90000, CVE-2026-90001, CVE-2026-90230, CVE-2026-98853, CVE-2026-89652
+              non_gc_tag: hotfix
+            - el10: kernel-6.12.0-211.82.1.el10_2
+              why: CVE fix for CVE-2026-52910, CVE-2026-139120, CVE-2026-99567, CVE-2026-80909, CVE-2026-80971, CVE-2026-89801, CVE-2026-89619, CVE-2026-89803, CVE-2026-89899, CVE-2026-89968, CVE-2026-90000, CVE-2026-90001, CVE-2026-90230, CVE-2026-98853, CVE-2026-89652
+              non_gc_tag: hotfix
+      rhcos:
+        rhel-coreos:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:e19da35d5554595b52d61cf279deac1878009bfef1d82f80d600aa1ce39aafe9
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:2b57ed0efad285f835c72cf8c8495637f3086682167f16b41f8cfe20e0479037
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:0325d797b8257c416f776cda1ed49a41c3adc5d528c00ef5109fe2c4a6d62d4e
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:affaea2a310bb4088d5c6caef628616a79a10cfeb4523cfed6d14fa5f1036e2d
+        rhel-coreos-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:8f0a3d95c493f2db608503008edba5c04342de0c5c96597b2cc06de6d77272fa
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:9e61bc689356a7bd18c26e1e1c076245f5c0542a8bbb444cc5c5ce8055077c05
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:02fd8210b6ce4456da6905cc173cb79aac8b1cb59a014a33e2a39c8cefd08a8d
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:9dda22e5f8e4001c5705742cbd4152869fad60d5151ee13717929414ac3fa0e2
+        rhel-coreos-10:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:4a3976f08dfd5c6898529b6108092f78c14bb6cbf6d687dd68e8c494c8ee3d0f
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:2f2240128d5f81378e445767fe02d48a8ad3c9fd0f30cee1f6f30c1d4e0800e0
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:d079a1db803c0b648f86c54e94ec5c4cede61fee694bbb686f783cb928d4bd11
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:3e7d19e148e7acb1321d0f0d3e6ee6e1523c1cc8dc3f3a68fe2f280b1db16274
+        rhel-coreos-10-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:63a0c8d199b167920ad8bddac658bedcf45217415fa7009d1a64a2b0af21421e
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:541681a901c705c81b8951f638c048bdccf9a2b16757ced59e50ba1d86aa82ff
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:e684ee6d47386752cef160e2570a7cdc7352073089cdfeac17ffb19e698118f5
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:024679801a94cb4068b9f6acd1feb5e9262c970a552378a9983bb4a27b7659b8
+      members:
+        rpms: []
+        images:
+          - distgit_key: driver-toolkit
+            why: CVE fix for CVE-2026-52910, CVE-2026-139120, CVE-2026-99567, CVE-2026-80909, CVE-2026-80971, CVE-2026-89801, CVE-2026-89619, CVE-2026-89803, CVE-2026-89899, CVE-2026-89968, CVE-2026-90000, CVE-2026-90001, CVE-2026-90230, CVE-2026-98853, CVE-2026-89652
+            metadata:
+              is:
+                nvr: driver-toolkit-container-v4.22.0-202612120348.p2.g7aa4007.assembly.stream.el9
+          - distgit_key: driver-toolkit
+            why: CVE fix for CVE-2026-52910, CVE-2026-139120, CVE-2026-99567, CVE-2026-80909, CVE-2026-80971, CVE-2026-89801, CVE-2026-89619, CVE-2026-89803, CVE-2026-89899, CVE-2026-89968, CVE-2026-90000, CVE-2026-90001, CVE-2026-90230, CVE-2026-98853, CVE-2026-89652
+            metadata:
+              is:
+                nvr: driver-toolkit-container-v4.22.0-202612120348.p2.g7aa4007.assembly.stream.el9
+      issues:
+        targeted_fixes_only: true
+        include:
+          - id: OCPBUGS-156255
+          - id: OCPBUGS-149376
+          - id: OCPBUGS-142088
+          - id: OCPBUGS-134885
+          - id: OCPBUGS-134872
+          - id: OCPBUGS-134603
+          - id: OCPBUGS-134584
+          - id: OCPBUGS-134467
+          - id: OCPBUGS-134440
+          - id: OCPBUGS-134391
+          - id: OCPBUGS-134380
+          - id: OCPBUGS-134366
+          - id: OCPBUGS-134129
+          - id: OCPBUGS-133331
+          - id: OCPBUGS-126759
   4.22.26:
     assembly:
       type: standard
