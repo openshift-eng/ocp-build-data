@@ -21,19 +21,20 @@ Scaffolded from the MCE 5.1 configuration and updated for 5.2 as part of
   - `hypershift-cli`, `hypershift-release`, `cluster-api-provider-kubevirt`, and `kube-rbac-proxy`: `release-5.2`
   - `hive`: `master`
   - `base-rhel9`: `openshift-base-rhel9`
-- **Decision**: Keep the five assisted image configs, `cluster-api-provider-agent`, and `image-based-install-operator` on their current `backplane-5.1` targets pending confirmation of the intended MCE 5.2 ART source branches.
-- **Rationale**: Public `release-5.2` refs exist for assisted-installer, assisted-installer-agent, and assisted-service, but currently alias the same commits as `backplane-5.1`. The intended ART branch mapping has not been confirmed. `assisted-image-service` has a SaaS Konflux 5.2 branch, `cluster-api-provider-agent` has a Konflux MCE 5.2 branch whose Dockerfile labels CPE 5.0, and `image-based-install-operator` has no MCE 5.2 branch; none has a clearly matching ART source target.
+- **Decision**: The five assisted image configs, `cluster-api-provider-agent`, and `image-based-install-operator` target `backplane-5.2`.
+- **Rationale**: All six distinct source repositories expose a `backplane-5.2` branch. The assisted-installer and assisted-installer-controller configs both use the assisted-installer repository. This supersedes the bootstrap hold on their `backplane-5.1` references.
 
 ## Automation
 
-- **Decision**: Keep `freeze_automation: true`.
-- **Rationale**: Several source refs still await MCE 5.2 branches; keep the group frozen until release readiness is confirmed.
+- **Decision**: `freeze_automation: false`.
+- **Rationale**: MCE 5.2 automation was unfrozen in [PR #15508](https://github.com/openshift-eng/ocp-build-data/pull/15508). The remaining 5.1 source references are updated to `backplane-5.2` in this change.
 
 ## MCE 5.1 Baseline (Retained as Reference)
 
 The following 5.1 decisions remain in the copied config. Revalidate them against
-MCE 5.2 sources before enabling automation; this bootstrap changes release
-metadata and source branch targets only.
+MCE 5.2 sources as their component configuration is updated. Automation is
+currently enabled; this section records inherited baseline decisions, not a
+release hold.
 
 ## Removed Components
 
