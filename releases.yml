@@ -38,13 +38,7 @@ releases:
             s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:96f8ba16b5353a85476c6139c46ef202624ac4f5646ea946656d920a8cccf3cf
             ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:85b9f59681d6642699828f0069b4d49b7658e1f4add76634e5c78ce067341336
       members:
-        rpms:
-          - distgit_key: openshift
-            why: Pin openshift RPM to the build present in RHCOS 417.94.202612150128-0; resolves rhcos CONFLICTING_GROUP_RPM_INSTALLED.
-            metadata:
-              is:
-                el8: openshift-4.17.0-202612110122.p2.gd889efb.assembly.stream.el8
-                el9: openshift-4.17.0-202612110122.p2.gd889efb.assembly.stream.el9
+        rpms: []
         images:
           - distgit_key: prometheus-operator-admission-webhook
             why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
@@ -61,6 +55,9 @@ releases:
             metadata:
               is:
                 nvr: prometheus-config-reloader-container-v4.17.0-202611201758.p2.g4db03df.assembly.stream.el9
+      permits:
+        - code: CONFLICTING_GROUP_RPM_INSTALLED
+          component: rhcos
   4.17.61:
     assembly:
       type: standard
