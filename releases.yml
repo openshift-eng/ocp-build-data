@@ -1,4 +1,59 @@
 releases:
+  4.19.60:
+    assembly:
+      type: standard
+      basis:
+        assembly: 4.19.59
+        reference_releases!: {}
+      group:
+        advisories!:
+          rpm: -1
+          rhcos: -1
+        release_jira: ART-0
+        shipment!:
+          advisories:
+            - kind: image
+        microshift_bootc_shipment!: {}
+        release_date: 2026-Dec-16
+        upgrades: 4.18.19,4.18.20,4.18.21,4.18.22,4.18.23,4.18.24,4.18.25,4.18.26,4.18.27,4.18.28,4.18.29,4.18.30,4.18.31,4.18.32,4.18.33,4.18.34,4.18.35,4.18.36,4.18.37,4.18.38,4.18.39,4.18.40,4.18.41,4.18.42,4.18.43,4.18.44,4.18.45,4.18.46,4.18.47,4.18.48,4.18.49,4.18.50,4.18.51,4.18.52,4.18.53,4.18.54,4.18.55,4.18.56,4.18.57,4.18.58,4.18.59,4.18.60,4.18.61,4.18.62,4.18.63,4.19.0,4.19.1,4.19.2,4.19.3,4.19.4,4.19.5,4.19.6,4.19.7,4.19.8,4.19.9,4.19.10,4.19.11,4.19.12,4.19.13,4.19.14,4.19.15,4.19.16,4.19.17,4.19.18,4.19.19,4.19.20,4.19.21,4.19.22,4.19.23,4.19.24,4.19.25,4.19.26,4.19.27,4.19.28,4.19.29,4.19.30,4.19.31,4.19.32,4.19.33,4.19.34,4.19.35,4.19.36,4.19.37,4.19.38,4.19.39,4.19.40,4.19.41,4.19.42,4.19.43,4.19.44,4.19.45,4.19.46,4.19.47,4.19.48,4.19.49,4.19.50,4.19.51,4.19.52,4.19.53,4.19.54,4.19.55,4.19.56,4.19.57,4.19.58,4.19.59
+        dependencies:
+          rpms!:
+            - el9: kernel-5.14.0-570.165.1.el9_6
+              why: CVE fix for CVE-2026-52910, CVE-2026-139120, CVE-2026-99567, CVE-2026-90003
+              non_gc_tag: hotfix
+      rhcos:
+        rhel-coreos:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:bc6181792b0b3c6374626a54789fc9f60e42cd63d34da9b98551b2cce776ac70
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:5b1c56d5d24b40e28f58bb2abb53f82305e2f362c04cd0460d6a1e6cc72fd312
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:a51677e6b8364cd7b2ab60dd48cdbec218061681655366635d49708e4e376058
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:39c541acf824c4981234967d3df4c83707a4e59c8acabf41fe268fb77ba2767e
+        rhel-coreos-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:d447af809d75c800322bcebfed4aeb1f1756ff8817a8939e389c7fd61bcc62fd
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:e9b8ff3ea9d74f3902872d003f0f404b437e9267458515f7b3d474bf2e4227f7
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:9eee1ae97a70f291264f9770eeb0f26893282e82f1b56a594483133c1ebb47e6
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:40ef23fed10fbe0bd2d9b7fdb5713b2958b78304ac1a50368d4da16640fa8bc8
+      members:
+        rpms: []
+        images:
+          - distgit_key: driver-toolkit
+            why: CVE fix for CVE-2026-52910, CVE-2026-139120, CVE-2026-99567, CVE-2026-90003
+            metadata:
+              is:
+                nvr: driver-toolkit-container-v4.19.0-202612141155.p2.g686fdac.assembly.stream.el9
+          - distgit_key: driver-toolkit
+            why: CVE fix for CVE-2026-52910, CVE-2026-139120, CVE-2026-99567, CVE-2026-90003
+            metadata:
+              is:
+                nvr: driver-toolkit-container-v4.19.0-202612141155.p2.g686fdac.assembly.stream.el9
+      issues:
+        targeted_fixes_only: true
+        include:
+          - id: OCPBUGS-156257
+          - id: OCPBUGS-149370
+          - id: OCPBUGS-142097
+          - id: OCPBUGS-134353
   4.19.59:
     assembly:
       type: standard
