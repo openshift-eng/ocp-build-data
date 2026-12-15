@@ -21,6 +21,26 @@ releases:
             - el9: kernel-5.14.0-570.165.1.el9_6
               why: CVE fix for CVE-2026-52910, CVE-2026-139120, CVE-2026-99567, CVE-2026-90003
               non_gc_tag: hotfix
+            - el9: cri-o-1.33.13-19.rhaos4.20.git11fb720.el9
+              why: pin cri-o to match RHCOS build content
+              non_gc_tag: hotfix
+      permits:
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ironic
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ironic-rhcos-downloader
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ose-insights-runtime-extractor
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: openshift-enterprise-builder
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ose-agent-installer-api-server
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ose-agent-installer-node-agent
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ose-frr
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ose-machine-config-operator
       rhcos:
         rhel-coreos:
           images:
