@@ -1,0 +1,29 @@
+content:
+  source:
+    dockerfile: build/Dockerfile.rhtap
+    git:
+      branch:
+        target: release-3.20
+      url: git@github.com:openshift-priv/stolostron-gatekeeper-operator.git
+      web: https://github.com/stolostron/gatekeeper-operator
+distgit:
+  component: gat-gatekeeper-operator-container
+  branch: rhaos-{MAJOR}.{MINOR}-rhel-9
+delivery:
+  delivery_repo_names:
+  - gatekeeper/gatekeeper-rhel9-operator
+dependents:
+- gatekeeper-operator-bundle
+enabled_repos:
+- rhel-9-baseos-rpms
+- rhel-9-appstream-rpms
+from:
+  builder:
+  - stream: rhel-9-golang-1.26
+  member: base-rhel9
+name: gatekeeper/gatekeeper-rhel9-operator
+owners:
+- acm-cicd@redhat.com
+jira:
+  project: ACM
+  component: gat-gatekeeper-operator-container
