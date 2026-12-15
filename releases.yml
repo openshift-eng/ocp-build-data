@@ -56,7 +56,12 @@ releases:
             s390x: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:308ca02e4334361d29c3f511fa11fc6e9449288c89652d945e096349b3aaafd0
             ppc64le: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:ce61b485971cf4bd337329a4ed2a176b7070e8991211a287477f0d5a4bb6fbc7
       members:
-        rpms: []
+        rpms:
+          - distgit_key: microshift
+            why: Pin microshift to assembly
+            metadata:
+              is:
+                el9: microshift-5.1.0~rc.1-202612150819.p0.g69f154f.assembly.rc.1.el9
         images: []
   rc.0:
     assembly:
