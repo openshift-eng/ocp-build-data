@@ -6,31 +6,31 @@ releases:
         assembly: 4.22.26
         reference_releases!: {}
       permits:
-      - code: CONFLICTING_INHERITED_DEPENDENCY
-        component: ironic
-      - code: CONFLICTING_INHERITED_DEPENDENCY
-        component: ironic-rhcos-downloader
-      - code: CONFLICTING_INHERITED_DEPENDENCY
-        component: ose-insights-runtime-extractor
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ironic
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ironic-rhcos-downloader
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ose-insights-runtime-extractor
       group:
-        microshift_bootc_shipment!: {}
-        advisories!:
-          rpm: -1
-          rhcos: -1
         release_jira: ART-0
-        shipment!:
-          advisories:
-            - kind: image
         release_date: 2026-Dec-16
         upgrades: 4.21.6,4.21.7,4.21.8,4.21.9,4.21.10,4.21.11,4.21.12,4.21.13,4.21.14,4.21.15,4.21.16,4.21.17,4.21.18,4.21.19,4.21.20,4.21.21,4.21.22,4.21.23,4.21.24,4.21.25,4.21.26,4.21.27,4.21.28,4.21.29,4.21.30,4.21.31,4.21.32,4.21.33,4.21.34,4.21.35,4.21.36,4.21.37,4.21.38,4.21.39,4.21.40,4.21.41,4.21.42,4.21.43,4.21.44,4.21.45,4.21.46,4.21.47,4.22.0,4.22.1,4.22.2,4.22.3,4.22.4,4.22.5,4.22.6,4.22.7,4.22.8,4.22.9,4.22.10,4.22.11,4.22.12,4.22.13,4.22.14,4.22.15,4.22.16,4.22.17,4.22.18,4.22.19,4.22.20,4.22.21,4.22.22,4.22.23,4.22.24,4.22.25,4.22.26
         dependencies:
-          rpms!:
+          rpms:
             - el9: kernel-5.14.0-687.75.1.el9_8
               why: CVE fix for CVE-2026-52910, CVE-2026-139120, CVE-2026-99567, CVE-2026-80909, CVE-2026-80971, CVE-2026-89801, CVE-2026-89619, CVE-2026-89803, CVE-2026-89899, CVE-2026-89968, CVE-2026-90000, CVE-2026-90001, CVE-2026-90230, CVE-2026-98853, CVE-2026-89652
               non_gc_tag: hotfix
             - el10: kernel-6.12.0-211.82.1.el10_2
               why: CVE fix for CVE-2026-52910, CVE-2026-139120, CVE-2026-99567, CVE-2026-80909, CVE-2026-80971, CVE-2026-89801, CVE-2026-89619, CVE-2026-89803, CVE-2026-89899, CVE-2026-89968, CVE-2026-90000, CVE-2026-90001, CVE-2026-90230, CVE-2026-98853, CVE-2026-89652
               non_gc_tag: hotfix
+        shipment!:
+          advisories:
+            - kind: image
+        advisories!:
+          rpm: 179454
+          rhcos: 179455
+        microshift_bootc_shipment!: {}
       rhcos:
         rhel-coreos:
           images:
