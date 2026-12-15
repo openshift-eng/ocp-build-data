@@ -50,7 +50,32 @@ releases:
             s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1da41dba64df3b4f75a1f1c287de8f3ec425d198fcdb99d7a8b053dde81edcb0
             ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:64e766a57f15dd6bdef556f67f810f04ed1aa7e2dc7d3857a921ece7e7e01dc8
       members:
-        rpms: []
+        rpms:
+          - distgit_key: openshift-clients
+            why: Pin openshift-clients to match RHCOS build 5.0.9.8.202612150356-0
+            metadata:
+              is:
+                el8: openshift-clients-5.0.0-202612110958.p2.g3e165b4.assembly.stream.el8
+          - distgit_key: openshift-clients
+            why: Pin openshift-clients to match RHCOS build 5.0.9.8.202612150356-0
+            metadata:
+              is:
+                el9: openshift-clients-5.0.0-202612110958.p2.g3e165b4.assembly.stream.el9
+          - distgit_key: openshift-clients
+            why: Pin openshift-clients to match RHCOS build 5.0.9.8.202612150356-0
+            metadata:
+              is:
+                el10: openshift-clients-5.0.0-202612110958.p2.g3e165b4.assembly.stream.el10
+          - distgit_key: cri-o
+            why: Pin cri-o to match RHCOS build 5.0.9.8.202612150356-0
+            metadata:
+              is:
+                el9: cri-o-5.0.0-202612141734.p2.g270c1f4.assembly.stream.el9
+          - distgit_key: cri-o
+            why: Pin cri-o to match RHCOS build 5.0.9.8.202612150356-0
+            metadata:
+              is:
+                el10: cri-o-5.0.0-202612141734.p2.g270c1f4.assembly.stream.el10
         images:
           - distgit_key: driver-toolkit
             why: CVE fix for CVE-2026-139120, CVE-2026-52910, CVE-2026-80909, CVE-2026-80971, CVE-2026-89619, CVE-2026-89652, CVE-2026-89801, CVE-2026-89803, CVE-2026-89899, CVE-2026-89968, CVE-2026-90000, CVE-2026-90001, CVE-2026-90230, CVE-2026-98853, CVE-2026-99567
@@ -62,6 +87,33 @@ releases:
             metadata:
               is:
                 nvr: driver-toolkit-rhel10-container-v5.0.0-202612141734.p2.gb63b175.assembly.stream.el10
+          - distgit_key: openshift-enterprise-deployer
+            why: Pin oc image to 3e165b4 to match openshift-clients RPM (fix MISMATCHED_RPM_IMAGE_SIBLINGS)
+            metadata:
+              is:
+                nvr: openshift-enterprise-deployer-container-v5.0.0-202612141734.p2.g3e165b4.assembly.stream.el9
+          - distgit_key: openshift-enterprise-cli
+            why: Pin oc image to 3e165b4 to match openshift-clients RPM (fix MISMATCHED_RPM_IMAGE_SIBLINGS)
+            metadata:
+              is:
+                nvr: openshift-enterprise-cli-container-v5.0.0-202612141734.p2.g3e165b4.assembly.stream.el9
+          - distgit_key: ose-tools
+            why: Pin oc image to 3e165b4 to match openshift-clients RPM (fix MISMATCHED_RPM_IMAGE_SIBLINGS)
+            metadata:
+              is:
+                nvr: ose-tools-container-v5.0.0-202612141734.p2.g3e165b4.assembly.stream.el9
+          - distgit_key: ose-cli-artifacts
+            why: Pin oc image to 3e165b4 to match openshift-clients RPM (fix MISMATCHED_RPM_IMAGE_SIBLINGS)
+            metadata:
+              is:
+                nvr: ose-cli-artifacts-container-v5.0.0-202612141734.p2.g3e165b4.assembly.stream.el9
+      permits:
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ironic
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ironic-rhcos-downloader
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ose-insights-runtime-extractor
       issues:
         targeted_fixes_only: true
         include:
