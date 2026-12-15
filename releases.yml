@@ -67,6 +67,21 @@ releases:
             metadata:
               is:
                 nvr: driver-toolkit-container-v4.20.0-202612141442.p2.g62e1f60.assembly.stream.el9
+          - distgit_key: ironic
+            why: Rebuild against kernel-5.14.0-570.165.1.el9_6 CVE fix (ocp4-konflux #52946); resolves CONFLICTING_INHERITED_DEPENDENCY in build-sync
+            metadata:
+              is:
+                nvr: ironic-container-v4.20.0-202612150610.p2.g1a71f45.assembly.4.20.51.el9
+          - distgit_key: ironic-rhcos-downloader
+            why: Rebuild against kernel-5.14.0-570.165.1.el9_6 CVE fix (ocp4-konflux #52946); resolves CONFLICTING_INHERITED_DEPENDENCY in build-sync
+            metadata:
+              is:
+                nvr: ironic-rhcos-downloader-container-v4.20.0-202612150610.p2.g6c92e54.assembly.4.20.51.el9
+          - distgit_key: ose-insights-runtime-extractor
+            why: Rebuild against kernel-5.14.0-570.165.1.el9_6 CVE fix (ocp4-konflux #52946); resolves CONFLICTING_INHERITED_DEPENDENCY in build-sync
+            metadata:
+              is:
+                nvr: ose-insights-runtime-extractor-container-v4.20.0-202612150610.p2.gc305dd9.assembly.4.20.51.el9
       issues:
         targeted_fixes_only: true
         include:
