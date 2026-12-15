@@ -1,4 +1,139 @@
 releases:
+  5.0.6:
+    assembly:
+      type: standard
+      basis:
+        assembly: 5.0.5
+        reference_releases!: {}
+      group:
+        advisories!:
+          rpm: -1
+          rhcos: -1
+        release_jira: ART-0
+        shipment!:
+          advisories:
+            - kind: image
+        microshift_bootc_shipment!: {}
+        release_date: 2026-Dec-16
+        upgrades: 4.22.17,4.22.18,4.22.19,4.22.20,4.22.21,4.22.22,4.22.23,4.22.24,4.22.25,4.22.26,4.22.27,5.0.0,5.0.1,5.0.2,5.0.3,5.0.4,5.0.5
+        dependencies:
+          rpms!:
+            - el9: kernel-5.14.0-687.75.1.el9_8
+              why: CVE fix for CVE-2026-139120, CVE-2026-52910, CVE-2026-80909, CVE-2026-80971, CVE-2026-89619, CVE-2026-89652, CVE-2026-89801, CVE-2026-89803, CVE-2026-89899, CVE-2026-89968, CVE-2026-90000, CVE-2026-90001, CVE-2026-90230, CVE-2026-98853, CVE-2026-99567
+              non_gc_tag: hotfix
+            - el10: kernel-6.12.0-211.82.1.el10_2
+              why: CVE fix for CVE-2026-139120, CVE-2026-52910, CVE-2026-80909, CVE-2026-80971, CVE-2026-89619, CVE-2026-89652, CVE-2026-89801, CVE-2026-89803, CVE-2026-89899, CVE-2026-89968, CVE-2026-90000, CVE-2026-90001, CVE-2026-90230, CVE-2026-98853, CVE-2026-99567
+              non_gc_tag: hotfix
+      rhcos:
+        rhel-coreos:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:b514ba8771d664a10fff76653614ff5b60e0d7dd1b05aba10e2abeca77ccd4de
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:36c7fe05939236ec8252a70f803a1a0e3bedf50cb3d03dcd60950635061bd198
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:27a6f53c6d8db56df12d2ad5093fc0fde57d8ee3748c47a0686d4f3ec906d23c
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:c49d6c1a5a28a5605b0d59765ec92f8d49abf1e3e39ad123a15967caebc6f2c3
+        rhel-coreos-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:2cd28743941e87a4ab84d45165bb645797b757487772ecaf6973e49af10c43e9
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:8453daa62f54cea3ef98ae3a29be7b723982d6a6f4cf19c303e1493a4827c91d
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:ee02c19b75cd6109040965db8f8657c9167456234b6d89841bfb40afce139504
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:04dedcd44764be4f9d7cbdb120908ecc9ee97ed66c5526c2c57590de5b8bef4e
+        rhel-coreos-10:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:9f0dd5249fc4090d94e75aa524d8061fde04e82ce927b4f071591f521ca8a94a
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:492818d05ba8b16deec428ad7b544ca217a08d5c2bc6b0c29cc1e55dc3b707a7
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:cbddc89891ebf486ed0af9bf576db0dd84bf20240d8f37b1a3a924de3e87e44e
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:2411d6e569da317961dec84cde3df3c0e34ca42fa066674e7e19b3049c264983
+        rhel-coreos-10-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:d80c82b12e8b941864d3076467d66f905dee4f4ce75b1676dadd616cd2b38ebb
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:698426baad68d15ebe505b61b0a27af82095041916e2a8cb36a209c555d4fd99
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1da41dba64df3b4f75a1f1c287de8f3ec425d198fcdb99d7a8b053dde81edcb0
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:64e766a57f15dd6bdef556f67f810f04ed1aa7e2dc7d3857a921ece7e7e01dc8
+      members:
+        rpms:
+          - distgit_key: openshift-clients
+            why: Pin openshift-clients to match RHCOS build 5.0.9.8.202612150356-0
+            metadata:
+              is:
+                el8: openshift-clients-5.0.0-202612110958.p2.g3e165b4.assembly.stream.el8
+          - distgit_key: openshift-clients
+            why: Pin openshift-clients to match RHCOS build 5.0.9.8.202612150356-0
+            metadata:
+              is:
+                el9: openshift-clients-5.0.0-202612110958.p2.g3e165b4.assembly.stream.el9
+          - distgit_key: openshift-clients
+            why: Pin openshift-clients to match RHCOS build 5.0.9.8.202612150356-0
+            metadata:
+              is:
+                el10: openshift-clients-5.0.0-202612110958.p2.g3e165b4.assembly.stream.el10
+          - distgit_key: cri-o
+            why: Pin cri-o to match RHCOS build 5.0.9.8.202612150356-0
+            metadata:
+              is:
+                el9: cri-o-5.0.0-202612141734.p2.g270c1f4.assembly.stream.el9
+          - distgit_key: cri-o
+            why: Pin cri-o to match RHCOS build 5.0.9.8.202612150356-0
+            metadata:
+              is:
+                el10: cri-o-5.0.0-202612141734.p2.g270c1f4.assembly.stream.el10
+        images:
+          - distgit_key: driver-toolkit
+            why: CVE fix for CVE-2026-139120, CVE-2026-52910, CVE-2026-80909, CVE-2026-80971, CVE-2026-89619, CVE-2026-89652, CVE-2026-89801, CVE-2026-89803, CVE-2026-89899, CVE-2026-89968, CVE-2026-90000, CVE-2026-90001, CVE-2026-90230, CVE-2026-98853, CVE-2026-99567
+            metadata:
+              is:
+                nvr: driver-toolkit-container-v5.0.0-202612141734.p2.gb63b175.assembly.stream.el9
+          - distgit_key: driver-toolkit-rhel10
+            why: CVE fix for CVE-2026-139120, CVE-2026-52910, CVE-2026-80909, CVE-2026-80971, CVE-2026-89619, CVE-2026-89652, CVE-2026-89801, CVE-2026-89803, CVE-2026-89899, CVE-2026-89968, CVE-2026-90000, CVE-2026-90001, CVE-2026-90230, CVE-2026-98853, CVE-2026-99567
+            metadata:
+              is:
+                nvr: driver-toolkit-rhel10-container-v5.0.0-202612141734.p2.gb63b175.assembly.stream.el10
+          - distgit_key: openshift-enterprise-deployer
+            why: Pin oc image to 3e165b4 to match openshift-clients RPM (fix MISMATCHED_RPM_IMAGE_SIBLINGS)
+            metadata:
+              is:
+                nvr: openshift-enterprise-deployer-container-v5.0.0-202612141734.p2.g3e165b4.assembly.stream.el9
+          - distgit_key: openshift-enterprise-cli
+            why: Pin oc image to 3e165b4 to match openshift-clients RPM (fix MISMATCHED_RPM_IMAGE_SIBLINGS)
+            metadata:
+              is:
+                nvr: openshift-enterprise-cli-container-v5.0.0-202612141734.p2.g3e165b4.assembly.stream.el9
+          - distgit_key: ose-tools
+            why: Pin oc image to 3e165b4 to match openshift-clients RPM (fix MISMATCHED_RPM_IMAGE_SIBLINGS)
+            metadata:
+              is:
+                nvr: ose-tools-container-v5.0.0-202612141734.p2.g3e165b4.assembly.stream.el9
+          - distgit_key: ose-cli-artifacts
+            why: Pin oc image to 3e165b4 to match openshift-clients RPM (fix MISMATCHED_RPM_IMAGE_SIBLINGS)
+            metadata:
+              is:
+                nvr: ose-cli-artifacts-container-v5.0.0-202612141734.p2.g3e165b4.assembly.stream.el9
+      permits:
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ironic
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ironic-rhcos-downloader
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ose-insights-runtime-extractor
+      issues:
+        targeted_fixes_only: true
+        include:
+          - id: OCPBUGS-149379
+          - id: OCPBUGS-149378
+          - id: OCPBUGS-156258
+          - id: OCPBUGS-156250
+          - id: OCPBUGS-134887
+          - id: OCPBUGS-134989
+          - id: OCPBUGS-134639
+          - id: OCPBUGS-126761
+          - id: OCPBUGS-134604
+          - id: OCPBUGS-134468
+          - id: OCPBUGS-134441
+          - id: OCPBUGS-134394
+          - id: OCPBUGS-134382
+          - id: OCPBUGS-134368
+          - id: OCPBUGS-134135
+          - id: OCPBUGS-133428
+          - id: OCPBUGS-142093
   5.0.5:
     assembly:
       type: standard
