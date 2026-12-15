@@ -1,4 +1,70 @@
 releases:
+  4.16.79:
+    assembly:
+      type: standard
+      basis:
+        time: "2026-12-15T06:39:08+00:00"
+        reference_releases:
+          x86_64: 4.16.0-0.nightly-2026-12-15-141550
+      group:
+        advisories:
+          rpm: -1
+          rhcos: -1
+        release_jira: ART-0
+        shipment:
+          advisories:
+            - kind: image
+            - kind: extras
+            - kind: metadata
+            - kind: fbc
+        release_date: 2027-Jan-04
+        upgrades: 4.15.18,4.15.19,4.15.20,4.15.21,4.15.22,4.15.23,4.15.24,4.15.25,4.15.26,4.15.27,4.15.28,4.15.29,4.15.30,4.15.31,4.15.32,4.15.33,4.15.34,4.15.35,4.15.36,4.15.37,4.15.38,4.15.39,4.15.40,4.15.41,4.15.42,4.15.43,4.15.44,4.15.45,4.15.46,4.15.47,4.15.48,4.15.49,4.15.50,4.15.51,4.15.52,4.15.53,4.15.54,4.15.55,4.15.56,4.15.57,4.15.58,4.15.59,4.15.60,4.15.61,4.15.62,4.15.63,4.15.64,4.15.65,4.15.66,4.15.67,4.15.68,4.15.69,4.15.70,4.15.71,4.15.72,4.16.0,4.16.1,4.16.2,4.16.3,4.16.4,4.16.5,4.16.6,4.16.7,4.16.8,4.16.9,4.16.10,4.16.11,4.16.12,4.16.13,4.16.14,4.16.15,4.16.16,4.16.17,4.16.18,4.16.19,4.16.20,4.16.21,4.16.22,4.16.23,4.16.24,4.16.25,4.16.26,4.16.27,4.16.28,4.16.29,4.16.30,4.16.31,4.16.32,4.16.33,4.16.34,4.16.35,4.16.36,4.16.37,4.16.38,4.16.39,4.16.40,4.16.41,4.16.42,4.16.43,4.16.44,4.16.45,4.16.46,4.16.47,4.16.48,4.16.49,4.16.50,4.16.51,4.16.52,4.16.53,4.16.54,4.16.55,4.16.56,4.16.57,4.16.58,4.16.59,4.16.60,4.16.61,4.16.62,4.16.63,4.16.64,4.16.65,4.16.66,4.16.67,4.16.68,4.16.69,4.16.70,4.16.71,4.16.72,4.16.73,4.16.74,4.16.75,4.16.76,4.16.77,4.16.78
+      rhcos:
+        rhel-coreos:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:f97c43b8e9bff73da1a781eb285174ca1d072c9cf7e2ec4685f7e959ee07c5f1
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:5512377b070386301c8c2b540adbd3f53c8587c63c113470814343b6757b3d62
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:682f966607eada5ffff9401a77dc720a83e4caac40cd88c8d3ff70898d60ae0d
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:5d0b6ecc873469fbb932bf58c77527c63078f23ab97bf121a82cd5d9bc3c5c42
+        rhel-coreos-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:6319bf4d2b355e99e2efb90999f47b21f4aa88b69dba234fe1db4a1710bcf877
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:b73abf1084d13bc5b017601dd6827d7194771a2dae4ff9345e5f616f9d478bf4
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:226c724e5cbd204799728ded48bb01fba9b4f2676285006fca47f203f34fb382
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:3d0a85acf6e71ca319afaf7468533360206ce462d6692644babcbd9cf83fd4e1
+      members:
+        rpms: []
+        images:
+          - distgit_key: prometheus-operator-admission-webhook
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: prometheus-operator-admission-webhook-container-v4.16.0-202612022036.p2.g259da0c.assembly.stream.el9
+          - distgit_key: prometheus-config-reloader
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: prometheus-config-reloader-container-v4.16.0-202612022036.p2.g259da0c.assembly.stream.el9
+          - distgit_key: prometheus-operator
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: prometheus-operator-container-v4.16.0-202612022036.p2.g259da0c.assembly.stream.el9
+      issues:
+        include:
+          - id: OCPBUGS-156249 # CVE-2026-52910
+          - id: OCPBUGS-142090 # CVE-2026-99567
+          - id: OCPBUGS-149578 # CVE-2026-139281
+          - id: OCPBUGS-149365 # CVE-2026-139120
+          - id: OCPBUGS-142872 # CVE-2026-99362
+          - id: OCPBUGS-140651 # CVE-2026-99288
+          - id: OCPBUGS-137702 # CVE-2026-98549
+          - id: OCPBUGS-132130 # CVE-2026-90011
+          - id: OCPBUGS-129412 # CVE-2026-52929
+          - id: OCPBUGS-128368 # CVE-2026-81003
+          - id: OCPBUGS-128316 # CVE-2026-89972
+          - id: OCPBUGS-127342 # CVE-2026-90315
+          - id: OCPBUGS-126642 # CVE-2026-89480
   4.16.78:
     assembly:
       type: standard
