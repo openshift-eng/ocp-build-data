@@ -21,6 +21,9 @@ releases:
             - el9: kernel-5.14.0-570.165.1.el9_6
               why: CVE fix for CVE-2026-52910, CVE-2026-139120, CVE-2026-99567, CVE-2026-90003
               non_gc_tag: hotfix
+            - el9: cri-o-1.32.13-20.rhaos4.19.git7c88b13.el9
+              why: pin to match RHCOS build 4.19.9.6.202612141802-0
+              non_gc_tag: hotfix
       rhcos:
         rhel-coreos:
           images:
@@ -35,7 +38,22 @@ releases:
             ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:9eee1ae97a70f291264f9770eeb0f26893282e82f1b56a594483133c1ebb47e6
             s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:40ef23fed10fbe0bd2d9b7fdb5713b2958b78304ac1a50368d4da16640fa8bc8
       members:
-        rpms: []
+        rpms:
+          - distgit_key: openshift
+            why: pin to match RHCOS build 4.19.9.6.202612141802-0
+            metadata:
+              is:
+                el9: openshift-4.19.0-202612101953.p2.g6a69e39.assembly.stream.el9
+          - distgit_key: ose-gcp-gcr-image-credential-provider
+            why: pin to match RHCOS build 4.19.9.6.202612141802-0
+            metadata:
+              is:
+                el9: ose-gcp-gcr-image-credential-provider-4.19.0-202612101953.p2.g48ec810.assembly.stream.el9
+          - distgit_key: ose-azure-acr-image-credential-provider
+            why: pin to match RHCOS build 4.19.9.6.202612141802-0
+            metadata:
+              is:
+                el9: ose-azure-acr-image-credential-provider-4.19.0-202612101953.p2.gb249afb.assembly.stream.el9
         images:
           - distgit_key: driver-toolkit
             why: CVE fix for CVE-2026-52910, CVE-2026-139120, CVE-2026-99567, CVE-2026-90003
