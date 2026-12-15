@@ -62,7 +62,17 @@ releases:
             metadata:
               is:
                 el9: microshift-5.1.0~rc.1-202612150819.p0.g69f154f.assembly.rc.1.el9
-        images: []
+        images:
+          - distgit_key: microshift-bootc-rhel10
+            metadata:
+              is:
+                nvr: microshift-bootc-rhel10-container-v5.1-202612150933.p2.g69f154f.assembly.rc.1.el10
+            why: Pin microshift-bootc-rhel10 image to assembly
+          - distgit_key: microshift-bootc
+            metadata:
+              is:
+                nvr: microshift-bootc-container-v5.1-202612150933.p2.g69f154f.assembly.rc.1.el9
+            why: Pin microshift-bootc image to assembly
   rc.0:
     assembly:
       type: candidate
