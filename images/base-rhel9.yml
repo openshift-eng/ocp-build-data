@@ -1,0 +1,25 @@
+base_only: true
+content:
+  source:
+    git:
+      branch:
+        target: openshift-base-rhel9
+      url: git@github.com:openshift-priv/ocp-build-data.git
+      web: https://github.com/openshift-eng/ocp-build-data
+distgit:
+  component: base-rhel9-container
+  branch: rhaos-{MAJOR}.{MINOR}-rhel-9
+enabled_repos:
+- rhel-9-baseos-rpms
+- rhel-9-appstream-rpms
+for_release: false
+# Parent for this group's images. Do not publish gat-3-20-base-rhel9 through
+# acm-images-base-silent; that ReleasePlan is reused and has no GAT mapping.
+base_image_release:
+  enabled: false
+from:
+  stream: rhel9
+name: art-core/base-rhel9
+owners:
+- aos-team-art@redhat.com
+canonical_builders_from_upstream: false
