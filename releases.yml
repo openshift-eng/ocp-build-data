@@ -255,8 +255,8 @@ releases:
       type: standard
       basis:
         fbc_pullspecs:
-          '4.22': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:9cc307930e4ab4cee61b23b589019a5722818468d8fea3630ed2accae27f71fc
-          '5.0': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:e05f2c058fa3ff9162474d7856c070e035cdf7cbaf5db16f3873022f00937fd5
+          '4.22': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:1d86ed36ebc3133583cc178e785db9524db1e3156f68a595b85e10a2b4b1ff07
+          '5.0': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:39b36e0845e9e8f0907db596db2f2afa00b5a10628055fbc95f3a4d8046e9e33
       members:
         images:
           - distgit_key: acm-cli
@@ -328,7 +328,7 @@ releases:
             why: Pin this image build for the assembly
             metadata:
               is:
-                nvr: acm-klusterlet-addon-controller-container-5.0.0-202612140809.p2.g0b1485d.assembly.stream.el9
+                nvr: acm-klusterlet-addon-controller-container-5.0.0-202612142313.p2.gf7641e1.assembly.stream.el9
           - distgit_key: kube-rbac-proxy
             why: Pin this image build for the assembly
             metadata:
@@ -388,12 +388,12 @@ releases:
             why: Pin this image build for the assembly
             metadata:
               is:
-                nvr: acm-multicluster-role-assignment-container-5.0.0-202612140809.p2.g05b7d6e.assembly.stream.el9
+                nvr: acm-multicluster-role-assignment-container-5.0.0-202612142011.p2.g8526b50.assembly.stream.el9
           - distgit_key: multiclusterhub-operator
             why: Pin this image build for the assembly
             metadata:
               is:
-                nvr: acm-multiclusterhub-operator-container-5.0.0-202612141612.p2.g9a5df72.assembly.stream.el9
+                nvr: acm-multiclusterhub-operator-container-5.0.0-202612142313.p2.gedef396.assembly.stream.el9
           - distgit_key: must-gather
             why: Pin this image build for the assembly
             metadata:
@@ -498,8 +498,8 @@ releases:
         fbc_builds:
           '4.22':
             multiclusterhub-operator:
-              nvr: multiclusterhub-operator-fbc-5.0.0-20261214174648.ocp4.22
-              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:9cc307930e4ab4cee61b23b589019a5722818468d8fea3630ed2accae27f71fc
+              nvr: multiclusterhub-operator-fbc-5.0.0-20261215004228.ocp4.22
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:1d86ed36ebc3133583cc178e785db9524db1e3156f68a595b85e10a2b4b1ff07
               operand_nvrs:
                 - acm-cert-policy-controller-container-5.0.0-202612141513.p2.gf8fbb20.assembly.stream.el9
                 - acm-cli-container-5.0.0-202612140809.p2.g32f538d.assembly.stream.el9
@@ -514,7 +514,7 @@ releases:
                 - acm-grafana-dashboard-loader-container-5.0.0-202612140809.p2.g024f15e.assembly.stream.el9
                 - acm-insights-client-container-5.0.0-202612140809.p2.gf1b6849.assembly.stream.el9
                 - acm-insights-metrics-container-5.0.0-202612140809.p2.g9b1c4a8.assembly.stream.el9
-                - acm-klusterlet-addon-controller-container-5.0.0-202612140809.p2.g0b1485d.assembly.stream.el9
+                - acm-klusterlet-addon-controller-container-5.0.0-202612142313.p2.gf7641e1.assembly.stream.el9
                 - acm-kube-rbac-proxy-container-5.0.0-202612140809.p2.g6dcd11b.assembly.stream.el9
                 - acm-kube-state-metrics-container-5.0.0-202612140809.p2.g62f2ceb.assembly.stream.el9
                 - acm-memcached-exporter-container-5.0.0-202612141012.p2.g1d88c15.assembly.stream.el9
@@ -526,8 +526,8 @@ releases:
                 - acm-multicluster-operators-application-container-5.0.0-202612140809.p2.g57aa434.assembly.stream.el9
                 - acm-multicluster-operators-channel-container-5.0.0-202612140809.p2.g819e78a.assembly.stream.el9
                 - acm-multicluster-operators-subscription-container-5.0.0-202612140809.p2.gf248edd.assembly.stream.el9
-                - acm-multicluster-role-assignment-container-5.0.0-202612140809.p2.g05b7d6e.assembly.stream.el9
-                - acm-multiclusterhub-operator-container-5.0.0-202612141612.p2.g9a5df72.assembly.stream.el9
+                - acm-multicluster-role-assignment-container-5.0.0-202612142011.p2.g8526b50.assembly.stream.el9
+                - acm-multiclusterhub-operator-container-5.0.0-202612142313.p2.gedef396.assembly.stream.el9
                 - acm-must-gather-container-5.0.0-202612141513.p2.g44778e6.assembly.stream.el9
                 - acm-node-exporter-container-5.0.0-202612140809.p2.g221d474.assembly.stream.el9
                 - acm-obo-prometheus-operator-container-5.0.0-202612140809.p2.g5d391ea.assembly.stream.el9
@@ -549,8 +549,8 @@ releases:
                 - acm-volsync-addon-controller-container-5.0.0-202612140809.p2.gd6eb62f.assembly.stream.el9
           '5.0':
             multiclusterhub-operator:
-              nvr: multiclusterhub-operator-fbc-5.0.0-20261214174905.ocp5.0
-              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:e05f2c058fa3ff9162474d7856c070e035cdf7cbaf5db16f3873022f00937fd5
+              nvr: multiclusterhub-operator-fbc-5.0.0-20261215004230.ocp5.0
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:39b36e0845e9e8f0907db596db2f2afa00b5a10628055fbc95f3a4d8046e9e33
               operand_nvrs:
                 - acm-cert-policy-controller-container-5.0.0-202612141513.p2.gf8fbb20.assembly.stream.el9
                 - acm-cli-container-5.0.0-202612140809.p2.g32f538d.assembly.stream.el9
@@ -565,7 +565,7 @@ releases:
                 - acm-grafana-dashboard-loader-container-5.0.0-202612140809.p2.g024f15e.assembly.stream.el9
                 - acm-insights-client-container-5.0.0-202612140809.p2.gf1b6849.assembly.stream.el9
                 - acm-insights-metrics-container-5.0.0-202612140809.p2.g9b1c4a8.assembly.stream.el9
-                - acm-klusterlet-addon-controller-container-5.0.0-202612140809.p2.g0b1485d.assembly.stream.el9
+                - acm-klusterlet-addon-controller-container-5.0.0-202612142313.p2.gf7641e1.assembly.stream.el9
                 - acm-kube-rbac-proxy-container-5.0.0-202612140809.p2.g6dcd11b.assembly.stream.el9
                 - acm-kube-state-metrics-container-5.0.0-202612140809.p2.g62f2ceb.assembly.stream.el9
                 - acm-memcached-exporter-container-5.0.0-202612141012.p2.g1d88c15.assembly.stream.el9
@@ -577,8 +577,8 @@ releases:
                 - acm-multicluster-operators-application-container-5.0.0-202612140809.p2.g57aa434.assembly.stream.el9
                 - acm-multicluster-operators-channel-container-5.0.0-202612140809.p2.g819e78a.assembly.stream.el9
                 - acm-multicluster-operators-subscription-container-5.0.0-202612140809.p2.gf248edd.assembly.stream.el9
-                - acm-multicluster-role-assignment-container-5.0.0-202612140809.p2.g05b7d6e.assembly.stream.el9
-                - acm-multiclusterhub-operator-container-5.0.0-202612141612.p2.g9a5df72.assembly.stream.el9
+                - acm-multicluster-role-assignment-container-5.0.0-202612142011.p2.g8526b50.assembly.stream.el9
+                - acm-multiclusterhub-operator-container-5.0.0-202612142313.p2.gedef396.assembly.stream.el9
                 - acm-must-gather-container-5.0.0-202612141513.p2.g44778e6.assembly.stream.el9
                 - acm-node-exporter-container-5.0.0-202612140809.p2.g221d474.assembly.stream.el9
                 - acm-obo-prometheus-operator-container-5.0.0-202612140809.p2.g5d391ea.assembly.stream.el9
