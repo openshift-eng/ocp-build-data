@@ -1,4 +1,55 @@
 releases:
+  4.17.62:
+    assembly:
+      type: standard
+      basis:
+        time: "2026-12-16T02:28:03+00:00"
+        reference_releases:
+          x86_64: 4.17.0-0.nightly-2026-12-16-053815
+      group:
+        advisories:
+          rpm: -1
+          rhcos: -1
+        release_jira: ART-0
+        shipment:
+          advisories:
+            - kind: image
+            - kind: extras
+            - kind: metadata
+            - kind: fbc
+        release_date: 2027-Jan-04
+        upgrades: 4.16.8,4.16.9,4.16.10,4.16.11,4.16.12,4.16.13,4.16.14,4.16.15,4.16.16,4.16.17,4.16.18,4.16.19,4.16.20,4.16.21,4.16.22,4.16.23,4.16.24,4.16.25,4.16.26,4.16.27,4.16.28,4.16.29,4.16.30,4.16.31,4.16.32,4.16.33,4.16.34,4.16.35,4.16.36,4.16.37,4.16.38,4.16.39,4.16.40,4.16.41,4.16.42,4.16.43,4.16.44,4.16.45,4.16.46,4.16.47,4.16.48,4.16.49,4.16.50,4.16.51,4.16.52,4.16.53,4.16.54,4.16.55,4.16.56,4.16.57,4.16.58,4.16.59,4.16.60,4.16.61,4.16.62,4.16.63,4.16.64,4.16.65,4.16.66,4.16.67,4.16.68,4.16.69,4.16.70,4.16.71,4.16.72,4.16.73,4.16.74,4.16.75,4.16.76,4.16.77,4.16.78,4.16.79,4.17.0,4.17.1,4.17.2,4.17.3,4.17.4,4.17.5,4.17.6,4.17.7,4.17.8,4.17.9,4.17.10,4.17.11,4.17.12,4.17.13,4.17.14,4.17.15,4.17.16,4.17.17,4.17.18,4.17.19,4.17.20,4.17.21,4.17.22,4.17.23,4.17.24,4.17.25,4.17.26,4.17.27,4.17.28,4.17.29,4.17.30,4.17.31,4.17.32,4.17.33,4.17.34,4.17.35,4.17.36,4.17.37,4.17.38,4.17.39,4.17.40,4.17.41,4.17.42,4.17.43,4.17.44,4.17.45,4.17.46,4.17.47,4.17.48,4.17.49,4.17.50,4.17.51,4.17.52,4.17.53,4.17.54,4.17.55,4.17.56,4.17.57,4.17.58,4.17.59,4.17.60,4.17.61
+      rhcos:
+        rhel-coreos:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:7b8b2cccd8a048b1801ebe06649f8a341bd8e4b0138a50878ec0edab3150e83b
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:60b0ae5e47322da296b3316b3b8f19799d0d2304c14552282f0fd568806e2849
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1ad931172f2c7ab6d3e38c3dc765b8ade06446033b287f186dc13ed18b6f8291
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:8856ef71ff359a63f3cea4ae5ab1b5be87129fdef4577bdc4def9f7ff65fce5c
+        rhel-coreos-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:f892ff3e8bc93150894a98f1eb184be2f3c199fa9cfea2203b7e99d9f260f426
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:8dc546b11414af6dac884010fe4b3804dfd5fe2c99277c46a7566b7c629fc40b
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:73e1b0444780757dd90b228f6216bf30c7e2c910d6a87456734f8c33313a6c9a
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:8c4b23133c7864d640d96b400d03338ac8237c404e0b5506526a1dec31c904bf
+      members:
+        rpms: []
+        images:
+          - distgit_key: prometheus-operator-admission-webhook
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: prometheus-operator-admission-webhook-container-v4.17.0-202611200204.p2.g4db03df.assembly.stream.el9
+          - distgit_key: prometheus-operator
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: prometheus-operator-container-v4.17.0-202611200204.p2.g4db03df.assembly.stream.el9
+          - distgit_key: prometheus-config-reloader
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: prometheus-config-reloader-container-v4.17.0-202611201758.p2.g4db03df.assembly.stream.el9
   4.17.61:
     assembly:
       type: standard
