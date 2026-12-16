@@ -102,6 +102,8 @@ cachito:
   version: 2
 
 rhcos:
+  # RHCOS builds come from ART and use the payload image shipment release flow.
+  from_art: true
   payload_tags:
     - name: rhel-coreos
       rhcos_index_tag: quay.io/redhat-user-workloads/ocp-art-tenant/art-images:{MAJOR}.{MINOR}-{RHCOS_EL_MAJOR}.{RHCOS_EL_MINOR}-node-image
