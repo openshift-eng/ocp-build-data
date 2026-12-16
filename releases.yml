@@ -5,3 +5,79 @@ releases:
       group:
         shipment:
           mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/982
+  8.2.4:
+    assembly:
+      type: standard
+      basis: {}
+      group:
+        shipment:
+          advisories:
+          - kind: image
+          - kind: fbc
+      members:
+        images:
+        - distgit_key: mta-analyzer-addon
+          why: Pin this image build for the assembly
+          metadata:
+            is:
+              nvr: mta-analyzer-addon-container-8.2.4-202612161602.p2.g3848a28.assembly.stream.el9
+        - distgit_key: mta-cli
+          why: Pin this image build for the assembly
+          metadata:
+            is:
+              nvr: mta-cli-container-8.2.4-202612161602.p2.gaf9df31.assembly.stream.el9
+        - distgit_key: mta-discovery-addon
+          why: Pin this image build for the assembly
+          metadata:
+            is:
+              nvr: mta-discovery-addon-container-8.2.4-202612161311.p2.g037ebe0.assembly.stream.el9
+        - distgit_key: mta-dotnet-external-provider
+          why: Pin this image build for the assembly
+          metadata:
+            is:
+              nvr: mta-dotnet-external-provider-container-8.2.4-202612151112.p2.g8de7fd3.assembly.stream.el9
+        - distgit_key: mta-go-external-provider
+          why: Pin this image build for the assembly
+          metadata:
+            is:
+              nvr: mta-go-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+        - distgit_key: mta-hub
+          why: Pin this image build for the assembly
+          metadata:
+            is:
+              nvr: mta-hub-container-8.2.4-202612161500.p3.g19246a2.assembly.stream.el9
+        - distgit_key: mta-java-external-provider
+          why: Pin this image build for the assembly
+          metadata:
+            is:
+              nvr: mta-java-external-provider-container-8.2.4-202612151112.p2.gd8db508.assembly.stream.el9
+        - distgit_key: mta-nodejs-external-provider
+          why: Pin this image build for the assembly
+          metadata:
+            is:
+              nvr: mta-nodejs-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+        - distgit_key: mta-operator
+          why: Pin this image build for the assembly
+          metadata:
+            is:
+              nvr: mta-operator-container-8.2.4-202612161602.p2.gdee0f37.assembly.stream.el9
+        - distgit_key: mta-platform-addon
+          why: Pin this image build for the assembly
+          metadata:
+            is:
+              nvr: mta-platform-addon-container-8.2.4-202612161311.p2.g8819b93.assembly.stream.el9
+        - distgit_key: mta-python-external-provider
+          why: Pin this image build for the assembly
+          metadata:
+            is:
+              nvr: mta-python-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+        - distgit_key: mta-solution-server
+          why: Pin this image build for the assembly
+          metadata:
+            is:
+              nvr: mta-solution-server-container-8.2.4-202612151112.p2.g89b1956.assembly.stream.el9
+        - distgit_key: mta-ui
+          why: Pin this image build for the assembly
+          metadata:
+            is:
+              nvr: mta-ui-container-8.2.4-202612161602.p2.g0481d06.assembly.stream.el9
