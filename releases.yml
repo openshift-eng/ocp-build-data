@@ -4,11 +4,11 @@ releases:
       type: standard
       basis:
         fbc_pullspecs:
-          '4.16': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:9ce18403405fbcee7272dad0980ddf01fef144f520b5e56dd317bc7cabc67c92
-          '4.17': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:ba7906a7516584954d296f9b0d34a16e941a66aee02084a1d732021ed629ceb5
-          '4.18': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:0747ac709bc798372f007075ec96ed353cd469d1fe252e33048ad627c6c4b372
-          '4.19': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:cc628d1f6803c00974764b117342edbfea65aff83c60ab11f0c2f5cb88897310
-          '4.20': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:debf89208950a3024be36e883f07611770d5b1ef5e5639e1410884e4a8b53e11
+          '4.16': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:5dfc26bfb5d10668c72b3d0f13a5a7464ab5962445b23e516ccad628efe5656d
+          '4.17': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:4315832693511cbf400f1089f96e3e7cc800d4880870ab245e3e8cccab034ce4
+          '4.18': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:c5d7a6abd8cbc6183de18dc4a9587a11e8018a7ceef5ac1f5a93561204241d3f
+          '4.19': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:0462d1256ee88c1680da09240c2c42e5bd5e8a28067635dd5de97377e0d170d0
+          '4.20': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:7b9e8d5cd3163c9ddb12f8e4b8dba604b14942f68037945a795e61a0b3b4a946
       members:
         images:
           - distgit_key: acm-cli
@@ -20,7 +20,7 @@ releases:
             why: Pin this image build for the assembly
             metadata:
               is:
-                nvr: acm-cert-policy-controller-container-2.14.8-202612140540.p2.g5bad05e.assembly.stream.el9
+                nvr: acm-cert-policy-controller-container-2.14.8-202612141616.p2.g69ca702.assembly.stream.el9
           - distgit_key: cluster-backup-controller
             why: Pin this image build for the assembly
             metadata:
@@ -50,17 +50,17 @@ releases:
             why: Pin this image build for the assembly
             metadata:
               is:
-                nvr: acm-governance-policy-addon-controller-container-2.14.8-202612140540.p2.g4418159.assembly.stream.el9
+                nvr: acm-governance-policy-addon-controller-container-2.14.8-202612141616.p2.gf16b325.assembly.stream.el9
           - distgit_key: governance-policy-framework-addon
             why: Pin this image build for the assembly
             metadata:
               is:
-                nvr: acm-governance-policy-framework-addon-container-2.14.8-202612140540.p2.g59acbe0.assembly.stream.el9
+                nvr: acm-governance-policy-framework-addon-container-2.14.8-202612141616.p2.gc8587b6.assembly.stream.el9
           - distgit_key: governance-policy-propagator
             why: Pin this image build for the assembly
             metadata:
               is:
-                nvr: acm-governance-policy-propagator-container-2.14.8-202612140540.p2.g17938ea.assembly.stream.el9
+                nvr: acm-governance-policy-propagator-container-2.14.8-202612141616.p2.g5088f1a.assembly.stream.el9
           - distgit_key: grafana
             why: Pin this image build for the assembly
             metadata:
@@ -140,7 +140,7 @@ releases:
             why: Pin this image build for the assembly
             metadata:
               is:
-                nvr: acm-multiclusterhub-operator-container-2.14.8-202612141411.p2.gf3c8415.assembly.stream.el9
+                nvr: acm-multiclusterhub-operator-container-2.14.8-202612141811.p2.ge2a0bc1.assembly.stream.el9
           - distgit_key: must-gather
             why: Pin this image build for the assembly
             metadata:
@@ -240,19 +240,19 @@ releases:
         fbc_builds:
           '4.16':
             multiclusterhub-operator:
-              nvr: multiclusterhub-operator-fbc-2.14.8-20261214155827.ocp4.16
-              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:9ce18403405fbcee7272dad0980ddf01fef144f520b5e56dd317bc7cabc67c92
+              nvr: multiclusterhub-operator-fbc-2.14.8-20261214232101.ocp4.16
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:5dfc26bfb5d10668c72b3d0f13a5a7464ab5962445b23e516ccad628efe5656d
               operand_nvrs:
-                - acm-cert-policy-controller-container-2.14.8-202612140540.p2.g5bad05e.assembly.stream.el9
+                - acm-cert-policy-controller-container-2.14.8-202612141616.p2.g69ca702.assembly.stream.el9
                 - acm-cli-container-2.14.8-202612140540.p2.gff7bc00.assembly.stream.el9
                 - acm-cluster-backup-controller-container-2.14.8-202612140540.p2.g9a9c0a9.assembly.stream.el9
                 - acm-cluster-permission-container-2.14.8-202612140540.p2.g0403208.assembly.stream.el9
                 - acm-config-policy-controller-container-2.14.8-202612140540.p2.g168a50d.assembly.stream.el9
                 - acm-console-container-2.14.8-202612102003.p2.g85da36d.assembly.stream.el9
                 - acm-endpoint-monitoring-operator-container-2.14.8-202612140540.p2.g816758f.assembly.stream.el9
-                - acm-governance-policy-addon-controller-container-2.14.8-202612140540.p2.g4418159.assembly.stream.el9
-                - acm-governance-policy-framework-addon-container-2.14.8-202612140540.p2.g59acbe0.assembly.stream.el9
-                - acm-governance-policy-propagator-container-2.14.8-202612140540.p2.g17938ea.assembly.stream.el9
+                - acm-governance-policy-addon-controller-container-2.14.8-202612141616.p2.gf16b325.assembly.stream.el9
+                - acm-governance-policy-framework-addon-container-2.14.8-202612141616.p2.gc8587b6.assembly.stream.el9
+                - acm-governance-policy-propagator-container-2.14.8-202612141616.p2.g5088f1a.assembly.stream.el9
                 - acm-grafana-container-2.14.8-202612141411.p2.gfda5d78.assembly.stream.el9
                 - acm-grafana-dashboard-loader-container-2.14.8-202612140540.p2.g816758f.assembly.stream.el9
                 - acm-insights-client-container-2.14.8-202612140540.p2.g1ae3837.assembly.stream.el9
@@ -268,7 +268,7 @@ releases:
                 - acm-multicluster-operators-application-container-2.14.8-202612140540.p2.g111b16e.assembly.stream.el9
                 - acm-multicluster-operators-channel-container-2.14.8-202612140540.p2.gfe5eb8a.assembly.stream.el9
                 - acm-multicluster-operators-subscription-container-2.14.8-202612140540.p2.g147960b.assembly.stream.el9
-                - acm-multiclusterhub-operator-container-2.14.8-202612141411.p2.gf3c8415.assembly.stream.el9
+                - acm-multiclusterhub-operator-container-2.14.8-202612141811.p2.ge2a0bc1.assembly.stream.el9
                 - acm-must-gather-container-2.14.8-202612140540.p2.g3dbca79.assembly.stream.el9
                 - acm-node-exporter-container-2.14.8-202612140540.p2.gd7e71d5.assembly.stream.el9
                 - acm-observatorium-container-2.14.8-202612140540.p2.g4393a87.assembly.stream.el9
@@ -289,19 +289,19 @@ releases:
                 - acm-volsync-addon-controller-container-2.14.8-202612140540.p2.ga75ab21.assembly.stream.el9
           '4.17':
             multiclusterhub-operator:
-              nvr: multiclusterhub-operator-fbc-2.14.8-20261214155838.ocp4.17
-              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:ba7906a7516584954d296f9b0d34a16e941a66aee02084a1d732021ed629ceb5
+              nvr: multiclusterhub-operator-fbc-2.14.8-20261214232119.ocp4.17
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:4315832693511cbf400f1089f96e3e7cc800d4880870ab245e3e8cccab034ce4
               operand_nvrs:
-                - acm-cert-policy-controller-container-2.14.8-202612140540.p2.g5bad05e.assembly.stream.el9
+                - acm-cert-policy-controller-container-2.14.8-202612141616.p2.g69ca702.assembly.stream.el9
                 - acm-cli-container-2.14.8-202612140540.p2.gff7bc00.assembly.stream.el9
                 - acm-cluster-backup-controller-container-2.14.8-202612140540.p2.g9a9c0a9.assembly.stream.el9
                 - acm-cluster-permission-container-2.14.8-202612140540.p2.g0403208.assembly.stream.el9
                 - acm-config-policy-controller-container-2.14.8-202612140540.p2.g168a50d.assembly.stream.el9
                 - acm-console-container-2.14.8-202612102003.p2.g85da36d.assembly.stream.el9
                 - acm-endpoint-monitoring-operator-container-2.14.8-202612140540.p2.g816758f.assembly.stream.el9
-                - acm-governance-policy-addon-controller-container-2.14.8-202612140540.p2.g4418159.assembly.stream.el9
-                - acm-governance-policy-framework-addon-container-2.14.8-202612140540.p2.g59acbe0.assembly.stream.el9
-                - acm-governance-policy-propagator-container-2.14.8-202612140540.p2.g17938ea.assembly.stream.el9
+                - acm-governance-policy-addon-controller-container-2.14.8-202612141616.p2.gf16b325.assembly.stream.el9
+                - acm-governance-policy-framework-addon-container-2.14.8-202612141616.p2.gc8587b6.assembly.stream.el9
+                - acm-governance-policy-propagator-container-2.14.8-202612141616.p2.g5088f1a.assembly.stream.el9
                 - acm-grafana-container-2.14.8-202612141411.p2.gfda5d78.assembly.stream.el9
                 - acm-grafana-dashboard-loader-container-2.14.8-202612140540.p2.g816758f.assembly.stream.el9
                 - acm-insights-client-container-2.14.8-202612140540.p2.g1ae3837.assembly.stream.el9
@@ -317,7 +317,7 @@ releases:
                 - acm-multicluster-operators-application-container-2.14.8-202612140540.p2.g111b16e.assembly.stream.el9
                 - acm-multicluster-operators-channel-container-2.14.8-202612140540.p2.gfe5eb8a.assembly.stream.el9
                 - acm-multicluster-operators-subscription-container-2.14.8-202612140540.p2.g147960b.assembly.stream.el9
-                - acm-multiclusterhub-operator-container-2.14.8-202612141411.p2.gf3c8415.assembly.stream.el9
+                - acm-multiclusterhub-operator-container-2.14.8-202612141811.p2.ge2a0bc1.assembly.stream.el9
                 - acm-must-gather-container-2.14.8-202612140540.p2.g3dbca79.assembly.stream.el9
                 - acm-node-exporter-container-2.14.8-202612140540.p2.gd7e71d5.assembly.stream.el9
                 - acm-observatorium-container-2.14.8-202612140540.p2.g4393a87.assembly.stream.el9
@@ -338,19 +338,19 @@ releases:
                 - acm-volsync-addon-controller-container-2.14.8-202612140540.p2.ga75ab21.assembly.stream.el9
           '4.18':
             multiclusterhub-operator:
-              nvr: multiclusterhub-operator-fbc-2.14.8-20261214155848.ocp4.18
-              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:0747ac709bc798372f007075ec96ed353cd469d1fe252e33048ad627c6c4b372
+              nvr: multiclusterhub-operator-fbc-2.14.8-20261214232118.ocp4.18
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:c5d7a6abd8cbc6183de18dc4a9587a11e8018a7ceef5ac1f5a93561204241d3f
               operand_nvrs:
-                - acm-cert-policy-controller-container-2.14.8-202612140540.p2.g5bad05e.assembly.stream.el9
+                - acm-cert-policy-controller-container-2.14.8-202612141616.p2.g69ca702.assembly.stream.el9
                 - acm-cli-container-2.14.8-202612140540.p2.gff7bc00.assembly.stream.el9
                 - acm-cluster-backup-controller-container-2.14.8-202612140540.p2.g9a9c0a9.assembly.stream.el9
                 - acm-cluster-permission-container-2.14.8-202612140540.p2.g0403208.assembly.stream.el9
                 - acm-config-policy-controller-container-2.14.8-202612140540.p2.g168a50d.assembly.stream.el9
                 - acm-console-container-2.14.8-202612102003.p2.g85da36d.assembly.stream.el9
                 - acm-endpoint-monitoring-operator-container-2.14.8-202612140540.p2.g816758f.assembly.stream.el9
-                - acm-governance-policy-addon-controller-container-2.14.8-202612140540.p2.g4418159.assembly.stream.el9
-                - acm-governance-policy-framework-addon-container-2.14.8-202612140540.p2.g59acbe0.assembly.stream.el9
-                - acm-governance-policy-propagator-container-2.14.8-202612140540.p2.g17938ea.assembly.stream.el9
+                - acm-governance-policy-addon-controller-container-2.14.8-202612141616.p2.gf16b325.assembly.stream.el9
+                - acm-governance-policy-framework-addon-container-2.14.8-202612141616.p2.gc8587b6.assembly.stream.el9
+                - acm-governance-policy-propagator-container-2.14.8-202612141616.p2.g5088f1a.assembly.stream.el9
                 - acm-grafana-container-2.14.8-202612141411.p2.gfda5d78.assembly.stream.el9
                 - acm-grafana-dashboard-loader-container-2.14.8-202612140540.p2.g816758f.assembly.stream.el9
                 - acm-insights-client-container-2.14.8-202612140540.p2.g1ae3837.assembly.stream.el9
@@ -366,7 +366,7 @@ releases:
                 - acm-multicluster-operators-application-container-2.14.8-202612140540.p2.g111b16e.assembly.stream.el9
                 - acm-multicluster-operators-channel-container-2.14.8-202612140540.p2.gfe5eb8a.assembly.stream.el9
                 - acm-multicluster-operators-subscription-container-2.14.8-202612140540.p2.g147960b.assembly.stream.el9
-                - acm-multiclusterhub-operator-container-2.14.8-202612141411.p2.gf3c8415.assembly.stream.el9
+                - acm-multiclusterhub-operator-container-2.14.8-202612141811.p2.ge2a0bc1.assembly.stream.el9
                 - acm-must-gather-container-2.14.8-202612140540.p2.g3dbca79.assembly.stream.el9
                 - acm-node-exporter-container-2.14.8-202612140540.p2.gd7e71d5.assembly.stream.el9
                 - acm-observatorium-container-2.14.8-202612140540.p2.g4393a87.assembly.stream.el9
@@ -387,19 +387,19 @@ releases:
                 - acm-volsync-addon-controller-container-2.14.8-202612140540.p2.ga75ab21.assembly.stream.el9
           '4.19':
             multiclusterhub-operator:
-              nvr: multiclusterhub-operator-fbc-2.14.8-20261214155900.ocp4.19
-              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:cc628d1f6803c00974764b117342edbfea65aff83c60ab11f0c2f5cb88897310
+              nvr: multiclusterhub-operator-fbc-2.14.8-20261214231921.ocp4.19
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:0462d1256ee88c1680da09240c2c42e5bd5e8a28067635dd5de97377e0d170d0
               operand_nvrs:
-                - acm-cert-policy-controller-container-2.14.8-202612140540.p2.g5bad05e.assembly.stream.el9
+                - acm-cert-policy-controller-container-2.14.8-202612141616.p2.g69ca702.assembly.stream.el9
                 - acm-cli-container-2.14.8-202612140540.p2.gff7bc00.assembly.stream.el9
                 - acm-cluster-backup-controller-container-2.14.8-202612140540.p2.g9a9c0a9.assembly.stream.el9
                 - acm-cluster-permission-container-2.14.8-202612140540.p2.g0403208.assembly.stream.el9
                 - acm-config-policy-controller-container-2.14.8-202612140540.p2.g168a50d.assembly.stream.el9
                 - acm-console-container-2.14.8-202612102003.p2.g85da36d.assembly.stream.el9
                 - acm-endpoint-monitoring-operator-container-2.14.8-202612140540.p2.g816758f.assembly.stream.el9
-                - acm-governance-policy-addon-controller-container-2.14.8-202612140540.p2.g4418159.assembly.stream.el9
-                - acm-governance-policy-framework-addon-container-2.14.8-202612140540.p2.g59acbe0.assembly.stream.el9
-                - acm-governance-policy-propagator-container-2.14.8-202612140540.p2.g17938ea.assembly.stream.el9
+                - acm-governance-policy-addon-controller-container-2.14.8-202612141616.p2.gf16b325.assembly.stream.el9
+                - acm-governance-policy-framework-addon-container-2.14.8-202612141616.p2.gc8587b6.assembly.stream.el9
+                - acm-governance-policy-propagator-container-2.14.8-202612141616.p2.g5088f1a.assembly.stream.el9
                 - acm-grafana-container-2.14.8-202612141411.p2.gfda5d78.assembly.stream.el9
                 - acm-grafana-dashboard-loader-container-2.14.8-202612140540.p2.g816758f.assembly.stream.el9
                 - acm-insights-client-container-2.14.8-202612140540.p2.g1ae3837.assembly.stream.el9
@@ -415,7 +415,7 @@ releases:
                 - acm-multicluster-operators-application-container-2.14.8-202612140540.p2.g111b16e.assembly.stream.el9
                 - acm-multicluster-operators-channel-container-2.14.8-202612140540.p2.gfe5eb8a.assembly.stream.el9
                 - acm-multicluster-operators-subscription-container-2.14.8-202612140540.p2.g147960b.assembly.stream.el9
-                - acm-multiclusterhub-operator-container-2.14.8-202612141411.p2.gf3c8415.assembly.stream.el9
+                - acm-multiclusterhub-operator-container-2.14.8-202612141811.p2.ge2a0bc1.assembly.stream.el9
                 - acm-must-gather-container-2.14.8-202612140540.p2.g3dbca79.assembly.stream.el9
                 - acm-node-exporter-container-2.14.8-202612140540.p2.gd7e71d5.assembly.stream.el9
                 - acm-observatorium-container-2.14.8-202612140540.p2.g4393a87.assembly.stream.el9
@@ -436,19 +436,19 @@ releases:
                 - acm-volsync-addon-controller-container-2.14.8-202612140540.p2.ga75ab21.assembly.stream.el9
           '4.20':
             multiclusterhub-operator:
-              nvr: multiclusterhub-operator-fbc-2.14.8-20261214155912.ocp4.20
-              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:debf89208950a3024be36e883f07611770d5b1ef5e5639e1410884e4a8b53e11
+              nvr: multiclusterhub-operator-fbc-2.14.8-20261214232056.ocp4.20
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:7b9e8d5cd3163c9ddb12f8e4b8dba604b14942f68037945a795e61a0b3b4a946
               operand_nvrs:
-                - acm-cert-policy-controller-container-2.14.8-202612140540.p2.g5bad05e.assembly.stream.el9
+                - acm-cert-policy-controller-container-2.14.8-202612141616.p2.g69ca702.assembly.stream.el9
                 - acm-cli-container-2.14.8-202612140540.p2.gff7bc00.assembly.stream.el9
                 - acm-cluster-backup-controller-container-2.14.8-202612140540.p2.g9a9c0a9.assembly.stream.el9
                 - acm-cluster-permission-container-2.14.8-202612140540.p2.g0403208.assembly.stream.el9
                 - acm-config-policy-controller-container-2.14.8-202612140540.p2.g168a50d.assembly.stream.el9
                 - acm-console-container-2.14.8-202612102003.p2.g85da36d.assembly.stream.el9
                 - acm-endpoint-monitoring-operator-container-2.14.8-202612140540.p2.g816758f.assembly.stream.el9
-                - acm-governance-policy-addon-controller-container-2.14.8-202612140540.p2.g4418159.assembly.stream.el9
-                - acm-governance-policy-framework-addon-container-2.14.8-202612140540.p2.g59acbe0.assembly.stream.el9
-                - acm-governance-policy-propagator-container-2.14.8-202612140540.p2.g17938ea.assembly.stream.el9
+                - acm-governance-policy-addon-controller-container-2.14.8-202612141616.p2.gf16b325.assembly.stream.el9
+                - acm-governance-policy-framework-addon-container-2.14.8-202612141616.p2.gc8587b6.assembly.stream.el9
+                - acm-governance-policy-propagator-container-2.14.8-202612141616.p2.g5088f1a.assembly.stream.el9
                 - acm-grafana-container-2.14.8-202612141411.p2.gfda5d78.assembly.stream.el9
                 - acm-grafana-dashboard-loader-container-2.14.8-202612140540.p2.g816758f.assembly.stream.el9
                 - acm-insights-client-container-2.14.8-202612140540.p2.g1ae3837.assembly.stream.el9
@@ -464,7 +464,7 @@ releases:
                 - acm-multicluster-operators-application-container-2.14.8-202612140540.p2.g111b16e.assembly.stream.el9
                 - acm-multicluster-operators-channel-container-2.14.8-202612140540.p2.gfe5eb8a.assembly.stream.el9
                 - acm-multicluster-operators-subscription-container-2.14.8-202612140540.p2.g147960b.assembly.stream.el9
-                - acm-multiclusterhub-operator-container-2.14.8-202612141411.p2.gf3c8415.assembly.stream.el9
+                - acm-multiclusterhub-operator-container-2.14.8-202612141811.p2.ge2a0bc1.assembly.stream.el9
                 - acm-must-gather-container-2.14.8-202612140540.p2.g3dbca79.assembly.stream.el9
                 - acm-node-exporter-container-2.14.8-202612140540.p2.gd7e71d5.assembly.stream.el9
                 - acm-observatorium-container-2.14.8-202612140540.p2.g4393a87.assembly.stream.el9
