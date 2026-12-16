@@ -6,75 +6,166 @@ releases:
       group:
         shipment:
           advisories:
-          - kind: image
-          - kind: fbc
+            - kind: image
+            - kind: fbc
+        fbc_builds:
+          '4.18':
+            mta-operator:
+              nvr: mta-operator-fbc-8.2.4-20261216194303.ocp4.18
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:c685069f1a84770ff3ce0a856797fe7538f905e692862dc563accfc41b24496d
+              operand_nvrs:
+                - mta-analyzer-addon-container-8.2.4-202612161602.p2.g3848a28.assembly.stream.el9
+                - mta-cli-container-8.2.4-202612161602.p2.gaf9df31.assembly.stream.el9
+                - mta-discovery-addon-container-8.2.4-202612161311.p2.g037ebe0.assembly.stream.el9
+                - mta-dotnet-external-provider-container-8.2.4-202612151112.p2.g8de7fd3.assembly.stream.el9
+                - mta-go-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+                - mta-hub-container-8.2.4-202612161500.p3.g19246a2.assembly.stream.el9
+                - mta-java-external-provider-container-8.2.4-202612151112.p2.gd8db508.assembly.stream.el9
+                - mta-nodejs-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+                - mta-operator-container-8.2.4-202612161602.p2.gdee0f37.assembly.stream.el9
+                - mta-platform-addon-container-8.2.4-202612161311.p2.g8819b93.assembly.stream.el9
+                - mta-python-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+                - mta-solution-server-container-8.2.4-202612151112.p2.g89b1956.assembly.stream.el9
+                - mta-ui-container-8.2.4-202612161602.p2.g0481d06.assembly.stream.el9
+          '4.19':
+            mta-operator:
+              nvr: mta-operator-fbc-8.2.4-20261216194303.ocp4.19
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:fea5f6433676ba07cc215d0b3e1342034cd0f8b4c6e818ce27b132bee2d468a4
+              operand_nvrs:
+                - mta-analyzer-addon-container-8.2.4-202612161602.p2.g3848a28.assembly.stream.el9
+                - mta-cli-container-8.2.4-202612161602.p2.gaf9df31.assembly.stream.el9
+                - mta-discovery-addon-container-8.2.4-202612161311.p2.g037ebe0.assembly.stream.el9
+                - mta-dotnet-external-provider-container-8.2.4-202612151112.p2.g8de7fd3.assembly.stream.el9
+                - mta-go-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+                - mta-hub-container-8.2.4-202612161500.p3.g19246a2.assembly.stream.el9
+                - mta-java-external-provider-container-8.2.4-202612151112.p2.gd8db508.assembly.stream.el9
+                - mta-nodejs-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+                - mta-operator-container-8.2.4-202612161602.p2.gdee0f37.assembly.stream.el9
+                - mta-platform-addon-container-8.2.4-202612161311.p2.g8819b93.assembly.stream.el9
+                - mta-python-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+                - mta-solution-server-container-8.2.4-202612151112.p2.g89b1956.assembly.stream.el9
+                - mta-ui-container-8.2.4-202612161602.p2.g0481d06.assembly.stream.el9
+          '4.20':
+            mta-operator:
+              nvr: mta-operator-fbc-8.2.4-20261216215117.ocp4.20
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:c5833a7da27fdd2f3618a793cb605b9f3f62c57ba144fb92af6f3ff02252ead8
+              operand_nvrs:
+                - mta-analyzer-addon-container-8.2.4-202612161602.p2.g3848a28.assembly.stream.el9
+                - mta-cli-container-8.2.4-202612161602.p2.gaf9df31.assembly.stream.el9
+                - mta-discovery-addon-container-8.2.4-202612161311.p2.g037ebe0.assembly.stream.el9
+                - mta-dotnet-external-provider-container-8.2.4-202612151112.p2.g8de7fd3.assembly.stream.el9
+                - mta-go-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+                - mta-hub-container-8.2.4-202612161500.p3.g19246a2.assembly.stream.el9
+                - mta-java-external-provider-container-8.2.4-202612151112.p2.gd8db508.assembly.stream.el9
+                - mta-nodejs-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+                - mta-operator-container-8.2.4-202612161602.p2.gdee0f37.assembly.stream.el9
+                - mta-platform-addon-container-8.2.4-202612161311.p2.g8819b93.assembly.stream.el9
+                - mta-python-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+                - mta-solution-server-container-8.2.4-202612151112.p2.g89b1956.assembly.stream.el9
+                - mta-ui-container-8.2.4-202612161602.p2.g0481d06.assembly.stream.el9
+          '4.21':
+            mta-operator:
+              nvr: mta-operator-fbc-8.2.4-20261216215117.ocp4.21
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:cf2bdaacfb6749a4622a337d4005e343692f8a725f5d5c6abf16a83d0bbf68f8
+              operand_nvrs:
+                - mta-analyzer-addon-container-8.2.4-202612161602.p2.g3848a28.assembly.stream.el9
+                - mta-cli-container-8.2.4-202612161602.p2.gaf9df31.assembly.stream.el9
+                - mta-discovery-addon-container-8.2.4-202612161311.p2.g037ebe0.assembly.stream.el9
+                - mta-dotnet-external-provider-container-8.2.4-202612151112.p2.g8de7fd3.assembly.stream.el9
+                - mta-go-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+                - mta-hub-container-8.2.4-202612161500.p3.g19246a2.assembly.stream.el9
+                - mta-java-external-provider-container-8.2.4-202612151112.p2.gd8db508.assembly.stream.el9
+                - mta-nodejs-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+                - mta-operator-container-8.2.4-202612161602.p2.gdee0f37.assembly.stream.el9
+                - mta-platform-addon-container-8.2.4-202612161311.p2.g8819b93.assembly.stream.el9
+                - mta-python-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+                - mta-solution-server-container-8.2.4-202612151112.p2.g89b1956.assembly.stream.el9
+                - mta-ui-container-8.2.4-202612161602.p2.g0481d06.assembly.stream.el9
+          '4.22':
+            mta-operator:
+              nvr: mta-operator-fbc-8.2.4-20261216215117.ocp4.22
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:14ca423370a0710f083527201f45b303550706fe3c846c89d5ae02579a20cda9
+              operand_nvrs:
+                - mta-analyzer-addon-container-8.2.4-202612161602.p2.g3848a28.assembly.stream.el9
+                - mta-cli-container-8.2.4-202612161602.p2.gaf9df31.assembly.stream.el9
+                - mta-discovery-addon-container-8.2.4-202612161311.p2.g037ebe0.assembly.stream.el9
+                - mta-dotnet-external-provider-container-8.2.4-202612151112.p2.g8de7fd3.assembly.stream.el9
+                - mta-go-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+                - mta-hub-container-8.2.4-202612161500.p3.g19246a2.assembly.stream.el9
+                - mta-java-external-provider-container-8.2.4-202612151112.p2.gd8db508.assembly.stream.el9
+                - mta-nodejs-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+                - mta-operator-container-8.2.4-202612161602.p2.gdee0f37.assembly.stream.el9
+                - mta-platform-addon-container-8.2.4-202612161311.p2.g8819b93.assembly.stream.el9
+                - mta-python-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+                - mta-solution-server-container-8.2.4-202612151112.p2.g89b1956.assembly.stream.el9
+                - mta-ui-container-8.2.4-202612161602.p2.g0481d06.assembly.stream.el9
       members:
         images:
-        - distgit_key: mta-analyzer-addon
-          why: Pin this image build for the assembly
-          metadata:
-            is:
-              nvr: mta-analyzer-addon-container-8.2.4-202612161602.p2.g3848a28.assembly.stream.el9
-        - distgit_key: mta-cli
-          why: Pin this image build for the assembly
-          metadata:
-            is:
-              nvr: mta-cli-container-8.2.4-202612161602.p2.gaf9df31.assembly.stream.el9
-        - distgit_key: mta-discovery-addon
-          why: Pin this image build for the assembly
-          metadata:
-            is:
-              nvr: mta-discovery-addon-container-8.2.4-202612161311.p2.g037ebe0.assembly.stream.el9
-        - distgit_key: mta-dotnet-external-provider
-          why: Pin this image build for the assembly
-          metadata:
-            is:
-              nvr: mta-dotnet-external-provider-container-8.2.4-202612151112.p2.g8de7fd3.assembly.stream.el9
-        - distgit_key: mta-go-external-provider
-          why: Pin this image build for the assembly
-          metadata:
-            is:
-              nvr: mta-go-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
-        - distgit_key: mta-hub
-          why: Pin this image build for the assembly
-          metadata:
-            is:
-              nvr: mta-hub-container-8.2.4-202612161500.p3.g19246a2.assembly.stream.el9
-        - distgit_key: mta-java-external-provider
-          why: Pin this image build for the assembly
-          metadata:
-            is:
-              nvr: mta-java-external-provider-container-8.2.4-202612151112.p2.gd8db508.assembly.stream.el9
-        - distgit_key: mta-nodejs-external-provider
-          why: Pin this image build for the assembly
-          metadata:
-            is:
-              nvr: mta-nodejs-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
-        - distgit_key: mta-operator
-          why: Pin this image build for the assembly
-          metadata:
-            is:
-              nvr: mta-operator-container-8.2.4-202612161602.p2.gdee0f37.assembly.stream.el9
-        - distgit_key: mta-platform-addon
-          why: Pin this image build for the assembly
-          metadata:
-            is:
-              nvr: mta-platform-addon-container-8.2.4-202612161311.p2.g8819b93.assembly.stream.el9
-        - distgit_key: mta-python-external-provider
-          why: Pin this image build for the assembly
-          metadata:
-            is:
-              nvr: mta-python-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
-        - distgit_key: mta-solution-server
-          why: Pin this image build for the assembly
-          metadata:
-            is:
-              nvr: mta-solution-server-container-8.2.4-202612151112.p2.g89b1956.assembly.stream.el9
-        - distgit_key: mta-ui
-          why: Pin this image build for the assembly
-          metadata:
-            is:
-              nvr: mta-ui-container-8.2.4-202612161602.p2.g0481d06.assembly.stream.el9
+          - distgit_key: mta-analyzer-addon
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mta-analyzer-addon-container-8.2.4-202612161602.p2.g3848a28.assembly.stream.el9
+          - distgit_key: mta-cli
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mta-cli-container-8.2.4-202612161602.p2.gaf9df31.assembly.stream.el9
+          - distgit_key: mta-discovery-addon
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mta-discovery-addon-container-8.2.4-202612161311.p2.g037ebe0.assembly.stream.el9
+          - distgit_key: mta-dotnet-external-provider
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mta-dotnet-external-provider-container-8.2.4-202612151112.p2.g8de7fd3.assembly.stream.el9
+          - distgit_key: mta-go-external-provider
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mta-go-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+          - distgit_key: mta-hub
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mta-hub-container-8.2.4-202612161500.p3.g19246a2.assembly.stream.el9
+          - distgit_key: mta-java-external-provider
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mta-java-external-provider-container-8.2.4-202612151112.p2.gd8db508.assembly.stream.el9
+          - distgit_key: mta-nodejs-external-provider
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mta-nodejs-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+          - distgit_key: mta-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mta-operator-container-8.2.4-202612161602.p2.gdee0f37.assembly.stream.el9
+          - distgit_key: mta-platform-addon
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mta-platform-addon-container-8.2.4-202612161311.p2.g8819b93.assembly.stream.el9
+          - distgit_key: mta-python-external-provider
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mta-python-external-provider-container-8.2.4-202612161311.p2.gd8db508.assembly.stream.el9
+          - distgit_key: mta-solution-server
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mta-solution-server-container-8.2.4-202612151112.p2.g89b1956.assembly.stream.el9
+          - distgit_key: mta-ui
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: mta-ui-container-8.2.4-202612161602.p2.g0481d06.assembly.stream.el9
   8.2.3:
     assembly:
       type: stream
