@@ -9,6 +9,81 @@ releases:
           advisories:
             - kind: image
             - kind: fbc
+        fbc_builds:
+          '5.0':
+            container-security-operator:
+              nvr: container-security-operator-fbc-5.0.1-20261216004111.ocp5.0
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:1432c6a4bea4574b564fe5218bb96a3c157cb1acb35c50430907016beacd8b7e
+              operand_nvrs:
+                - base-rhel9-container-5.0.0-202612102033.p2.g7d2e767.assembly.stream.el9
+                - container-security-operator-container-5.0.0-202612102033.p2.g38cc7ee.assembly.stream.el9
+                - quay-bridge-operator-container-5.0.0-202612102033.p3.g49c6aa9.assembly.stream.el9
+                - quay-builder-container-5.0.0-202612102033.p3.g12e0367.assembly.stream.el9
+                - quay-builder-qemu-container-5.0.0-202612092114.p3.g76b7f70.assembly.stream.el9
+                - quay-clair-container-5.0.0-202612102033.p2.gca4fdd3.assembly.stream.el9
+                - quay-operator-container-5.0.0-202612152354.p3.g4461576.assembly.stream.el9
+                - quay-quay-container-5.0.0-202612152126.p3.g0e90f92.assembly.stream.el9
+            quay-bridge-operator:
+              nvr: quay-bridge-operator-fbc-5.0.1-20261216004111.ocp5.0
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:d893d996fd90aef2f70edc7cb4f84789c4cff4af23992fa8ae1188de766b6b9a
+              operand_nvrs:
+                - base-rhel9-container-5.0.0-202612102033.p2.g7d2e767.assembly.stream.el9
+                - container-security-operator-container-5.0.0-202612102033.p2.g38cc7ee.assembly.stream.el9
+                - quay-bridge-operator-container-5.0.0-202612102033.p3.g49c6aa9.assembly.stream.el9
+                - quay-builder-container-5.0.0-202612102033.p3.g12e0367.assembly.stream.el9
+                - quay-builder-qemu-container-5.0.0-202612092114.p3.g76b7f70.assembly.stream.el9
+                - quay-clair-container-5.0.0-202612102033.p2.gca4fdd3.assembly.stream.el9
+                - quay-operator-container-5.0.0-202612152354.p3.g4461576.assembly.stream.el9
+                - quay-quay-container-5.0.0-202612152126.p3.g0e90f92.assembly.stream.el9
+            quay-operator:
+              nvr: quay-operator-fbc-5.0.1-20261216004111.ocp5.0
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:08cd5a72bda7fe626768cad4e44f8bd84e65a0285e12040b051a88045df96a00
+              operand_nvrs:
+                - base-rhel9-container-5.0.0-202612102033.p2.g7d2e767.assembly.stream.el9
+                - container-security-operator-container-5.0.0-202612102033.p2.g38cc7ee.assembly.stream.el9
+                - quay-bridge-operator-container-5.0.0-202612102033.p3.g49c6aa9.assembly.stream.el9
+                - quay-builder-container-5.0.0-202612102033.p3.g12e0367.assembly.stream.el9
+                - quay-builder-qemu-container-5.0.0-202612092114.p3.g76b7f70.assembly.stream.el9
+                - quay-clair-container-5.0.0-202612102033.p2.gca4fdd3.assembly.stream.el9
+                - quay-operator-container-5.0.0-202612152354.p3.g4461576.assembly.stream.el9
+                - quay-quay-container-5.0.0-202612152126.p3.g0e90f92.assembly.stream.el9
+          '4.22':
+            container-security-operator:
+              nvr: container-security-operator-fbc-5.0.1-20261216004111.ocp4.22
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:c56a6ce62a8cfd495618705811113e7748d65d4bc3eb342c6c91ebfea6129103
+              operand_nvrs:
+                - base-rhel9-container-5.0.0-202612102033.p2.g7d2e767.assembly.stream.el9
+                - container-security-operator-container-5.0.0-202612102033.p2.g38cc7ee.assembly.stream.el9
+                - quay-bridge-operator-container-5.0.0-202612102033.p3.g49c6aa9.assembly.stream.el9
+                - quay-builder-container-5.0.0-202612102033.p3.g12e0367.assembly.stream.el9
+                - quay-builder-qemu-container-5.0.0-202612092114.p3.g76b7f70.assembly.stream.el9
+                - quay-clair-container-5.0.0-202612102033.p2.gca4fdd3.assembly.stream.el9
+                - quay-operator-container-5.0.0-202612152354.p3.g4461576.assembly.stream.el9
+                - quay-quay-container-5.0.0-202612152126.p3.g0e90f92.assembly.stream.el9
+            quay-bridge-operator:
+              nvr: quay-bridge-operator-fbc-5.0.1-20261216004111.ocp4.22
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:3462351cbddb5381d9ca28e4cd1d0c2fbee8d2fdbfc76c809d2037dd65cc97c1
+              operand_nvrs:
+                - base-rhel9-container-5.0.0-202612102033.p2.g7d2e767.assembly.stream.el9
+                - container-security-operator-container-5.0.0-202612102033.p2.g38cc7ee.assembly.stream.el9
+                - quay-bridge-operator-container-5.0.0-202612102033.p3.g49c6aa9.assembly.stream.el9
+                - quay-builder-container-5.0.0-202612102033.p3.g12e0367.assembly.stream.el9
+                - quay-builder-qemu-container-5.0.0-202612092114.p3.g76b7f70.assembly.stream.el9
+                - quay-clair-container-5.0.0-202612102033.p2.gca4fdd3.assembly.stream.el9
+                - quay-operator-container-5.0.0-202612152354.p3.g4461576.assembly.stream.el9
+                - quay-quay-container-5.0.0-202612152126.p3.g0e90f92.assembly.stream.el9
+            quay-operator:
+              nvr: quay-operator-fbc-5.0.1-20261216004111.ocp4.22
+              pullspec: quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:7e98360ec1f5e7775fe1899577a6e6fc23c626e11ed9d9bda8731caea0f87aa9
+              operand_nvrs:
+                - base-rhel9-container-5.0.0-202612102033.p2.g7d2e767.assembly.stream.el9
+                - container-security-operator-container-5.0.0-202612102033.p2.g38cc7ee.assembly.stream.el9
+                - quay-bridge-operator-container-5.0.0-202612102033.p3.g49c6aa9.assembly.stream.el9
+                - quay-builder-container-5.0.0-202612102033.p3.g12e0367.assembly.stream.el9
+                - quay-builder-qemu-container-5.0.0-202612092114.p3.g76b7f70.assembly.stream.el9
+                - quay-clair-container-5.0.0-202612102033.p2.gca4fdd3.assembly.stream.el9
+                - quay-operator-container-5.0.0-202612152354.p3.g4461576.assembly.stream.el9
+                - quay-quay-container-5.0.0-202612152126.p3.g0e90f92.assembly.stream.el9
       members:
         images:
           - distgit_key: base-rhel9
