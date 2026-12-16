@@ -8,5 +8,6 @@ nodejs-rhel9:
 cli:
   image: registry.redhat.io/openshift4/ose-cli-rhel9:latest
 
+# Use UBI-9 minimal base image with DEFAULT:PQ policy for all components.
 rhel9:
-  image: registry.redhat.io/ubi9/ubi-minimal:9.8
+  image: registry.redhat.io/ubi9/ubi-minimal-pqc:9.8
