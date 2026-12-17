@@ -1,4 +1,67 @@
 releases:
+  4.22.28:
+    assembly:
+      type: standard
+      basis:
+        time: "2026-12-16T07:53:26+00:00"
+        reference_releases:
+          x86_64: 4.22.0-0.nightly-2026-12-16-110214
+      group:
+        advisories:
+          rpm: -1
+          rhcos: -1
+        release_jira: ART-0
+        shipment:
+          advisories:
+            - kind: image
+            - kind: extras
+            - kind: metadata
+            - kind: fbc
+        release_date: 2027-Jan-05
+        upgrades: 4.21.6,4.21.7,4.21.8,4.21.9,4.21.10,4.21.11,4.21.12,4.21.13,4.21.14,4.21.15,4.21.16,4.21.17,4.21.18,4.21.19,4.21.20,4.21.21,4.21.22,4.21.23,4.21.24,4.21.25,4.21.26,4.21.27,4.21.28,4.21.29,4.21.30,4.21.31,4.21.32,4.21.33,4.21.34,4.21.35,4.21.36,4.21.37,4.21.38,4.21.39,4.21.40,4.21.41,4.21.42,4.21.43,4.21.44,4.21.45,4.21.46,4.21.47,4.21.48,4.22.0,4.22.1,4.22.2,4.22.3,4.22.4,4.22.5,4.22.6,4.22.7,4.22.8,4.22.9,4.22.10,4.22.11,4.22.12,4.22.13,4.22.14,4.22.15,4.22.16,4.22.17,4.22.18,4.22.19,4.22.20,4.22.21,4.22.22,4.22.23,4.22.24,4.22.25,4.22.26,4.22.27
+      rhcos:
+        rhel-coreos:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:a060e91060001d586c40539f1f41244f34614b1e177cfbe44df6494afe4e3869
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:fbef1d944dd02a3a0961ddf4dc4da2bca4bfe08bd67d6ed8453b44e5ac1e9258
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:168b1bb7b5c7ecae86f0ecd853a75ba9f59443d2b91f7534284e17ca9e03266a
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:cf2691908e32f7a85e67afbccb19d307f5e7613e162874531bc4b0d6cad7b785
+        rhel-coreos-10:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:ee544413904b49e781adf831dd4c52e2e66021b90caf2cd51e6168195488073b
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:3ddf59f5fa40dd48bc6b4f098772721850a7343a8cc0363baff96a8307df57e2
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:4def94ebf13d3e8e4c904c37da4fff62d4edd8263e25660a5d89ece15a5a2039
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:4ee5c8166a3c06ab142f3ba73f90f6151dbdd6c7f6532ed4694058055d176971
+        rhel-coreos-10-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:b66e27159c5616347f6b0b87f717585c4499d4c0c0d81f542a02d4225157c590
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:9698fa194fcf73e28c9cd6eeaa96f367ba9b7dbaf83e69c120e67ed309d16783
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:77230a05f7d6f293635be3dc71513c4d7a692bb3bd7e85c906061983a41da540
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:d542df45f5a828fe7e1f49e02c0796ac37de885c52e5c150eb16b2581dcfc244
+        rhel-coreos-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:e2e0bd13d822d0cc00d6f8c871077266abf0067e30684d51a740d73d749f5d18
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:ceec0802d5cd5446c7758a5d0a49686ea9e5b7b4780dbf71eb651890bc4dae32
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:e8e6f1d21fae671dd69c2c5e35174faff72ef1a2fa7e6c57a8726af1ff567378
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:86ba5b3a72f1083d0a51a44985690ac221670024359e8a4d8b2facf6dc2ee00f
+      members:
+        rpms: []
+        images:
+          - distgit_key: prometheus-operator-admission-webhook
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: prometheus-operator-admission-webhook-container-v4.22.0-202611250138.p2.g451ae0a.assembly.stream.el9
+          - distgit_key: prometheus-config-reloader
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: prometheus-config-reloader-container-v4.22.0-202611250138.p2.g451ae0a.assembly.stream.el9
+          - distgit_key: prometheus-operator
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: prometheus-operator-container-v4.22.0-202611250138.p2.g451ae0a.assembly.stream.el9
   4.22.27:
     assembly:
       type: standard
