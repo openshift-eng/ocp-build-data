@@ -1,4 +1,57 @@
 releases:
+  rc.2:
+    assembly:
+      type: candidate
+      basis:
+        time: "2026-12-16T08:04:25+00:00"
+        reference_releases:
+          x86_64: 4.23.0-0.nightly-2026-12-16-110335
+      group:
+        advisories:
+          rpm: 172620
+          rhcos: 172621
+          microshift: 172622
+        release_jira: ART-23337
+        shipment:
+          advisories:
+            - kind: image
+              live_id: 65564
+            - kind: extras
+              live_id: 65565
+            - kind: metadata
+              live_id: 65566
+            - kind: fbc
+          env: stage
+        release_date: 2027-Jan-19
+        upgrades: 4.22.0-rc.0,4.22.0-rc.1,4.22.0-rc.2,4.22.0-rc.3,4.22.0-rc.4,4.22.0-rc.5,4.22.0,4.22.1,4.22.2,4.22.3,4.22.4,4.22.5,4.22.6,4.22.7,4.22.8,4.22.9,4.22.10,4.22.11,4.22.12,4.22.13,4.22.14,4.22.15,4.22.16,4.22.17,4.22.18,4.22.19,4.22.20,4.22.21,4.22.22,4.22.23,4.22.24,4.22.25,4.22.26,4.22.27,4.22.30,4.23.0-ec.0,4.23.0-ec.1,4.23.0-ec.2,4.23.0-ec.3,4.23.0-rc.0,4.23.0-rc.1
+      rhcos:
+        rhel-coreos:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:c1cf00cf7f2c5b565906450f9e7400702ddd1d55018ac6e17e82779aec2d9ce2
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:869ddeab229f3a9917f7c943c5d5b40790969bbb0e0d662426caf0d6c92aa695
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:51dbe899f45cb1f2f5e22d8ff2d35519a1e2fca8a9495aa7f890d77e3db718e8
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:a882909cdcdf35113236ef7ba1c46e4a373bfa43f6a0292668652a8cab4f7b3e
+        rhel-coreos-10:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:d4e1c6bd5dd30e2473ca4eaec634a4c23615cbf8100039b3cadcf9f9444a89ae
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:7844848f0d06c9002ad3e862ec258e38ac1e867dbfc2de39627f4e593c4168ad
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:a9993cb4dfc8803b6fc070ff8af89239e4a71a9702e0324feb52acd69223b0d4
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:f16dc6efcf62d1b821466bdaf69ebd075f6369156b8b18448d7beb5dc9c7e206
+        rhel-coreos-10-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:a2e741e36cd110d805304f66c31a6f0e30362b2e3eb1bbb186e28fe57b8e60fa
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:36e745b09a981e615cbf7a942d98d16cd046f67e93a933e4a144c1815736d8a2
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:9f22d36b1b5693e997b65ff6f3c4ffb142d7ff48cea0492f6d85940f829958d9
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:b994620f193697e033ddea78da41c802aa079a31d15f257fda8e860ba51d7cfa
+        rhel-coreos-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:dc93b19a6140af6d6fe15c55c5eec45f015c1d8fe918f8b938dc58805403d063
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:cf13ed428e1847f1d1834c18487e6fb7fe435bb649805d2f444abe21620437c1
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:b18e63cfca3e7ec5cdf7168f42d50aeac1a5c80c69bde82953ac10ab7e5b93ed
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:ab12f2352e6e8f7d474391676d5aa393902e863c38b331ad6f84f1c157aaa9b3
+      members:
+        rpms: []
+        images: []
   rc.1:
     assembly:
       type: candidate
