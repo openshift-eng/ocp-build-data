@@ -57,8 +57,9 @@ enabled_repos:
 - rhel-102-baseos
 - rhel-102-appstream
 - rhel-102-fast-datapath
-for_payload: false
-for_release: false
+for_payload: true
+for_release: true
+payload_name: rhel-coreos-10
 from:
   stream: rhel_coreos10
 labels:
@@ -70,8 +71,6 @@ owners:
 canonical_builders_from_upstream: false
 konflux:
   image_repo: quay.io/redhat-user-workloads/ocp-art-tenant/art-rhcos-images
-  its:
-    enabled: true
   post_build: rhcos_node_image
 okd:
   mode: disabled
