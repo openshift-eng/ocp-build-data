@@ -1,4 +1,67 @@
 releases:
+  5.0.7:
+    assembly:
+      type: standard
+      basis:
+        time: "2026-12-16T09:53:21+00:00"
+        reference_releases:
+          x86_64: 5.0.0-0.nightly-2026-12-16-163720
+      group:
+        advisories:
+          rpm: -1
+          rhcos: -1
+        release_jira: ART-0
+        shipment:
+          advisories:
+            - kind: image
+            - kind: extras
+            - kind: metadata
+            - kind: fbc
+        release_date: 2027-Jan-05
+        upgrades: 4.22.17,4.22.18,4.22.19,4.22.20,4.22.21,4.22.22,4.22.23,4.22.24,4.22.25,4.22.26,4.22.27,4.22.28,5.0.0,5.0.1,5.0.2,5.0.3,5.0.4,5.0.5,5.0.6
+      rhcos:
+        rhel-coreos:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:8b0dd26beee7660b4051a16ddec1b5186e54cb12aecf0c037da7e698edb1ba54
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:3082ad98ec3a89729e32dad45f7f7e77994cced9b805c346dc324ea30bf84364
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:505b91b3e006a36967cc8e1a2a5a4f0995812617ad6922ae55c52472f535efe7
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:8813041596c640bfa03410ff3ad340ebfc71e6ac8ca746a37e55b74b568582ef
+        rhel-coreos-10:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:9f0dd5249fc4090d94e75aa524d8061fde04e82ce927b4f071591f521ca8a94a
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:492818d05ba8b16deec428ad7b544ca217a08d5c2bc6b0c29cc1e55dc3b707a7
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:cbddc89891ebf486ed0af9bf576db0dd84bf20240d8f37b1a3a924de3e87e44e
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:2411d6e569da317961dec84cde3df3c0e34ca42fa066674e7e19b3049c264983
+        rhel-coreos-10-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:d80c82b12e8b941864d3076467d66f905dee4f4ce75b1676dadd616cd2b38ebb
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:698426baad68d15ebe505b61b0a27af82095041916e2a8cb36a209c555d4fd99
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:1da41dba64df3b4f75a1f1c287de8f3ec425d198fcdb99d7a8b053dde81edcb0
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:64e766a57f15dd6bdef556f67f810f04ed1aa7e2dc7d3857a921ece7e7e01dc8
+        rhel-coreos-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:b30457566da3c66d74a1b481616909e67d4179e90d1b9e714e040f614253600d
+            aarch64: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:011ea345964c441dc4045870e881beef7d2364fecc0c685e36421d3eb9c1727e
+            s390x: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:e9c2208def1aea17a36294710c526e804c7ffc5d94e72b5a1584c53d58cab09b
+            ppc64le: quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:ead21a145c82d13d5b55e7aa514572ec0ee9932c406b4cab56f6abb036269732
+      members:
+        rpms: []
+        images:
+          - distgit_key: prometheus-operator-admission-webhook
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: prometheus-operator-admission-webhook-container-v5.0.0-202611250233.p2.g8603706.assembly.stream.el9
+          - distgit_key: prometheus-config-reloader
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: prometheus-config-reloader-container-v5.0.0-202611250233.p2.g8603706.assembly.stream.el9
+          - distgit_key: prometheus-operator
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: prometheus-operator-container-v5.0.0-202611250233.p2.g8603706.assembly.stream.el9
   5.0.6:
     assembly:
       type: standard
