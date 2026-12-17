@@ -1,4 +1,63 @@
 releases:
+  ec.0:
+    assembly:
+      type: preview
+      basis:
+        time: "2026-12-15T19:34:20+00:00"
+        reference_releases:
+          x86_64: 5.2.0-0.nightly-2026-12-16-040024
+      group:
+        advisories:
+          rpm: -1
+          rhcos: -1
+          microshift: -1
+        release_jira: ART-0
+        shipment:
+          advisories:
+            - kind: image
+            - kind: extras
+            - kind: metadata
+            - kind: fbc
+          env: stage
+        release_date: 2027-Jun-07
+      rhcos:
+        rhel-coreos:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:1a4fa56bc83c6e4ee9f7972f6beff8b688e64f5d2934425904303bbb34368ae6
+            aarch64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:4140055eebf10024fa14e075a7972be7192ec61a5e1b3ac6f2dbc1ccc6b36d68
+            s390x: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:741167aeaa0092fef53b40c8d53c5833f6265e757bc6f64bace54b6e0d79f528
+            ppc64le: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:4baa2c83cb3f0924da2754014da0172fb1a7088f73c70f4ca0add6c291719955
+        rhel-coreos-10:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:d2009ea6f8a39ca3b152a4a64ea48700059f44e6be1aa18735c21370552a271d
+            aarch64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:319ef7a8f6b03edf9b8e155b727d1543885ecd842d89557a938130e5a03af43e
+            s390x: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:c8a8bb1e3ddb99a2fe528e17a860104c824fd1208907b1d4ca6e64f2c6ad26b9
+            ppc64le: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:f5ff4f2600000dde6afb29c5a117aa1f984b03e0a80d7bb8d9d091dc57d1e5cf
+        rhel-coreos-10-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:b52adf0b1ceccdf59c881b40a082f9e3f7b86325c10a52666f09d7b7832b59c8
+            aarch64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:8c45b96ee5f59d246325e7fd2a93ed53a4f9dc27c938de2db1a731fd7d67679f
+            s390x: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:ff6038f8f72bce4d3a5b521b7ab0f17cc1ea83e163854547980d1bbb98145ccf
+            ppc64le: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:eaf9c7713e721e5313e1cdbc3579adcb2e2f9c5c220a3633cd58bc816c27c3d6
+        rhel-coreos-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:a66a882bb9d5e0100749ed985d5563f60c4b37e1fa3194aa782e04cdea5810ce
+            aarch64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:fc242e971c0c6d8ae2ee4942069753e81bcf34b68c0054e4006a70b0234a1db1
+            s390x: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:47f0f8d321b85d2470bd960ad4ceed7b540196166f5111f01a72041e7f81ec78
+            ppc64le: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:5200a604ed8665896b0cbd1f371458780e3b178fc3d854f140d2b33a9edbfead
+      members:
+        rpms: []
+        images:
+          - distgit_key: ose-baremetal-installer
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: ose-baremetal-installer-container-v5.2.0-202612150822.p2.g762154f.assembly.stream.el9
+          - distgit_key: ose-installer-artifacts
+            why: Query from assembly basis event failed to replicate referenced nightly content exactly. Pinning to replicate.
+            metadata:
+              is:
+                nvr: ose-installer-artifacts-container-v5.2.0-202612150822.p2.g762154f.assembly.stream.el9
   stream:
     assembly:
       type: stream
