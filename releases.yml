@@ -1,4 +1,57 @@
 releases:
+  rc.2:
+    assembly:
+      type: candidate
+      basis:
+        time: "2026-12-15T07:38:06+00:00"
+        reference_releases:
+          x86_64: 5.1.0-0.nightly-2026-12-15-080847
+      group:
+        advisories:
+          rpm: 176745
+          rhcos: 176746
+          microshift: 172758
+        release_jira: ART-23288
+        shipment:
+          advisories:
+            - kind: image
+              live_id: 63643
+            - kind: extras
+              live_id: 63644
+            - kind: metadata
+              live_id: 63645
+            - kind: fbc
+          env: stage
+        release_date: 2027-Feb-01
+        upgrades: 4.23.0-rc.0,4.23.0-rc.1,5.0.0,5.0.1,5.0.2,5.0.3,5.0.4,5.0.5,5.0.6,5.0.10,5.1.0-ec.0,5.1.0-ec.1,5.1.0-ec.2,5.1.0-ec.3,5.1.0-rc.0,5.1.0-rc.1
+      rhcos:
+        rhel-coreos:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:18dc9aa500b4a36e1f4ccdf8b23801d87e053a99d16fbdf0fdcc455f0bcab25f
+            aarch64: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:ba3c13b97ee60ec1133318582dac67dd79df1b2a203e0190a60c0c42a66dfb28
+            s390x: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:3c79745042c4ae2da998b734931b36fa86ec6edb9440af89c3a067cfc9bbcc2e
+            ppc64le: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:708e2580dcca1a98d0b22a45daddff137f4711ab3b79b5a309cada703b125209
+        rhel-coreos-10:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:ce3122b7704791dc063d5ca5a82719a64945712dd80ad53438578d2f80dc447b
+            aarch64: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:5c8729d51e7bc3dbe61a0b0c1052077721258758e8e5e9e15d4875798af33409
+            s390x: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:56c70cda3faf06d594f9e8f543d819017b8579b7b5c1facef98fc4a567f2cc93
+            ppc64le: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:d209539877d62d356170f3804a68c54d2496a3f7f875f9758335fd0e2970fa0c
+        rhel-coreos-10-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:357a0fbdd5e5c9a355dd29d7c5ccf3f6d6bfcef7d9cc59b077a7c618265a2c6a
+            aarch64: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:25aa7aece7d75c54f702bb3578399cf8c8571714ff3a9afa3181f3d01ac8a65d
+            s390x: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:3e8de716a0e8d48feee7f1e5d7bc8f227e86c7ed5a16fd796525fb580fb55c80
+            ppc64le: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:7fe58569563dbaa4f5d431e7184166f53d01fcb7fa66b50a5e53057fe39b2b03
+        rhel-coreos-extensions:
+          images:
+            x86_64: quay.io/openshift-release-dev/ocp-v5.0-art-dev@sha256:5a1aed32ebfa2b8b2c30ec4ca3a6c956fc80fce7b27a2ac2f9769d19cc5e864e
+            aarch64: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:9db5e9e09082c124d49f7eba9ee374c0178b5a9813c8981bde48510f9030ee04
+            s390x: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:e3b8d9158bdf929336590a62252c21705a920ae85e9d77cf2c5817cad51f4c2f
+            ppc64le: quay.io/redhat-user-workloads/ocp-art-tenant/art-images@sha256:59237a736e8511c142b3c903b9a1a6c7925f11bb7960f2fa346f5bc32a210653
+      members:
+        rpms: []
+        images: []
   rc.1:
     assembly:
       type: candidate
