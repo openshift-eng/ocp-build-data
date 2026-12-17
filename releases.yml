@@ -58,6 +58,11 @@ releases:
             metadata:
               is:
                 nvr: ose-installer-artifacts-container-v5.2.0-202612150822.p2.g762154f.assembly.stream.el9
+      permits:
+        - code: CONFLICTING_GROUP_RPM_INSTALLED
+          component: rhcos
+        - code: CONFLICTING_INHERITED_DEPENDENCY
+          component: ironic
   stream:
     assembly:
       type: stream
