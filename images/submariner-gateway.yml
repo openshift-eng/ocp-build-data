@@ -1,0 +1,26 @@
+content:
+  source:
+    dockerfile: package/Dockerfile.submariner-gateway.konflux
+    git:
+      branch:
+        target: release-0.23
+      url: git@github.com:submariner-io/submariner.git
+      web: https://github.com/submariner-io/submariner
+distgit:
+  component: submariner-gateway-container
+  branch: rhaos-{MAJOR}.{MINOR}-rhel-9
+delivery:
+  delivery_repo_names:
+  - rhacm2/submariner-gateway-rhel9
+dependents:
+- submariner-bundle
+enabled_repos:
+- rhel-9-baseos-rpms
+- rhel-9-appstream-rpms
+from:
+  builder:
+  - stream: rhel-9-golang-1.26
+  stream: ubi9
+name: rhacm2/submariner-gateway-rhel9
+owners:
+- multi-cluster-networking@redhat.com

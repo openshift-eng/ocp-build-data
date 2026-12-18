@@ -1,0 +1,25 @@
+content:
+  source:
+    dockerfile: bundle.Dockerfile.konflux
+    git:
+      branch:
+        target: release-0.23
+      url: git@github.com:submariner-io/submariner-operator.git
+      web: https://github.com/submariner-io/submariner-operator
+distgit:
+  component: submariner-operator-bundle-container
+  branch: rhaos-{MAJOR}.{MINOR}-rhel-9
+delivery:
+  delivery_repo_names:
+  - rhacm2/submariner-operator-bundle
+  bundle_delivery_repo_name: rhacm2/submariner-operator-bundle
+from:
+  image: scratch
+name: rhacm2/submariner-operator-bundle
+update-csv:
+  manifests-dir: bundle
+  bundle-dir: manifests
+  registry: image-registry.openshift-image-registry.svc:5000
+  valid-subscription-label: '["OpenShift Platform Plus", "Red Hat Advanced Cluster Management for Kubernetes"]'
+owners:
+- multi-cluster-networking@redhat.com

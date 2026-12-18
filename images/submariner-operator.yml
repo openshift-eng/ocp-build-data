@@ -1,0 +1,26 @@
+content:
+  source:
+    dockerfile: package/Dockerfile.submariner-operator.konflux
+    git:
+      branch:
+        target: release-0.23
+      url: git@github.com:submariner-io/submariner-operator.git
+      web: https://github.com/submariner-io/submariner-operator
+distgit:
+  component: submariner-operator-container
+  branch: rhaos-{MAJOR}.{MINOR}-rhel-9
+delivery:
+  delivery_repo_names:
+  - rhacm2/submariner-rhel9-operator
+dependents:
+- submariner-bundle
+enabled_repos:
+- rhel-9-baseos-rpms
+- rhel-9-appstream-rpms
+from:
+  builder:
+  - stream: rhel-9-golang-1.26
+  stream: rhel9
+name: rhacm2/submariner-rhel9-operator
+owners:
+- multi-cluster-networking@redhat.com
