@@ -70,3 +70,68 @@ releases:
             - kind: image
             - kind: fbc
           mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1366
+  6.7.2:
+    assembly:
+      type: standard
+      basis:
+        fbc_pullspecs:
+          '4.22':
+            - quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:82ef5823791188d09521fee70232d62af1ca11278dc8a03962ac153727346156
+            - quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:e66e6d01da604a29211f21dc14844361585dc660c06c01062d21a1c6a59d9885
+          '4.23':
+            - quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:481e2481dd52fa0f0f87ea68800c80351b85c565ce2a4435c2b5f600557133da
+            - quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:5913f50d3b227b37438331ea9cb641d8ae737da2b04c1d7f0b5e22a5932e8021
+          '5.0':
+            - quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:730ca4de101676a5dea912747f0df75d73783303481722451e293adf29cb6e84
+            - quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:ac4a5551a3eb2b51328dc7dcd2c2688c78678e77f4f791a92f78d301ed6289e9
+          '5.1':
+            - quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:abef26c7071229ca2c904101273129b23b756c6860e375540939638fa15e9df4
+            - quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:d82cbc45e6ecbcfe2d0a2d181cfde250e7cfdd3b9c63a67e5b277ca009cdc304
+      members:
+        images:
+          - distgit_key: cluster-logging-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: ose-cluster-logging-operator-container-6.7.2-202612181133.p2.g7fa3ae3.assembly.stream.el9
+          - distgit_key: eventrouter
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: ose-logging-eventrouter-container-6.7.2-202612180537.p2.gc1d3915.assembly.stream.el9
+          - distgit_key: log-file-metric-exporter
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: log-file-metric-exporter-container-6.7.2-202612180537.p2.g8990e88.assembly.stream.el9
+          - distgit_key: loki
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: logging-loki-rhel9-container-6.7.2-202612180537.p2.g9a87575.assembly.stream.el9
+          - distgit_key: loki-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: loki-rhel9-operator-container-6.7.2-202612181133.p2.g3ca7380.assembly.stream.el9
+          - distgit_key: lokistack-gateway
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: lokistack-gateway-rhel9-container-6.7.2-202612180537.p2.gb6fa724.assembly.stream.el9
+          - distgit_key: opa-openshift
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: opa-openshift-rhel9-container-6.7.2-202612180537.p2.g4c5dbfa.assembly.stream.el9
+          - distgit_key: vector
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: vector-container-6.7.2-202612181133.p2.g58652a1.assembly.stream.el9
+      group:
+        shipment:
+          advisories:
+            - kind: image
+            - kind: fbc
+          mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1437
