@@ -8,7 +8,7 @@ RUN go clean -cache || true
 ENV ART_BUILD_DEPS_MODE=default
 USER 0
 # End Konflux-specific steps
-ENV __doozer=update __doozer_golang_nvr=golang-1.24.13-17.el9_6 __doozer_group=golang __doozer_key=openshift-golang-builder-1-24.rhel9 __doozer_uuid_tag=golang-builder-v1.24.13-20261124.183459 __doozer_version=v1.24.13 
+ENV __doozer=update __doozer_golang_nvr=golang-1.24.13-18.el9 __doozer_group=golang __doozer_key=openshift-golang-builder-1-24.rhel9 __doozer_uuid_tag=golang-builder-v1.24.13-20261218.202934 __doozer_version=v1.24.13 
 
 ARG GOPATH
 ENV SUMMARY="RHEL9 based Go builder image for OpenShift ART" \
@@ -98,10 +98,10 @@ LABEL \
         com.redhat.component="openshift-golang-builder-container" \
         io.openshift.maintainer.project="OCPBUGS" \
         io.openshift.maintainer.component="Security" \
-        release="202611241834.p2.gfa5e690.assembly.stream.el9" \
-        io.openshift.build.golang-nvr="golang-1.24.13-17.el9_6" \
-        io.openshift.build.commit.id="fa5e69054931fd4742ea1c2756695a26a8e756fd" \
+        release="202612182029.p2.gb632ff2.assembly.stream.el9" \
+        io.openshift.build.golang-nvr="golang-1.24.13-18.el9" \
+        io.openshift.build.commit.id="b632ff2cb5abe50b522377f0ead03024525a25a5" \
         io.openshift.build.source-location="https://github.com/openshift-eng/ocp-build-data" \
-        io.openshift.build.commit.url="https://github.com/openshift-eng/ocp-build-data/commit/fa5e69054931fd4742ea1c2756695a26a8e756fd" \
+        io.openshift.build.commit.url="https://github.com/openshift-eng/ocp-build-data/commit/b632ff2cb5abe50b522377f0ead03024525a25a5" \
         io.openshift.tags="Empty"
 
