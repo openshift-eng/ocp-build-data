@@ -4,28 +4,28 @@ releases:
       type: standard
       basis:
         fbc_pullspecs:
-          '4.18': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:877c98d1fdf4bad8f0ac3e95b19b72a31295d999624c7eb07689fab4d871ddb9
-          '4.19': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:fc0cd29304487c6443045c721f90303ec64652422bd4b867e3d017785e8ccda4
-          '4.20': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:232c5fd398488a7cd34241ab1079d68a6403a548119a4433dcc4be71de74baa7
-          '4.21': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:2c13cecdad293a821878e2570511761a8cb01a39496abdb6ba9ce102a5a5f809
-          '4.22': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:e0af7341ec1c45ebf8d6231d2f4d7f9d223390de500c039797c63ee3707529b6
+          '4.18': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:4814622c71f8c63f4d59f9166aa96d3ff0d719ec12660121720b63eddd8733cc
+          '4.19': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:bc56e52269a41ac502f983f217ecfedc7ec30c39fa17ff33d666e123aded7bf4
+          '4.20': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:aeeb3cebc61b06e7a8ea969ce2ae0dc4342e14816520cf9ab54255d21a5ed98b
+          '4.21': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:5f20d54687feab73fbba3ddd32f3ae46cbe43a6438907967d258b986bb71c76d
+          '4.22': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:c0013a9e157ea8ed03dc65ede336e5c51596657c5c7c1f7098d9fd9c1159b7b1
       members:
         images:
           - distgit_key: external-secrets
             why: Pin this image build for the assembly
             metadata:
               is:
-                nvr: external-secrets-container-1.1.2-202612091733.p2.gae57fcc.assembly.stream.el9
+                nvr: external-secrets-container-1.1.2-202612171002.p2.gae57fcc.assembly.stream.el9
           - distgit_key: external-secrets-bitwarden-sdk-server
             why: Pin this image build for the assembly
             metadata:
               is:
-                nvr: external-secrets-bitwarden-sdk-server-container-1.1.2-202612091511.p2.g232246b.assembly.stream.el9
+                nvr: external-secrets-bitwarden-sdk-server-container-1.1.2-202612171002.p2.g232246b.assembly.stream.el9
           - distgit_key: external-secrets-operator
             why: Pin this image build for the assembly
             metadata:
               is:
-                nvr: external-secrets-operator-container-1.1.2-202612091733.p2.g763c78d.assembly.stream.el9
+                nvr: external-secrets-operator-container-1.1.2-202612171002.p2.gcf9041b.assembly.stream.el9
       group:
         shipment:
           advisories:
