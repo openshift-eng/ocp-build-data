@@ -76,3 +76,44 @@ releases:
             - kind: image
             - kind: fbc
           mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1232
+  0.158.8:
+    assembly:
+      type: standard
+      basis:
+        fbc_pullspecs:
+          '4.12': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:1d4323bf8ce853ec0364536dc15c654b849bdad2c412a7a80c830de3bb9600f0
+          '4.13': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:9b23952c37151ffc5e80ec4b88924696c213cb9e8eedddf249e11d6b5d6f58ae
+          '4.14': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:34c5c2500cfd1613358a354ebc1ca014edb7bf597b2776f1e7918f844d61a23c
+          '4.15': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:f0f2c8fa8450d129d16a29f495c9827805da089f8de20e5bb9c49fb838cc5588
+          '4.16': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:f63ebc0e147457de71add4226661de6302c2b1772366c7ccacbaf450cc78afd3
+          '4.17': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:2e9a36d2e0641005573ef493929cbf2c547d37a15729e7dadf34a6b2d6e82ef4
+          '4.18': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:6d8fcf84f3db3d321336d148dd023ef166f5f4bdfc9d88565f0f232b74f54744
+          '4.19': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:72860c8f283eecac7be62b4e274c8661befc74c76763dc8f1017070847d44837
+          '4.20': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:87c36f9f48283c63413e843fc1de5f106592d23b0338f6b5e2407cc679b736fa
+          '4.21': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:feb9757d6e283251b40b2ab086be0542d39393d26ab197b9c787b9e8d0a30a0e
+          '4.22': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:cdcd77b3508f37564cc77e14eff8bfaff34a18df4ef69ff2efa00852d084ebc2
+          '4.23': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:6c0e1f54bf5e241e33635b16abb1ca5c51ae82b9111753297366828c8840e8cf
+          '5.0': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:7dd1d98a7e0ed0ad5e94a2dacac3a1c310f2779227cf4fe2ded65b3a12216b56
+      members:
+        images:
+          - distgit_key: opentelemetry-collector
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: opentelemetry-collector-rhel9-container-0.158.0-202612181007.p2.g05c91e4.assembly.stream.el9
+          - distgit_key: opentelemetry-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: opentelemetry-rhel9-operator-container-0.158.0-202612181007.p2.g689b970.assembly.stream.el9
+          - distgit_key: opentelemetry-target-allocator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: opentelemetry-target-allocator-rhel9-container-0.158.0-202612172307.p2.g689b970.assembly.stream.el9
+      group:
+        shipment:
+          advisories:
+            - kind: image
+            - kind: fbc
+          mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1438
