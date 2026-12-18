@@ -66,6 +66,12 @@ releases:
             metadata:
               is:
                 nvr: prometheus-operator-admission-webhook-container-v4.21.0-202611260222.p2.g8379c4f.assembly.stream.el9
+      issues:
+        include:
+          # We prepared 4.21.48 from a blue nightly, but that same nightly verified these CVE trackers.
+          - id: OCPBUGS-115408
+          - id: OCPBUGS-147572
+          - id: OCPBUGS-149444
   4.21.47:
     assembly:
       type: standard
