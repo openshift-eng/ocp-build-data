@@ -494,3 +494,20 @@ boilerplates:
       For details on how to apply this update, refer to:
 
       https://access.redhat.com/articles/11258
+  external-secrets-operator:
+    synopsis: external secrets operator for Red Hat OpenShift {PRODUCT_MAJOR}.{PRODUCT_MINOR}.{PRODUCT_PATCH}
+    topic: A new version of external secrets Operator for Red Hat OpenShift {PRODUCT_MAJOR}.{PRODUCT_MINOR}.{PRODUCT_PATCH} is now available
+    description: |
+      The External Secrets Operator for Red Hat OpenShift builds on top of Kubernetes, which integrates external secret management systems like AWS Secrets Manager, HashiCorp Vault, Google Secrets Manager, Azure Key Vault, IBM Cloud Secrets Manager, and many more. The operator reads information from external APIs and automatically injects the values into a Kubernetes Secret.
+    solution: |
+      Before installing the operator, make sure all previously released errata relevant to your system have been applied.
+
+      The steps to apply the upgraded images will differ depending on the installation plan approval policy that will be used while installing the external secrets operator for Red Hat OpenShift.
+
+      - If the approval policy is set to `Automatic`, then the Operator will be upgraded automatically when there is a new version of the Operator. No further action is required to upgrade. This is the default setting.
+
+      - If you changed the approval policy to `Manual`, then you must manually approve the upgrade to the Operator.
+
+      For external secrets operator for Red Hat OpenShift, see the following documentation for more information:
+
+      https://docs.redhat.com/en/documentation/openshift_container_platform/latest/html/security_and_compliance/external-secrets-operator-for-red-hat-openshift
