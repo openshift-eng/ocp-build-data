@@ -1,0 +1,24 @@
+content:
+  source:
+    dockerfile: package/Dockerfile.nettest.konflux
+    git:
+      branch:
+        target: release-0.23
+      url: git@github.com:submariner-io/shipyard.git
+      web: https://github.com/submariner-io/shipyard
+distgit:
+  component: nettest-container
+  branch: rhaos-{MAJOR}.{MINOR}-rhel-9
+delivery:
+  delivery_repo_names:
+  - rhacm2/nettest-rhel9
+dependents:
+- submariner-bundle
+enabled_repos:
+- rhel-9-baseos-rpms
+- rhel-9-appstream-rpms
+from:
+  stream: ubi9
+name: rhacm2/nettest-rhel9
+owners:
+- multi-cluster-networking@redhat.com

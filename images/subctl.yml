@@ -1,0 +1,24 @@
+content:
+  source:
+    dockerfile: package/Dockerfile.subctl.konflux
+    git:
+      branch:
+        target: release-0.23
+      url: git@github.com:submariner-io/subctl.git
+      web: https://github.com/submariner-io/subctl
+distgit:
+  component: subctl-container
+  branch: rhaos-{MAJOR}.{MINOR}-rhel-9
+delivery:
+  delivery_repo_names:
+  - rhacm2/subctl-rhel9
+enabled_repos:
+- rhel-9-baseos-rpms
+- rhel-9-appstream-rpms
+from:
+  builder:
+  - stream: rhel-9-golang-1.26
+  stream: ubi9
+name: rhacm2/subctl-rhel9
+owners:
+- multi-cluster-networking@redhat.com
