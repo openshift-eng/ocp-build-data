@@ -295,3 +295,145 @@ releases:
             - kind: image
             - kind: fbc
           mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1455
+  1.5.8:
+    assembly:
+      type: standard
+      basis:
+        fbc_pullspecs:
+          '4.12': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:3d8bb82134286f13978e8e4541303bad8efc532e507ba2ed5a0c3517db81a5ef
+          '4.14': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:15747c4953627ecf063f8cdfb6e6d0b0029a81fb78e3710681466c76243b867b
+          '4.16': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:b76ce38927621654f5cce050d5a8a984d6e9d42413b5eeb0e6dcf786cdbb90a6
+          '4.18': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:5db12da0781acce7a3b793b6e30a997504930ce2f6fd4b5ce36278abb7c1538c
+          '4.19': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:1226746cc7fac2a7843e451e78d011d8f89bf58035376dc82afd95e1390a1f7e
+          '4.20': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:c44f8793bcbf64282d04019eff0c8293c965b1f3e07b069ddd165825c7dc4592
+          '4.21': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:780e966e49c85f0f435d45383c60440447c739431c3814718d0acce1dde4fd16
+          '4.22': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:c1e5dce6ca8aa128a9f468949388b51d54296b8a96ed6ea44e5f36b7c72af703
+          '5.0': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:abe5698799c77a671a8c3f6925d704d6e0949100c445c46b21c288624201ae69
+      members:
+        images:
+          - distgit_key: alertmanager
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: alertmanager-rhel9-container-1.5.8-202612211751.p2.g213f521.assembly.stream.el9
+          - distgit_key: cluster-health-analyzer
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: cluster-health-analyzer-rhel9-container-1.5.8-202612211751.p2.gbc9e09e.assembly.stream.el9
+          - distgit_key: cluster-observability-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: cluster-observability-rhel9-operator-container-1.5.8-202612211848.p2.g6714297.assembly.stream.el9
+          - distgit_key: dashboards-console-plugin
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: dashboards-console-plugin-rhel9-container-1.5.8-202612211751.p2.g6ce6b72.assembly.stream.el9
+          - distgit_key: distributed-tracing-console-plugin
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: distributed-tracing-console-plugin-rhel9-container-1.5.8-202612211751.p2.g4655fc6.assembly.stream.el9
+          - distgit_key: distributed-tracing-console-plugin-pf4
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: distributed-tracing-console-plugin-pf4-rhel9-container-1.5.8-202612211751.p2.gab1eff3.assembly.stream.el9
+          - distgit_key: distributed-tracing-console-plugin-pf5
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: distributed-tracing-console-plugin-pf5-rhel9-container-1.5.8-202612211751.p2.gfcc1282.assembly.stream.el9
+          - distgit_key: distributed-tracing-console-plugin-pf6
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: distributed-tracing-console-plugin-pf6-rhel9-container-1.5.8-202612211751.p2.gcb5de6a.assembly.stream.el9
+          - distgit_key: korrel8r
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: korrel8r-rhel9-container-1.5.7-202612161758.p2.g587ec48.assembly.stream.el9
+          - distgit_key: logging-console-plugin
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: logging-console-plugin-rhel9-container-1.5.8-202612211751.p2.g6f93da3.assembly.stream.el9
+          - distgit_key: logging-console-plugin-pf4
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: logging-console-plugin-pf4-rhel9-container-1.5.8-202612211751.p2.g2256bee.assembly.stream.el9
+          - distgit_key: logging-console-plugin-pf5
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: logging-console-plugin-pf5-rhel9-container-1.5.8-202612211751.p2.g57234b9.assembly.stream.el9
+          - distgit_key: monitoring-console-plugin
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: monitoring-console-plugin-rhel9-container-1.5.8-202612211751.p2.g5bc9ea7.assembly.stream.el9
+          - distgit_key: monitoring-console-plugin-pf5
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: monitoring-console-plugin-pf5-rhel9-container-1.5.8-202612211751.p2.g4357027.assembly.stream.el9
+          - distgit_key: monitoring-console-plugin-pf6
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: monitoring-console-plugin-pf6-rhel9-container-1.5.8-202612211751.p2.g9097adb.assembly.stream.el9
+          - distgit_key: obo-prometheus-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: obo-prometheus-rhel9-operator-container-1.5.6-202611301654.p2.g8fbf84c.assembly.stream.el9
+          - distgit_key: obo-prometheus-operator-admission-webhook
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: obo-prometheus-operator-admission-webhook-rhel9-container-1.5.6-202611301654.p2.g8fbf84c.assembly.stream.el9
+          - distgit_key: obo-prometheus-operator-config-reloader
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: obo-prometheus-operator-prometheus-config-reloader-rhel9-container-1.5.6-202611301654.p2.g8fbf84c.assembly.stream.el9
+          - distgit_key: perses
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: perses-rhel9-container-1.5.8-202612211751.p2.g2e43ebd.assembly.stream.el9
+          - distgit_key: perses-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: perses-rhel9-operator-container-1.5.6-202611301654.p2.gd866dd3.assembly.stream.el9
+          - distgit_key: prometheus
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: prometheus-rhel9-container-1.5.8-202612211751.p2.gf3c3545.assembly.stream.el9
+          - distgit_key: thanos
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: thanos-rhel9-container-1.5.8-202612211751.p2.g487c228.assembly.stream.el9
+          - distgit_key: troubleshooting-panel-console-plugin
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: troubleshooting-panel-console-plugin-rhel9-container-1.5.8-202612211751.p2.g82a361a.assembly.stream.el9
+          - distgit_key: troubleshooting-panel-console-plugin-pf6
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: troubleshooting-panel-console-plugin-pf6-rhel9-container-1.5.8-202612211751.p2.gcd20cbc.assembly.stream.el9
+      group:
+        shipment:
+          advisories:
+            - kind: image
+            - kind: fbc
+          mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1475
