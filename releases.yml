@@ -25,7 +25,12 @@ releases:
           env: stage
           url: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1424
       members:
-        rpms: []
+        rpms:
+          - distgit_key: microshift
+            why: Pin microshift to assembly
+            metadata:
+              is:
+                el9: microshift-5.1.0~rc.2-202612210913.p0.g0622d56.assembly.rc.2.el9
         images: []
       permits:
         - code: CONFLICTING_INHERITED_DEPENDENCY
