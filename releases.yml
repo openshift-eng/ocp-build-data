@@ -5,3 +5,114 @@ releases:
       group:
         shipment:
           mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1013
+  1.6.3:
+    assembly:
+      type: standard
+      basis:
+        fbc_pullspecs:
+          '4.22': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:97b21f4e58a8c3c0301b00cc0ac5b88df0f8668b48df7d3b0f091b223bacd23a
+          '4.23': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:c524f0a965515a3281ead6369d916e37e4160de3352681c721112e3d85a9fb7c
+          '5.0': quay.io/redhat-user-workloads/ocp-art-tenant/art-fbc@sha256:c537ded7bfe74ec5d9610bf64055c9305443d5b22297ddc940ce94b11b6bc90f
+      members:
+        images:
+          - distgit_key: oadp-cli-binaries
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-cli-container-1.6.3-202612231807.p2.gfa81b23.assembly.stream.el9
+          - distgit_key: oadp-hypershift-velero-plugin
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-hypershift-velero-plugin-container-1.6.3-202612231807.p2.gb0b3a20.assembly.stream.el9
+          - distgit_key: oadp-kubevirt-datamover-controller
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-kubevirt-datamover-controller-container-1.6.3-202612231807.p2.g6a58faa.assembly.stream.el9
+          - distgit_key: oadp-kubevirt-datamover-plugin
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-kubevirt-datamover-plugin-container-1.6.3-202612231807.p2.g8ea2d8d.assembly.stream.el9
+          - distgit_key: oadp-kubevirt-velero-plugin
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-kubevirt-velero-plugin-container-1.6.3-202612231807.p2.gee7fcf5.assembly.stream.el9
+          - distgit_key: oadp-mustgather
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-mustgather-container-1.6.3-202612231807.p2.ga48e1e8.assembly.stream.el9
+          - distgit_key: oadp-non-admin
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-non-admin-container-1.6.3-202612231807.p2.g09316dd.assembly.stream.el9
+          - distgit_key: oadp-operator
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-operator-container-1.6.3-202612231807.p2.gbd4b197.assembly.stream.el9
+          - distgit_key: oadp-velero
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-velero-container-1.6.3-202612231807.p2.g7bdf64a.assembly.stream.el9
+          - distgit_key: oadp-velero-plugin
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-velero-plugin-container-1.6.3-202612231807.p2.gf0b080e.assembly.stream.el9
+          - distgit_key: oadp-velero-plugin-for-aws
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-velero-plugin-for-aws-container-1.6.3-202612231807.p2.gb6bf7cd.assembly.stream.el9
+          - distgit_key: oadp-velero-plugin-for-gcp
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-velero-plugin-for-gcp-container-1.6.3-202612231807.p2.gd7d6ed0.assembly.stream.el9
+          - distgit_key: oadp-velero-plugin-for-legacy-aws
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-velero-plugin-for-legacy-aws-container-1.6.3-202612231807.p2.g8996187.assembly.stream.el9
+          - distgit_key: oadp-velero-plugin-for-microsoft-azure
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-velero-plugin-for-microsoft-azure-container-1.6.3-202612231807.p2.g9a8f750.assembly.stream.el9
+          - distgit_key: oadp-vm-file-restore
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-vm-file-restore-container-1.6.3-202612231807.p2.g8c74eb2.assembly.stream.el9
+          - distgit_key: oadp-vmdp
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-vmdp-binaries-container-1.6.3-202612231807.p2.gb1a0f4a.assembly.stream.el9
+          - distgit_key: oadp-vmfr-access
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-vmfr-access-container-1.6.3-202612231807.p2.g8c74eb2.assembly.stream.el9
+          - distgit_key: oadp-vmfr-access-filebrowser
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-vmfr-access-filebrowser-container-1.6.3-202612231807.p2.g51ff7d7.assembly.stream.el9
+          - distgit_key: oadp-vmfr-access-sshd
+            why: Pin this image build for the assembly
+            metadata:
+              is:
+                nvr: oadp-vmfr-access-sshd-container-1.6.3-202612231807.p2.g8c74eb2.assembly.stream.el9
+      group:
+        shipment:
+          advisories:
+            - kind: image
+            - kind: fbc
+          mr: https://gitlab.cee.redhat.com/hybrid-platforms/art/ocp-shipment-data/-/merge_requests/1502
